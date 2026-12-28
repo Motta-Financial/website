@@ -45,16 +45,65 @@
 .motta-topbanner__inner {
   display: flex;
   align-items: center;
-  justify-content: center;
   min-height: 38px;
-  padding: 8px 56px;
-  text-align: center;
+  padding: 0 20px;
   position: relative;
+  overflow: hidden;
+}
+.motta-topbanner__ticker-window {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-right: 215px;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, #000 0%, #000 78%, transparent 100%);
+}
+.motta-topbanner__ticker {
+  display: flex;
+  width: max-content;
+  animation: motta-banner-marquee 28s linear infinite;
+  will-change: transform;
 }
 .motta-topbanner__track {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  flex: 0 0 auto;
+  gap: 12px;
+  padding-right: 48px;
+  white-space: nowrap;
+}
+@keyframes motta-banner-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.motta-topbanner__cta {
+  position: absolute;
+  right: 100px;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+  padding: 4px 0 4px 18px;
+  background: linear-gradient(90deg, transparent, #25291f 18%);
+  color: var(--motta-alfred-glow);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.motta-topbanner__cta:hover,
+.motta-topbanner__cta:focus-visible {
+  color: var(--motta-warm);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.motta-topbanner:hover .motta-topbanner__ticker,
+.motta-topbanner:focus-within .motta-topbanner__ticker {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motta-topbanner__ticker-window { overflow-x: auto; mask-image: none; }
+  .motta-topbanner__ticker { animation: none; will-change: auto; }
+  .motta-topbanner__track[aria-hidden="true"] { display: none; }
 }
 .motta-topbanner__pill {
   display: inline-flex;
@@ -3733,9 +3782,12 @@ summary:focus-visible {
    ------------------------------------------------------------------ */
 @media (max-width: 767.98px) {
   /* Announcement bar */
-  .motta-topbanner__msg { font-size: 11.5px; line-height: 1.4; }
-  .motta-topbanner__track { flex-wrap: wrap; justify-content: center; column-gap: 8px; row-gap: 2px; text-align: center; }
-  .motta-topbanner__cta { font-size: 11.5px; white-space: nowrap; flex: 0 0 auto; }
+  .motta-topbanner__inner { min-height: 36px; padding: 0 14px; }
+  .motta-topbanner__ticker-window { margin-right: 124px; }
+  .motta-topbanner__track { gap: 10px; padding-right: 36px; }
+  .motta-topbanner__msg,
+  .motta-topbanner__cta { font-size: 11.5px; line-height: 1.4; }
+  .motta-topbanner__cta { right: 14px; padding-left: 14px; }
 
   /* Header: logo + menu toggle on a single slim row */
   .tg-header__area { padding: 8px 0 !important; }
