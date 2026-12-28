@@ -3725,3 +3725,71 @@ summary:focus-visible {
   }
   .alfred-companion .alfred-companion__mark { filter: none; }
 }
+
+/* ------------------------------------------------------------------
+   Phone compaction: drop generic stock photography, shrink logos and
+   type, and tighten section rhythm so pages read like a scaled-down
+   desktop instead of a stretched poster. Desktop is untouched.
+   ------------------------------------------------------------------ */
+@media (max-width: 767.98px) {
+  /* Announcement bar */
+  .motta-topbanner__msg { font-size: 11.5px; line-height: 1.4; }
+  .motta-topbanner__track { flex-wrap: wrap; justify-content: center; column-gap: 8px; row-gap: 2px; text-align: center; }
+  .motta-topbanner__cta { font-size: 11.5px; white-space: nowrap; flex: 0 0 auto; }
+
+  /* Header: logo + menu toggle on a single slim row */
+  .tg-header__area { padding: 8px 0 !important; }
+  .tg-header__area .tgmenu__nav { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .tg-header__area .tgmenu__nav .logo { flex: 0 1 auto; min-width: 0; }
+  .tg-header__area .tgmenu__nav .logo img { width: auto; max-width: 118px; max-height: 32px; }
+  .tg-header__area .mobile-nav-toggler { flex: 0 0 auto; width: 38px; height: 38px; margin: 0 !important; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
+  .tg-header__area .mobile-nav-toggler svg { width: 14px; height: 14px; }
+
+  /* Hero: Motta green instead of a stock office photo */
+  .slider__area .slider__bg { background-image: none !important; background-color: #4A5240; }
+  .slider__area .slider__shape { display: none; }
+  .slider__area .slider__single { padding-top: 40px !important; padding-bottom: 56px !important; min-height: 0 !important; }
+  .slider__area .slider__slogan { font-size: 27px !important; line-height: 1.15; }
+  .slider__area h2.title { font-size: 24px !important; line-height: 1.2; }
+  .slider__area p { font-size: 14px; line-height: 1.55; }
+  .slider__area .sub-title { font-size: 10px; }
+  .slider__area .btn { font-size: 13px; }
+
+  /* About: drop the stock team photo, keep the copy */
+  .about__area-two { padding: 48px 0 40px !important; }
+  .about__area-two .about__img-wrap-two { display: none; }
+  .about__area-two .col-lg-6.col-md-8 { display: none; }
+  .about__area-two .about__content-two { margin-top: 0 !important; }
+  .about__area-two .about__list-box .list-wrap li { font-size: 15px !important; line-height: 1.4; margin-bottom: 10px; gap: 10px; }
+  .about__area-two .about__list-box .list-wrap li i { transform: scale(0.8); }
+
+  /* Shared section titles and body copy */
+  .section-title .title,
+  .section-title h2.title { font-size: 24px !important; line-height: 1.22; }
+  .section-title .sub-title { font-size: 12px; }
+  .about__area-two p,
+  .alfred-feature-area p,
+  .call-back-area p { font-size: 14.5px; line-height: 1.55; }
+
+  /* ALFRED feature */
+  .alfred-feature-area { padding: 48px 0 56px !important; }
+  .alfred-feature-area h2.title { font-size: 24px !important; line-height: 1.22; }
+  .alfred-feature-area h4 { font-size: 16px; }
+  .alfred-feature-area p { font-size: 13.5px; }
+  .alfred-feature-area img[src*="alfred-ai"] { width: 72px !important; height: auto !important; }
+
+  /* Services + call-back */
+  .services__area-three { padding: 48px 0 32px !important; }
+  .services__area-three h2.title:not(.section-title .title) { font-size: 16px; }
+  .services__area-three p { font-size: 13.5px; }
+  .services__area-three .cards-container > .card-wrapper,
+  .services__area-three .services__item-three { width: 100% !important; max-width: 100% !important; min-width: 0 !important; flex: 0 0 100%; margin-left: 0 !important; margin-right: 0 !important; }
+  .call-back-area { padding: 48px 0 44px !important; }
+  .call-back-area h2.title { font-size: 24px !important; }
+
+  /* Footer */
+  footer .logo img,
+  .footer__area .logo img { max-width: 110px; height: auto; }
+  footer .fw-title { font-size: 16px; padding-bottom: 10px !important; }
+  footer p, footer li, footer a { font-size: 14px; }
+}
