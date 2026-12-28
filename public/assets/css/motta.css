@@ -4185,3 +4185,50 @@ summary:focus-visible {
 @media (max-width: 767.98px) {
   .motta-intake-consent__note { font-size: 11px !important; }
 }
+
+/* Hero eyebrow: one quiet line of small caps — rule, kicker, slash, tag.
+   Replaces the stacked pills so every slide reads the same way. */
+.slider__content .slider__eyebrow {
+  display: block;
+  margin: 0 0 18px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(250, 248, 244, 0.68);
+}
+.slider__content .slider__eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  margin-right: 12px;
+  vertical-align: middle;
+  background: #B5BFA8;
+}
+.slider__eyebrow-kicker { color: #B5BFA8; font-weight: 600; }
+.slider__eyebrow-tag::before {
+  content: "/";
+  margin: 0 10px;
+  color: rgba(181, 191, 168, 0.55);
+  font-weight: 400;
+}
+@media (max-width: 767.98px) {
+  .slider__content .slider__eyebrow {
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .slider__content .slider__eyebrow::before { width: 18px; margin-right: 8px; }
+  .slider__eyebrow-tag::before { margin: 0 7px; }
+}
+@media (max-width: 767.98px) {
+  .slider__content .slider__eyebrow { line-height: 1.5; }
+  .slider__content .slider__eyebrow::before { display: none; }
+  .slider__eyebrow-kicker,
+  .slider__eyebrow-tag { display: block; white-space: nowrap; }
+  .slider__eyebrow-tag { margin-top: 2px; font-size: 10px; color: rgba(250, 248, 244, 0.6); }
+  .slider__eyebrow-tag::before { content: none; }
+}
