@@ -4163,7 +4163,8 @@ summary:focus-visible {
   .motta-intake-form .form-grp label { font-size: 12.5px; }
   .motta-intake-form .form-grp input,
   .motta-intake-form .form-grp select,
-  .motta-intake-form .form-grp textarea { font-size: 14px !important; line-height: 1.45; padding: 10px 12px; }
+  /* 16px minimum: iOS zooms into any field smaller than that on focus. */
+  .motta-intake-form .form-grp textarea { font-size: 16px !important; line-height: 1.45; padding: 10px 12px; }
   .motta-intake-form .form-grp input::placeholder,
   .motta-intake-form .form-grp textarea::placeholder { font-size: 14px; }
   .motta-intake-form .form-grp select { padding-right: 38px !important; background-position: right 12px center !important; }
@@ -4183,6 +4184,7 @@ summary:focus-visible {
   line-height: 1.5 !important;
 }
 @media (max-width: 767.98px) {
+  .motta-intake-other-input input { font-size: 16px !important; }
   .motta-intake-consent__note { font-size: 11px !important; }
 }
 

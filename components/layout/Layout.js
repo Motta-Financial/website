@@ -52,6 +52,15 @@ export default function Layout({
   const [isOffcanvus, setOffcanvus] = useState(false);
   const handleOffcanvus = () => setOffcanvus(!isOffcanvus);
 
+  // The open-menu class lives on <body>, outside React, and locks scrolling.
+  // Layout remounts on every navigation with the menu closed, so a class left
+  // behind by tapping a menu link would freeze the next page and show the
+  // menu over it. Clear it on mount and when leaving the page.
+  useEffect(() => {
+    document.body.classList.remove('mobile-menu-visible');
+    return () => document.body.classList.remove('mobile-menu-visible');
+  }, []);
+
   // Escape closes the mobile menu (it has no other keyboard exit).
   useEffect(() => {
     if (!isMobileMenu) return undefined;

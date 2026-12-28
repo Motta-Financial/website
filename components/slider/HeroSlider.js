@@ -1,5 +1,5 @@
 'use client';
-import { useRef, useState } from 'react';
+import { useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import ReactDOM from 'react-dom';
@@ -98,6 +98,20 @@ const swiperOptions = {
   },
 };
 
+// On phones the hero is swiped by hand, so slides move with the finger and
+// snap into place instead of cross-fading. Desktop keeps the fade.
+const PHONE_QUERY = '(max-width: 767.98px)';
+const phoneSwiperOptions = { effect: 'slide', speed: 450 };
+
+function subscribeToPhoneQuery(onChange) {
+  const query = window.matchMedia(PHONE_QUERY);
+  query.addEventListener('change', onChange);
+  return () => query.removeEventListener('change', onChange);
+}
+const isPhoneViewport = () => window.matchMedia(PHONE_QUERY).matches;
+// The server renders the desktop fade; phones switch after hydration.
+const isPhoneOnServer = () => false;
+
 // A fade carousel stacks every slide in the same spot, so the faded-out ones
 // would otherwise still catch clicks and keyboard focus meant for the visible
 // slide. (The bundled swiper-bundle.css is v6 and doesn't carry the
@@ -184,6 +198,7 @@ export default function HeroSlider() {
 
   const swiperRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(true);
+  const isPhone = useSyncExternalStore(subscribeToPhoneQuery, isPhoneViewport, isPhoneOnServer);
 
   const toggleRotation = () => {
     const autoplay = swiperRef.current?.autoplay;
@@ -195,8 +210,11 @@ export default function HeroSlider() {
   return (
     <>
       {/* Handlers are props, not an `on` param — Swiper's React wrapper drops `on`. */}
+      {/* Swiper can't change its effect after init, so remount when it flips. */}
       <Swiper
+        key={isPhone ? 'slide' : 'fade'}
         {...swiperOptions}
+        {...(isPhone ? phoneSwiperOptions : null)}
         onSwiper={(swiper) => {
           swiperRef.current = swiper;
         }}
