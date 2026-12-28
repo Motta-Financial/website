@@ -3757,22 +3757,37 @@ summary:focus-visible {
   .motta-intake-submit.btn { flex: 0 0 auto; font-size: 13px; padding: 10px 14px; white-space: nowrap; }
 }
 
-/* ALFRED docks to the right edge on phones as a slim side tab, so it
-   stays visible like on desktop without covering page copy. */
+/* ALFRED floats as a small circular button on phones, inset from the
+   right edge so it reads as a tappable control, not a clipped tab. */
 @media (max-width: 575px) {
   .alfred-companion {
-    right: 0;
+    right: 14px;
     bottom: 150px;
-    width: 46px;
-    height: 54px;
-    padding: 6px 4px 6px 8px;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: var(--motta-warm, #EAE6E1) !important;
     border: 1px solid rgba(107, 116, 93, 0.28);
-    border-right: 0;
-    border-radius: 14px 0 0 14px;
-    box-shadow: -4px 6px 18px rgba(43, 47, 36, 0.16);
+    border-radius: 50%;
+    box-shadow: 0 6px 18px rgba(43, 47, 36, 0.18);
   }
-  .alfred-companion .alfred-companion__mark { filter: none; }
+  .alfred-companion .alfred-logo.alfred-companion__mark {
+    filter: none;
+    width: 26px !important;
+    height: 30px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .alfred-companion .alfred-companion__mark .alfred-logo__img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+  }
+  .alfred-companion .alfred-companion__mark .alfred-logo__halo { display: none; }
 }
 
 /* ------------------------------------------------------------------
