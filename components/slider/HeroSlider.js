@@ -3,7 +3,7 @@ import { useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import ReactDOM from 'react-dom';
-import { A11y, Autoplay, EffectFade, Pagination } from 'swiper/modules';
+import { A11y, Autoplay, EffectCreative, EffectFade, Pagination } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import IntakeButton from '@/components/intake/IntakeButton';
 
@@ -98,10 +98,25 @@ const swiperOptions = {
   },
 };
 
-// On phones the hero is swiped by hand, so slides move with the finger and
-// snap into place instead of cross-fading. Desktop keeps the fade.
+// On phones the hero is swiped by hand. Instead of pushing a whole panel
+// sideways, the current story drifts a little toward the finger and dissolves
+// while the next one drifts in from the other side, all tracking the drag.
+// Desktop keeps the plain fade.
 const PHONE_QUERY = '(max-width: 767.98px)';
-const phoneSwiperOptions = { effect: 'slide', speed: 450 };
+// A short flick or a quarter-width drag commits to the next story; the small
+// threshold keeps a vertical page scroll from nudging the slider sideways.
+const phoneSwiperOptions = {
+  modules: [Autoplay, Pagination, EffectCreative, A11y],
+  effect: 'creative',
+  speed: 750,
+  threshold: 6,
+  longSwipesRatio: 0.25,
+  creativeEffect: {
+    limitProgress: 1,
+    prev: { translate: ['-14%', 0, 0], opacity: 0 },
+    next: { translate: ['14%', 0, 0], opacity: 0 },
+  },
+};
 
 function subscribeToPhoneQuery(onChange) {
   const query = window.matchMedia(PHONE_QUERY);
@@ -212,7 +227,7 @@ export default function HeroSlider() {
       {/* Handlers are props, not an `on` param — Swiper's React wrapper drops `on`. */}
       {/* Swiper can't change its effect after init, so remount when it flips. */}
       <Swiper
-        key={isPhone ? 'slide' : 'fade'}
+        key={isPhone ? 'creative' : 'fade'}
         {...swiperOptions}
         {...(isPhone ? phoneSwiperOptions : null)}
         onSwiper={(swiper) => {

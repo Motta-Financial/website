@@ -501,6 +501,33 @@
   pointer-events: auto;
 }
 
+/* Phones swipe the hero by hand. The theme's staggered fade-in only starts
+   once a slide is active, so a dragged-in story would arrive as an empty
+  panel and fill in afterwards. Here the copy travels with the slide, and the
+  drift-and-dissolve between stories eases out gently. */
+  @media (max-width: 767.98px) {
+  /* Mid-blend both stories are half transparent; a matching dark backdrop
+  keeps the hero from washing out to grey through their white slide fill. */
+  .slider__active {
+  background-color: #4a5240;
+  }
+  .slider__active .swiper-slide {
+  background-color: transparent;
+  transition-property: transform, opacity;
+  transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+  }
+  .slider__single.swiper-slide-active .slider__content .sub-title,
+  .slider__single.swiper-slide-active .slider__content .title,
+  .slider__single.swiper-slide-active .slider__content p,
+  .slider__single.swiper-slide-active .slider__content .btn,
+  .slider__single.swiper-slide-active .slider__shape img,
+  .slider__single.swiper-slide-active .slider__story {
+    animation: none;
+  }
+}
+
 /* Hero headlines: balanced wrapping avoids single-word last lines. */
 .slider__content .title {
   text-wrap: balance;
