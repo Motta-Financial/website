@@ -20,6 +20,8 @@ export default function IntakePageChrome({ source, children }) {
     // Tag <html> so we can scope page-only CSS overrides without
     // affecting the modal version of the form on other pages.
     if (typeof document === 'undefined') return undefined;
+    // Arriving from the site's mobile menu can leave its scroll lock behind.
+    document.body.classList.remove('mobile-menu-visible');
     document.documentElement.classList.add('motta-intake-page-active');
     return () => {
       document.documentElement.classList.remove('motta-intake-page-active');
