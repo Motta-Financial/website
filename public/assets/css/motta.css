@@ -4106,3 +4106,64 @@ summary:focus-visible {
 .motta-drawer-invite__cta:hover i { transform: translateX(3px); }
 .motta-drawer-invite__cta:focus-visible { outline: 2px solid #6B745D; outline-offset: 3px; border-radius: 4px; }
 .motta-drawer-actions .motta-drawer-btn--outline { flex: 1 1 100%; }
+
+/* ------------------------------------------------------------------
+   Intake form: one question per line at every width, a centered custom
+   select chevron, slightly smaller type, and a stacked submit footer.
+   ------------------------------------------------------------------ */
+.motta-intake-form .row { --bs-gutter-x: 0; --bs-gutter-y: 0; row-gap: 14px; }
+.motta-intake-form .row > [class*="col-"] { flex: 0 0 100% !important; width: 100% !important; max-width: 100%; display: block !important; }
+.motta-intake-form .row > [class*="col-"] > .form-grp { display: block !important; margin-bottom: 0 !important; }
+
+.motta-intake-form .form-grp select,
+.motta-intake-page__form .form-grp select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5' stroke='%234F573F' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 12px 12px !important;
+  padding-right: 40px !important;
+  cursor: pointer;
+}
+
+.motta-intake-section__title { font-size: 20px; }
+.motta-intake-section__sub { font-size: 13px; }
+.motta-intake-section__eyebrow { font-size: 11.5px; }
+.motta-intake-form .form-grp label { font-size: 13px; margin-bottom: 6px; letter-spacing: 0.01em; }
+.motta-intake-form .form-grp input,
+.motta-intake-form .form-grp select,
+.motta-intake-form .form-grp textarea { font-size: 14px; padding-top: 11px; padding-bottom: 11px; }
+.motta-intake-pillgroup__label { font-size: 13px; }
+.motta-intake-pill { font-size: 13px; }
+.motta-intake-consent__row { font-size: 13px; }
+
+.motta-intake-footer,
+.motta-intake-form .motta-intake-footer {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  padding: 16px !important;
+}
+.motta-intake-footer__meta { font-size: 12.5px !important; line-height: 1.5 !important; text-align: center; }
+.motta-intake-submit.btn {
+  width: 100%;
+  font-size: 14px !important;
+  padding: 12px 18px !important;
+  box-shadow: 0 4px 12px rgba(43, 47, 36, 0.16);
+}
+
+@media (max-width: 767.98px) {
+  .motta-intake-section__title { font-size: 17px; }
+  .motta-intake-section__sub { font-size: 12.5px; }
+  .motta-intake-form .row { row-gap: 12px; }
+  .motta-intake-form .form-grp label { font-size: 12.5px; }
+  /* 16px keeps iOS Safari from zooming into a field on focus */
+  .motta-intake-form .form-grp input,
+  .motta-intake-form .form-grp select,
+  .motta-intake-form .form-grp textarea { font-size: 16px; padding: 10px 12px; }
+  .motta-intake-form .form-grp select { padding-right: 38px !important; background-position: right 12px center !important; }
+}
