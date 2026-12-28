@@ -1,7 +1,6 @@
 'use client';
 import Link from 'next/link';
 import { useState } from 'react';
-import IntakeButton from '@/components/intake/IntakeButton';
 
 export default function MobileMenu() {
   const [isActive, setIsActive] = useState({ status: false, key: '' });
@@ -125,13 +124,6 @@ export default function MobileMenu() {
         </li>
       </ul>
       <div className="motta-drawer-actions">
-        <IntakeButton
-          className="motta-drawer-btn motta-drawer-btn--solid"
-          source="mobile-nav"
-          ariaLabel="Open new client intake form"
-        >
-          Intake Form
-        </IntakeButton>
         <Link href="/login" className="motta-drawer-btn motta-drawer-btn--outline">
           Log In
         </Link>

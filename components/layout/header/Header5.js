@@ -129,7 +129,19 @@ export default function Header5({
                     >
                       <i className="fas fa-times" aria-hidden="true" />
                     </div>
-                    <div className="motta-drawer-top" aria-hidden="true" />
+                    <div className="motta-drawer-top">
+  <div className="motta-drawer-invite">
+  <span className="motta-drawer-invite__eyebrow">Want to work with us?</span>
+  <IntakeButton
+  className="motta-drawer-invite__cta"
+  source="mobile-nav-top"
+  ariaLabel="Open new client intake form"
+  >
+  Become a client
+  <i className="fas fa-arrow-right" aria-hidden="true" />
+  </IntakeButton>
+  </div>
+  </div>
                     <div className="tgmobile__menu-outer">
                       <MobileMenu />
                     </div>
