@@ -129,31 +129,16 @@ export default function Header5({
                     >
                       <i className="fas fa-times" aria-hidden="true" />
                     </div>
-                    <div className="nav-logo">
-                      <Link href="/">
-                        <img src="/assets/img/logo/logo.png" alt="Logo" />
-                      </Link>
-                    </div>
-                    <div className="tgmobile__search">
-                      <p style={{ margin: 0, fontSize: 14, color: 'rgba(255,255,255,0.65)' }}>
-                        Tech-forward CPAs · Boston &amp; Las Vegas
-                      </p>
-                    </div>
+                    <div className="motta-drawer-top" aria-hidden="true" />
                     <div className="tgmobile__menu-outer">
                       <MobileMenu />
                     </div>
                     <div className="tgmobile__menu-bottom">
-                      <div className="contact-info">
-                        <ul className="list-wrap">
-                          <li>
-                            <a href="mailto:Info@MottaFinancial.com">
-                              Info@MottaFinancial.com
-                            </a>
-                          </li>
-                          <li>
-                            <a href="tel:+17025146055">(702) 514&#8209;6055</a>
-                          </li>
-                        </ul>
+                      <div className="motta-drawer-brand">
+                        <Link href="/" aria-label="Motta Financial home">
+                          <img src="/assets/img/logo/logo.png" alt="Motta Financial" />
+                        </Link>
+                        <p>Tech-forward CPAs · Boston &amp; Las Vegas</p>
                       </div>
                       <div className="social-links">
                         <ul className="list-wrap">

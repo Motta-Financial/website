@@ -4045,3 +4045,29 @@ summary:focus-visible {
   font-size: 13px !important;
 }
 .tgmobile__menu-bottom .social-links .list-wrap li a:hover { background: #6B745D !important; color: #FAF8F4 !important; border-color: #6B745D !important; }
+
+/* Drawer: slim top bar holds only the close button; brand lives in the footer */
+.tgmobile__menu-box .motta-drawer-top {
+  flex: 0 0 auto;
+  height: 66px;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-box .tgmobile__menu-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.motta-drawer-brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.motta-drawer-brand img { display: block; width: 104px; height: auto; }
+.motta-drawer-brand p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: #6B745D;
+}
+.tgmobile__menu-bottom .social-links .list-wrap { margin-top: 0 !important; }
+.tgmobile__menu-bottom .social-links { flex: 0 0 auto; }
+.tgmobile__menu-bottom .social-links .list-wrap { display: flex !important; flex-direction: row; gap: 8px; }
+.tgmobile__menu-bottom .social-links .list-wrap li { margin: 0 !important; }
