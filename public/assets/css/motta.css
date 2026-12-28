@@ -227,13 +227,9 @@
   transition: transform 0.4s ease;
 }
 .alfred-companion:hover .alfred-companion__core {
-  transform: scale(1.06);
   box-shadow:
     0 0 0 1px rgba(107, 116, 93, 0.45),
     0 14px 36px rgba(79, 87, 63, 0.45);
-}
-.alfred-companion:hover .alfred-companion__core img {
-  transform: translateY(0) scale(1.04);
 }
 .alfred-companion__ring {
   position: absolute;
@@ -1859,9 +1855,7 @@ main select:focus {
   filter: drop-shadow(0 8px 18px rgba(79, 87, 63, 0.35));
   transition: transform 0.3s ease;
 }
-.alfred-companion:hover .alfred-companion__mark {
-  transform: scale(1.06);
-}
+
 .alfred-companion[data-state="excited"] .alfred-companion__mark {
   animation: alfred-bounce 0.6s ease;
 }
@@ -3865,9 +3859,15 @@ summary:focus-visible {
 
   /* ALFRED feature */
   .alfred-feature-area { padding: 48px 0 56px !important; }
-  .alfred-feature-area h2.title { font-size: 24px !important; line-height: 1.22; }
-  .alfred-feature-area h4 { font-size: 16px; }
-  .alfred-feature-area p { font-size: 13.5px; }
+  .alfred-feature-area h2.title { font-size: 20px !important; line-height: 1.25 !important; margin-bottom: 12px !important; }
+  .alfred-feature-area h4 { font-size: 15px !important; margin-bottom: 6px !important; }
+  .alfred-feature-area p { font-size: 13.5px !important; line-height: 1.55 !important; }
+  .alfred-feature-area .section-title p,
+  .alfred-feature-area h2.title + p { font-size: 14px !important; line-height: 1.55 !important; }
+  .alfred-feature-area h2.title ~ p { font-size: 14px !important; line-height: 1.55 !important; }
+  .alfred-feature-area .alfred-logo { width: 64px !important; height: 64px !important; }
+  .alfred-feature-area .alfred-logo img { width: 100% !important; height: 100% !important; }
+  .alfred-feature-area .alfred-logo__halo { display: none !important; }
   .alfred-feature-area img[src*="alfred-ai"] { width: 72px !important; height: auto !important; }
 
   /* Services + call-back */
