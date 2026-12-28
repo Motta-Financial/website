@@ -3885,3 +3885,163 @@ summary:focus-visible {
   footer .fw-title { font-size: 16px; padding-bottom: 10px !important; }
   footer p, footer li, footer a { font-size: 14px; }
 }
+
+/* ------------------------------------------------------------------
+   Mobile nav drawer — matches the desktop header: cream surface,
+   Inter 500 links in charcoal, deep-green accents, pill actions.
+   The drawer only renders below the desktop breakpoint.
+   ------------------------------------------------------------------ */
+.tgmobile__menu { padding-right: 0 !important; max-width: 300px; }
+.mobile-menu-visible .tgmobile__menu { z-index: 1100 !important; }
+.mobile-menu-visible .tgmobile__menu-backdrop { z-index: 1090 !important; }
+.tgmobile__menu .tgmobile__menu-box {
+  display: flex;
+  flex-direction: column;
+  background: #FAF8F4 !important;
+  box-shadow: -12px 0 32px rgba(29, 32, 25, 0.18);
+  overflow-y: auto;
+}
+.tgmobile__menu-backdrop { background: rgba(29, 32, 25, 0.55) !important; }
+
+/* Logo + close on one row */
+.tgmobile__menu-box .nav-logo {
+  padding: 18px 64px 14px 22px !important;
+  border-bottom: 0 !important;
+}
+.tgmobile__menu-box .nav-logo img { max-width: 112px !important; height: auto; }
+.tgmobile__menu-box .close-btn {
+  position: absolute;
+  top: 16px !important;
+  right: 16px !important;
+  width: 34px !important;
+  height: 34px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(107, 116, 93, 0.12);
+  color: #4A5240 !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  transition: background-color 0.2s ease;
+}
+.tgmobile__menu-box .close-btn:hover { background: rgba(107, 116, 93, 0.22); }
+.tgmobile__menu-box .close-btn i { font-size: 14px; }
+
+/* Tagline was white-on-white; make it a quiet caption */
+.tgmobile__menu-box .tgmobile__search {
+  padding: 0 22px 16px !important;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-box .tgmobile__search p {
+  color: #6B745D !important;
+  font-size: 12px !important;
+  letter-spacing: 0.02em;
+}
+
+/* Links */
+.tgmobile__menu-outer .navigation { border-top: 0 !important; margin: 6px 0 0; }
+.tgmobile__menu-outer .navigation li {
+  position: relative;
+  border-top: 0 !important;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.08) !important;
+}
+.tgmobile__menu-outer .navigation > li > a {
+  display: block;
+  padding: 13px 56px 13px 22px !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  color: #333333 !important;
+  text-transform: none !important;
+  transition: color 0.2s ease;
+}
+.tgmobile__menu-outer .navigation > li > a:hover,
+.tgmobile__menu-outer .navigation > li.open > a { color: #6B745D !important; }
+
+/* Expand toggles: quiet green chevron-style plus */
+.tgmobile__menu-outer .navigation li .dropdown-btn {
+  top: 9px !important;
+  right: 14px !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  transition: background-color 0.2s ease, transform 0.25s ease;
+}
+.tgmobile__menu-outer .navigation li .dropdown-btn:hover { background: rgba(107, 116, 93, 0.12) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn .plus-line { background: #6B745D !important; width: 11px !important; height: 1.5px !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn .plus-line::after { background: #6B745D !important; width: 1.5px !important; height: 11px !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open { transform: none !important; background: rgba(107, 116, 93, 0.12) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open .plus-line { transform: translate(-50%, -50%) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open .plus-line::after { display: none !important; }
+
+/* Sub-menus */
+.tgmobile__menu-outer .navigation li > .sub-menu {
+  padding: 2px 0 10px !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+.tgmobile__menu-outer .navigation li > .sub-menu li { border: 0 !important; }
+.tgmobile__menu-outer .navigation li > .sub-menu li > a {
+  display: block;
+  padding: 7px 22px 7px 34px !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: #5A5F52 !important;
+}
+.tgmobile__menu-outer .navigation li > .sub-menu li > a:hover { color: #4A5240 !important; }
+
+/* Desktop-matching pill actions */
+.motta-drawer-actions {
+  display: flex;
+  gap: 10px;
+  padding: 18px 22px 4px;
+}
+.motta-drawer-btn {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 64px;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.motta-drawer-btn--solid { background: #6B745D; color: #FAF8F4 !important; border: 1px solid #6B745D; }
+.motta-drawer-btn--solid:hover { background: #4A5240; border-color: #4A5240; }
+.motta-drawer-btn--outline { background: transparent; color: #4F573F !important; border: 1px solid rgba(79, 87, 63, 0.45); }
+.motta-drawer-btn--outline:hover { border-color: #4F573F; background: rgba(107, 116, 93, 0.08); }
+
+/* Contact + social footer */
+.tgmobile__menu-box .tgmobile__menu-bottom {
+  margin-top: auto;
+  padding: 18px 22px 22px !important;
+  border-top: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-bottom .contact-info .list-wrap li { margin-bottom: 4px !important; }
+.tgmobile__menu-bottom .contact-info .list-wrap li a {
+  font-size: 13.5px !important;
+  font-weight: 500;
+  color: #4A5240 !important;
+}
+.tgmobile__menu-bottom .social-links .list-wrap { gap: 8px; margin-top: 12px; }
+.tgmobile__menu-bottom .social-links .list-wrap li a {
+  width: 32px !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  border: 1px solid rgba(79, 87, 63, 0.3) !important;
+  background: transparent !important;
+  color: #4F573F !important;
+  font-size: 13px !important;
+}
+.tgmobile__menu-bottom .social-links .list-wrap li a:hover { background: #6B745D !important; color: #FAF8F4 !important; border-color: #6B745D !important; }

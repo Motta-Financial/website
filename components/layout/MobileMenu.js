@@ -121,12 +121,21 @@ export default function MobileMenu() {
         </li>
 
         <li>
-          <IntakeButton className="motta-intake-link" source="mobile-nav">Become a Client</IntakeButton>
-        </li>
-        <li>
           <Link href="/contact">Contact</Link>
         </li>
       </ul>
+      <div className="motta-drawer-actions">
+        <IntakeButton
+          className="motta-drawer-btn motta-drawer-btn--solid"
+          source="mobile-nav"
+          ariaLabel="Open new client intake form"
+        >
+          Intake Form
+        </IntakeButton>
+        <Link href="/login" className="motta-drawer-btn motta-drawer-btn--outline">
+          Log In
+        </Link>
+      </div>
     </>
   );
 }
