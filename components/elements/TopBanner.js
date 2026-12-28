@@ -1,23 +1,19 @@
 'use client';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import AlfredLogo from './AlfredLogo';
 
 const MESSAGES = [
   {
-    pill: 'ALFRED Ai',
     text: 'Routine tax prep, drafted in minutes — so our CPAs can spend their time on planning, not data entry. Powered by ALFRED, our proprietary AI.',
     cta: 'See how it works →',
     href: '/about',
   },
   {
-    pill: 'Featured by Intuit',
     text: 'Intuit featured Motta in an official ProConnect Tax case study on how we built a scalable practice with automation and ALFRED Ai.',
     cta: 'Read the case study →',
     href: '/news/press/proconnect-case-study',
   },
   {
-    pill: 'Now booking',
     text: 'Now booking TY2026 planning conversations from our Boston and Las Vegas offices.',
     cta: 'Boot up your engagement →',
     href: '#intake',
@@ -44,11 +40,47 @@ export default function TopBanner() {
     if (paused) return undefined;
     const id = setInterval(() => {
       setIndex((i) => (i + 1) % MESSAGES.length);
-    }, 6000);
+    }, 28000);
     return () => clearInterval(id);
   }, [paused]);
 
   const msg = MESSAGES[index];
+
+  const renderAnnouncement = (isDuplicate = false) => (
+    <div
+      className="motta-topbanner__track"
+      aria-hidden={isDuplicate || undefined}
+    >
+      <span className="motta-topbanner__msg">{msg.text}</span>
+    </div>
+  );
+
+  const renderCallToAction = () => {
+    if (msg.intake) {
+      return (
+        <a
+          href="#intake"
+          className="motta-topbanner__cta"
+          onClick={(e) => {
+            e.preventDefault();
+            window.dispatchEvent(
+              new CustomEvent('motta:open-intake', {
+                detail: { source: msg.source || 'top banner' },
+              })
+            );
+          }}
+        >
+          {msg.cta}
+        </a>
+      );
+    }
+
+    return (
+      <Link href={msg.href} className="motta-topbanner__cta">
+        {msg.cta}
+      </Link>
+    );
+  };
 
   return (
     <div
@@ -67,40 +99,13 @@ export default function TopBanner() {
       aria-label="Site announcements"
     >
       <div className="motta-topbanner__inner">
-        <div key={index} className="motta-topbanner__track motta-topbanner__fade">
-          <span className="motta-topbanner__pill">
-            {msg.pill === 'ALFRED Ai' ? (
-              <AlfredLogo size={16} className="alfred-logo--invert motta-topbanner__pill-logo" />
-            ) : null}
-            {msg.pill}
-          </span>
-          <span
-            className="motta-topbanner__msg"
-            dangerouslySetInnerHTML={{
-              __html: `${msg.text}`,
-            }}
-          />
-          {msg.intake ? (
-            <a
-              href="#intake"
-              className="motta-topbanner__cta"
-              onClick={(e) => {
-                e.preventDefault();
-                window.dispatchEvent(
-                  new CustomEvent('motta:open-intake', {
-                    detail: { source: msg.source || 'top banner' },
-                  })
-                );
-              }}
-            >
-              {msg.cta}
-            </a>
-          ) : (
-            <Link href={msg.href} className="motta-topbanner__cta">
-              {msg.cta}
-            </Link>
-          )}
+        <div className="motta-topbanner__ticker-window">
+          <div key={index} className="motta-topbanner__ticker">
+            {renderAnnouncement()}
+            {renderAnnouncement(true)}
+          </div>
         </div>
+        {renderCallToAction()}
         <div className="motta-topbanner__dots" role="group" aria-label="Announcements">
           <button
             type="button"

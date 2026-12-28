@@ -104,7 +104,7 @@ const ORGANIZATION_JSON_LD = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${outfit.variable}`}>
+      <head>
         <script
           type="application/ld+json"
           // `<` is escaped so the JSON can never close the script tag.
@@ -112,6 +112,11 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify(ORGANIZATION_JSON_LD).replace(/</g, '\\u003c'),
           }}
         />
+      </head>
+      {/* Preview tooling and browser extensions inject nodes into <body>;
+          keeping it free of leading server-only markup avoids hydration
+          mismatches when they do. */}
+      <body className={`${inter.variable} ${outfit.variable}`} suppressHydrationWarning>
         {children}
       </body>
     </html>

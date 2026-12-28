@@ -45,16 +45,65 @@
 .motta-topbanner__inner {
   display: flex;
   align-items: center;
-  justify-content: center;
   min-height: 38px;
-  padding: 8px 56px;
-  text-align: center;
+  padding: 0 20px;
   position: relative;
+  overflow: hidden;
+}
+.motta-topbanner__ticker-window {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-right: 215px;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, #000 0%, #000 78%, transparent 100%);
+}
+.motta-topbanner__ticker {
+  display: flex;
+  width: max-content;
+  animation: motta-banner-marquee 28s linear infinite;
+  will-change: transform;
 }
 .motta-topbanner__track {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  flex: 0 0 auto;
+  gap: 12px;
+  padding-right: 48px;
+  white-space: nowrap;
+}
+@keyframes motta-banner-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.motta-topbanner__cta {
+  position: absolute;
+  right: 100px;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+  padding: 4px 0 4px 18px;
+  background: linear-gradient(90deg, transparent, #25291f 18%);
+  color: var(--motta-alfred-glow);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.motta-topbanner__cta:hover,
+.motta-topbanner__cta:focus-visible {
+  color: var(--motta-warm);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.motta-topbanner:hover .motta-topbanner__ticker,
+.motta-topbanner:focus-within .motta-topbanner__ticker {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motta-topbanner__ticker-window { overflow-x: auto; mask-image: none; }
+  .motta-topbanner__ticker { animation: none; will-change: auto; }
+  .motta-topbanner__track[aria-hidden="true"] { display: none; }
 }
 .motta-topbanner__pill {
   display: inline-flex;
@@ -178,13 +227,9 @@
   transition: transform 0.4s ease;
 }
 .alfred-companion:hover .alfred-companion__core {
-  transform: scale(1.06);
   box-shadow:
     0 0 0 1px rgba(107, 116, 93, 0.45),
     0 14px 36px rgba(79, 87, 63, 0.45);
-}
-.alfred-companion:hover .alfred-companion__core img {
-  transform: translateY(0) scale(1.04);
 }
 .alfred-companion__ring {
   position: absolute;
@@ -1810,9 +1855,7 @@ main select:focus {
   filter: drop-shadow(0 8px 18px rgba(79, 87, 63, 0.35));
   transition: transform 0.3s ease;
 }
-.alfred-companion:hover .alfred-companion__mark {
-  transform: scale(1.06);
-}
+
 .alfred-companion[data-state="excited"] .alfred-companion__mark {
   animation: alfred-bounce 0.6s ease;
 }
@@ -3620,4 +3663,572 @@ summary:focus-visible {
     transition-duration: 0.01ms !important;
     transition-delay: 0s !important;
   }
+}
+
+/* =====================================================================
+   Mobile parity — intake form + ALFRED
+   ---------------------------------------------------------------------
+   Phones get the SAME layout as desktop, just tighter: paired fields stay
+   side-by-side, City/State/ZIP stay on one row, and the nested card
+   padding is trimmed so the form keeps its width. Inputs stay at 16px so
+   iOS Safari doesn't zoom on focus.
+   ================================================================== */
+@media (max-width: 767.98px) {
+  .motta-intake-page__grid { padding: 16px 12px 12px; gap: 16px; }
+  .motta-intake-page__rail { gap: 10px; }
+  .motta-intake-page__brand { font-size: 18px; }
+  .motta-intake-page__brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 7px; }
+  .motta-intake-page__eyebrow { font-size: 10px; padding: 4px 10px; }
+  .motta-intake-page__title { font-size: 24px; }
+  .motta-intake-page__lede { font-size: 14px; line-height: 1.55; max-width: none; }
+  .motta-intake-page__bullets { gap: 6px; margin-top: 2px; }
+  .motta-intake-page__bullets li { padding: 8px 10px; gap: 10px; font-size: 12.5px; line-height: 1.45; border-radius: 10px; }
+  .motta-intake-page__bullet-icon { width: 26px; height: 26px; }
+  .motta-intake-page__bullet-icon svg { width: 14px; height: 14px; }
+  .motta-intake-page__rail-foot { font-size: 12.5px; margin: 0; }
+  .motta-intake-page__form { padding: 14px 10px 12px; border-radius: 14px; }
+  .motta-intake-page__foot { padding: 10px 12px 20px; font-size: 12px; }
+
+  .motta-intake-section { padding: 14px 12px; border-radius: 12px; }
+  .motta-intake-section__head { gap: 10px; margin-bottom: 4px; }
+  .motta-intake-section__eyebrow { font-size: 10.5px; }
+  .motta-intake-section__title { font-size: 18px; }
+  .motta-intake-section__sub { font-size: 12.5px; line-height: 1.45; }
+  .motta-intake-section__body { gap: 10px; }
+
+  /* Keep the desktop column structure instead of stacking everything. */
+  .motta-intake-form .row { --bs-gutter-x: 10px; --bs-gutter-y: 0; }
+  .motta-intake-form .row > .col-md-6 { flex: 0 0 auto; width: 50%; }
+  .motta-intake-form .row > .col-md-5 { flex: 0 0 auto; width: 41.6667%; }
+  .motta-intake-form .row > .col-md-4 { flex: 0 0 auto; width: 33.3333%; }
+  .motta-intake-form .row > .col-md-3 { flex: 0 0 auto; width: 25%; }
+  /* City / State / ZIP: give State room for its "Select…" placeholder. */
+  .motta-intake-form .row > .col-md-5 { width: 38%; }
+  .motta-intake-form .row > .col-md-5 + .col-md-4 { width: 35%; }
+  .motta-intake-form .row > .col-md-4 + .col-md-3 { width: 27%; }
+  /* Labels in a row can wrap to different heights; pin inputs to the
+     bottom so paired fields still line up like they do on desktop. */
+  .motta-intake-form .row > [class*="col-"] { display: flex; }
+  .motta-intake-form .row > [class*="col-"] > .form-grp { display: flex; flex-direction: column; width: 100%; }
+  .motta-intake-form .row > [class*="col-"] > .form-grp > input,
+  .motta-intake-form .row > [class*="col-"] > .form-grp > select { margin-top: auto; }
+
+  .motta-intake-form .form-grp,
+  .motta-intake-page__form .form-grp { margin-bottom: 12px; }
+  .motta-intake-form .form-grp label,
+  .motta-intake-page__form .form-grp label { font-size: 12.5px; line-height: 1.35; margin-bottom: 5px; }
+  .motta-intake-form .form-grp input,
+  .motta-intake-form .form-grp select,
+  .motta-intake-form .form-grp textarea,
+  .motta-intake-page__form .form-grp input,
+  .motta-intake-page__form .form-grp select,
+  .motta-intake-page__form .form-grp textarea {
+    font-size: 16px;
+    padding: 9px 10px;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+  .motta-intake-form .form-grp select,
+  .motta-intake-page__form .form-grp select { padding-right: 22px; background-position: right 6px center; }
+
+  .motta-intake-pillgroup { gap: 8px; }
+  .motta-intake-pillgroup__label { font-size: 12.5px; }
+  .motta-intake-pillgroup__pills { gap: 6px; }
+  .motta-intake-pill { font-size: 12.5px; padding: 6px 10px; gap: 6px; }
+
+  .motta-intake-consent__row { font-size: 13px; }
+  .motta-intake-consent__note { font-size: 11.5px; }
+
+  /* Footer stays a single row, like desktop. */
+  .motta-intake-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .motta-intake-footer__meta { font-size: 11.5px; line-height: 1.4; flex: 1 1 auto; }
+  .motta-intake-submit.btn { flex: 0 0 auto; font-size: 13px; padding: 10px 14px; white-space: nowrap; }
+}
+
+/* ALFRED floats as a small circular button on phones, inset from the
+   right edge so it reads as a tappable control, not a clipped tab. */
+@media (max-width: 575px) {
+  .alfred-companion {
+    right: 14px;
+    bottom: 150px;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--motta-warm, #EAE6E1) !important;
+    border: 1px solid rgba(107, 116, 93, 0.28);
+    border-radius: 50%;
+    box-shadow: 0 6px 18px rgba(43, 47, 36, 0.18);
+  }
+  .alfred-companion .alfred-logo.alfred-companion__mark {
+    filter: none;
+    width: 26px !important;
+    height: 30px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .alfred-companion .alfred-companion__mark .alfred-logo__img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+  }
+  .alfred-companion .alfred-companion__mark .alfred-logo__halo { display: none; }
+}
+
+/* ------------------------------------------------------------------
+   Phone compaction: drop generic stock photography, shrink logos and
+   type, and tighten section rhythm so pages read like a scaled-down
+   desktop instead of a stretched poster. Desktop is untouched.
+   ------------------------------------------------------------------ */
+@media (max-width: 767.98px) {
+  /* Announcement bar */
+  .motta-topbanner__inner { min-height: 36px; padding: 0 14px; }
+  .motta-topbanner__ticker-window {
+    margin-right: 112px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+  }
+  .motta-topbanner__track { gap: 10px; padding-right: 36px; }
+  .motta-topbanner__msg { font-size: 11.5px; line-height: 1.4; }
+  .motta-topbanner__cta { right: 12px; padding-left: 0; font-size: 11px; line-height: 1.4; background: none; }
+
+  /* Header: logo + menu toggle on a single slim row */
+  .tg-header__area { padding: 8px 0 !important; }
+  .tg-header__area .tgmenu__nav { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .tg-header__area .tgmenu__nav .logo { flex: 0 1 auto; min-width: 0; }
+  .tg-header__area .tgmenu__nav .logo img { width: auto; max-width: 118px; max-height: 32px; }
+  .tg-header__area .mobile-nav-toggler { flex: 0 0 auto; width: 38px; height: 38px; margin: 0 !important; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
+  .tg-header__area .mobile-nav-toggler svg { width: 14px; height: 14px; }
+
+  /* Hero: Motta green instead of a stock office photo */
+  .slider__area .slider__bg { background-image: none !important; background-color: #4A5240; }
+  .slider__area .slider__shape { display: none; }
+  .slider__area .slider__single { padding-top: 40px !important; padding-bottom: 56px !important; min-height: 0 !important; }
+  .slider__area .slider__slogan { font-size: 27px !important; line-height: 1.15; }
+  .slider__area h2.title { font-size: 24px !important; line-height: 1.2; }
+  .slider__area p { font-size: 14px; line-height: 1.55; }
+  .slider__area .slider__single .slider__content { padding-left: 18px; padding-right: 18px; }
+  .slider__area .slider__content .slider__pill-row { justify-content: center; gap: 6px; margin-bottom: 18px !important; }
+  .slider__area .slider__content .alfred-mark,
+  .slider__area .slider__content .sub-title {
+    height: 24px !important;
+    min-height: 0 !important;
+    padding: 0 10px !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    letter-spacing: 0.12em;
+    gap: 6px;
+    border-width: 1px;
+  }
+  .slider__area .slider__content .alfred-mark--with-logo { padding-left: 4px !important; }
+  .slider__area .slider__content .alfred-mark img { width: 16px !important; height: 16px !important; }
+  .slider__area .slider__content .alfred-mark:not(.alfred-mark--with-logo)::before { width: 5px; height: 5px; }
+  .slider__area .slider__single .slider__content .btn {
+    min-height: 40px;
+    padding-left: 18px;
+    padding-right: 18px;
+    font-size: 12.5px;
+    margin: 0 0 8px !important;
+  }
+  .slider__area .slider__single .slider__content .btn svg { width: 16px; height: auto; }
+
+  /* About: drop the stock team photo, keep the copy */
+  .about__area-two { padding: 48px 0 40px !important; }
+  .about__area-two .about__img-wrap-two { display: none; }
+  .about__area-two .col-lg-6.col-md-8 { display: none; }
+  .about__area-two .about__content-two { margin-top: 0 !important; }
+  .about__area-two .about__list-box .list-wrap li { font-size: 15px !important; line-height: 1.4; margin-bottom: 10px; gap: 10px; }
+  .about__area-two .about__list-box .list-wrap li i { transform: scale(0.8); }
+
+  /* Shared section titles and body copy */
+  .section-title .title,
+  .section-title h2.title { font-size: 24px !important; line-height: 1.22; }
+  .section-title .sub-title { font-size: 12px; }
+  .about__area-two p,
+  .alfred-feature-area p,
+  .call-back-area p { font-size: 14.5px; line-height: 1.55; }
+
+  /* ALFRED feature */
+  .alfred-feature-area { padding: 48px 0 56px !important; }
+  .alfred-feature-area h2.title { font-size: 20px !important; line-height: 1.25 !important; margin-bottom: 12px !important; }
+  .alfred-feature-area h4 { font-size: 15px !important; margin-bottom: 6px !important; }
+  .alfred-feature-area p { font-size: 13.5px !important; line-height: 1.55 !important; }
+  .alfred-feature-area .section-title p,
+  .alfred-feature-area h2.title + p { font-size: 14px !important; line-height: 1.55 !important; }
+  .alfred-feature-area h2.title ~ p { font-size: 14px !important; line-height: 1.55 !important; }
+  .alfred-feature-area .alfred-logo { width: 64px !important; height: 64px !important; }
+  .alfred-feature-area .alfred-logo img { width: 100% !important; height: 100% !important; }
+  .alfred-feature-area .alfred-logo__halo { display: none !important; }
+  .alfred-feature-area img[src*="alfred-ai"] { width: 72px !important; height: auto !important; }
+
+  /* Services + call-back */
+  .services__area-three { padding: 48px 0 32px !important; }
+  .services__area-three h2.title:not(.section-title .title) { font-size: 16px; }
+  .services__area-three p { font-size: 13.5px; }
+  .services__area-three .cards-container > .card-wrapper,
+  .services__area-three .services__item-three { width: 100% !important; max-width: 100% !important; min-width: 0 !important; flex: 0 0 100%; margin-left: 0 !important; margin-right: 0 !important; }
+  .call-back-area { padding: 48px 0 44px !important; }
+  .call-back-area h2.title { font-size: 24px !important; }
+
+  /* Footer */
+  footer .logo img,
+  .footer__area .logo img { max-width: 110px; height: auto; }
+  footer .fw-title { font-size: 16px; padding-bottom: 10px !important; }
+  footer p, footer li, footer a { font-size: 14px; }
+}
+
+/* ------------------------------------------------------------------
+   Mobile nav drawer — matches the desktop header: cream surface,
+   Inter 500 links in charcoal, deep-green accents, pill actions.
+   The drawer only renders below the desktop breakpoint.
+   ------------------------------------------------------------------ */
+.tgmobile__menu { padding-right: 0 !important; max-width: 300px; }
+.mobile-menu-visible .tgmobile__menu { z-index: 1100 !important; }
+.mobile-menu-visible .tgmobile__menu-backdrop { z-index: 1090 !important; }
+.tgmobile__menu .tgmobile__menu-box {
+  display: flex;
+  flex-direction: column;
+  background: #FAF8F4 !important;
+  box-shadow: -12px 0 32px rgba(29, 32, 25, 0.18);
+  overflow-y: auto;
+}
+.tgmobile__menu-backdrop { background: rgba(29, 32, 25, 0.55) !important; }
+
+/* Logo + close on one row */
+.tgmobile__menu-box .nav-logo {
+  padding: 18px 64px 14px 22px !important;
+  border-bottom: 0 !important;
+}
+.tgmobile__menu-box .nav-logo img { max-width: 112px !important; height: auto; }
+.tgmobile__menu-box .close-btn {
+  position: absolute;
+  top: 16px !important;
+  right: 16px !important;
+  width: 34px !important;
+  height: 34px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(107, 116, 93, 0.12);
+  color: #4A5240 !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  transition: background-color 0.2s ease;
+}
+.tgmobile__menu-box .close-btn:hover { background: rgba(107, 116, 93, 0.22); }
+.tgmobile__menu-box .close-btn i { font-size: 14px; }
+
+/* Tagline was white-on-white; make it a quiet caption */
+.tgmobile__menu-box .tgmobile__search {
+  padding: 0 22px 16px !important;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-box .tgmobile__search p {
+  color: #6B745D !important;
+  font-size: 12px !important;
+  letter-spacing: 0.02em;
+}
+
+/* Links */
+.tgmobile__menu-outer .navigation { border-top: 0 !important; margin: 6px 0 0; }
+.tgmobile__menu-outer .navigation li {
+  position: relative;
+  border-top: 0 !important;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.08) !important;
+}
+.tgmobile__menu-outer .navigation > li > a {
+  display: block;
+  padding: 13px 56px 13px 22px !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  color: #333333 !important;
+  text-transform: none !important;
+  transition: color 0.2s ease;
+}
+.tgmobile__menu-outer .navigation > li > a:hover,
+.tgmobile__menu-outer .navigation > li.open > a { color: #6B745D !important; }
+
+/* Expand toggles: quiet green chevron-style plus */
+.tgmobile__menu-outer .navigation li .dropdown-btn {
+  top: 9px !important;
+  right: 14px !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  transition: background-color 0.2s ease, transform 0.25s ease;
+}
+.tgmobile__menu-outer .navigation li .dropdown-btn:hover { background: rgba(107, 116, 93, 0.12) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn .plus-line { background: #6B745D !important; width: 11px !important; height: 1.5px !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn .plus-line::after { background: #6B745D !important; width: 1.5px !important; height: 11px !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open { transform: none !important; background: rgba(107, 116, 93, 0.12) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open .plus-line { transform: translate(-50%, -50%) !important; }
+.tgmobile__menu-outer .navigation li .dropdown-btn.open .plus-line::after { display: none !important; }
+
+/* Sub-menus */
+.tgmobile__menu-outer .navigation li > .sub-menu {
+  padding: 2px 0 10px !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+.tgmobile__menu-outer .navigation li > .sub-menu li { border: 0 !important; }
+.tgmobile__menu-outer .navigation li > .sub-menu li > a {
+  display: block;
+  padding: 7px 22px 7px 34px !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: #5A5F52 !important;
+}
+.tgmobile__menu-outer .navigation li > .sub-menu li > a:hover { color: #4A5240 !important; }
+
+/* Desktop-matching pill actions */
+.motta-drawer-actions {
+  display: flex;
+  gap: 10px;
+  padding: 18px 22px 4px;
+}
+.motta-drawer-btn {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 64px;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.motta-drawer-btn--solid { background: #6B745D; color: #FAF8F4 !important; border: 1px solid #6B745D; }
+.motta-drawer-btn--solid:hover { background: #4A5240; border-color: #4A5240; }
+.motta-drawer-btn--outline { background: transparent; color: #4F573F !important; border: 1px solid rgba(79, 87, 63, 0.45); }
+.motta-drawer-btn--outline:hover { border-color: #4F573F; background: rgba(107, 116, 93, 0.08); }
+
+/* Contact + social footer */
+.tgmobile__menu-box .tgmobile__menu-bottom {
+  margin-top: auto;
+  padding: 18px 22px 22px !important;
+  border-top: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-bottom .contact-info .list-wrap li { margin-bottom: 4px !important; }
+.tgmobile__menu-bottom .contact-info .list-wrap li a {
+  font-size: 13.5px !important;
+  font-weight: 500;
+  color: #4A5240 !important;
+}
+.tgmobile__menu-bottom .social-links .list-wrap { gap: 8px; margin-top: 12px; }
+.tgmobile__menu-bottom .social-links .list-wrap li a {
+  width: 32px !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  border: 1px solid rgba(79, 87, 63, 0.3) !important;
+  background: transparent !important;
+  color: #4F573F !important;
+  font-size: 13px !important;
+}
+.tgmobile__menu-bottom .social-links .list-wrap li a:hover { background: #6B745D !important; color: #FAF8F4 !important; border-color: #6B745D !important; }
+
+/* Drawer: slim top bar holds only the close button; brand lives in the footer */
+.tgmobile__menu-box .motta-drawer-top {
+  flex: 0 0 auto;
+  height: 66px;
+  border-bottom: 1px solid rgba(74, 82, 64, 0.12);
+}
+.tgmobile__menu-box .tgmobile__menu-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.motta-drawer-brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.motta-drawer-brand img { display: block; width: 104px; height: auto; }
+.motta-drawer-brand p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: #6B745D;
+}
+.tgmobile__menu-bottom .social-links .list-wrap { margin-top: 0 !important; }
+.tgmobile__menu-bottom .social-links { flex: 0 0 auto; }
+.tgmobile__menu-bottom .social-links .list-wrap { display: flex !important; flex-direction: row; gap: 8px; }
+.tgmobile__menu-bottom .social-links .list-wrap li { margin: 0 !important; }
+
+/* Drawer top: "Want to work with us?" invite beside the close button */
+.tgmobile__menu-box .motta-drawer-top {
+  display: flex;
+  align-items: center;
+  padding: 0 64px 0 22px;
+}
+.motta-drawer-invite { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.motta-drawer-invite__eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8E9B79;
+  line-height: 1.3;
+}
+.motta-drawer-invite__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #4A5240 !important;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.motta-drawer-invite__cta i { font-size: 12px; transition: transform 0.2s ease; }
+.motta-drawer-invite__cta:hover { color: #6B745D !important; }
+.motta-drawer-invite__cta:hover i { transform: translateX(3px); }
+.motta-drawer-invite__cta:focus-visible { outline: 2px solid #6B745D; outline-offset: 3px; border-radius: 4px; }
+.motta-drawer-actions .motta-drawer-btn--outline { flex: 1 1 100%; }
+
+/* ------------------------------------------------------------------
+   Intake form: one question per line at every width, a centered custom
+   select chevron, slightly smaller type, and a stacked submit footer.
+   ------------------------------------------------------------------ */
+.motta-intake-form .row { --bs-gutter-x: 0; --bs-gutter-y: 0; row-gap: 14px; }
+.motta-intake-form .row > [class*="col-"] { flex: 0 0 100% !important; width: 100% !important; max-width: 100%; display: block !important; }
+.motta-intake-form .row > [class*="col-"] > .form-grp { display: block !important; margin-bottom: 0 !important; }
+
+.motta-intake-form .form-grp select,
+.motta-intake-page__form .form-grp select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 4.5L6 8l3.5-3.5' stroke='%234F573F' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 12px 12px !important;
+  padding-right: 40px !important;
+  cursor: pointer;
+}
+
+.motta-intake-section__title { font-size: 20px; }
+.motta-intake-section__sub { font-size: 13px; }
+.motta-intake-section__eyebrow { font-size: 11.5px; }
+.motta-intake-form .form-grp label { font-size: 13px; margin-bottom: 6px; letter-spacing: 0.01em; }
+.motta-intake-form .form-grp input,
+.motta-intake-form .form-grp select,
+.motta-intake-form .form-grp textarea { font-size: 14px; padding-top: 11px; padding-bottom: 11px; }
+.motta-intake-pillgroup__label { font-size: 13px; }
+.motta-intake-pill { font-size: 13px; }
+.motta-intake-consent__row { font-size: 13px; }
+
+.motta-intake-footer,
+.motta-intake-form .motta-intake-footer {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  padding: 16px !important;
+}
+.motta-intake-footer__meta { font-size: 12.5px !important; line-height: 1.5 !important; text-align: center; }
+.motta-intake-submit.btn {
+  width: 100%;
+  font-size: 14px !important;
+  padding: 12px 18px !important;
+  box-shadow: 0 4px 12px rgba(43, 47, 36, 0.16);
+}
+
+@media (max-width: 767.98px) {
+  .motta-intake-section__title { font-size: 17px; }
+  .motta-intake-section__sub { font-size: 12.5px; }
+  .motta-intake-form .row { row-gap: 12px; }
+  .motta-intake-form .form-grp label { font-size: 12.5px; }
+  .motta-intake-form .form-grp input,
+  .motta-intake-form .form-grp select,
+  .motta-intake-form .form-grp textarea { font-size: 14px !important; line-height: 1.45; padding: 10px 12px; }
+  .motta-intake-form .form-grp input::placeholder,
+  .motta-intake-form .form-grp textarea::placeholder { font-size: 14px; }
+  .motta-intake-form .form-grp select { padding-right: 38px !important; background-position: right 12px center !important; }
+}
+
+/* Intake: tighten the required-fields note, shrink "Other" input, soften consent note */
+.motta-intake-form > p:first-of-type { margin: 0 0 -10px !important; font-size: 12px; }
+.motta-intake-other-input input {
+  font-size: 14px !important;
+  line-height: 1.45;
+  padding: 10px 12px !important;
+}
+.motta-intake-other-input input::placeholder { font-size: 14px; }
+.motta-intake-consent__note {
+  font-size: 11.5px !important;
+  font-style: italic;
+  line-height: 1.5 !important;
+}
+@media (max-width: 767.98px) {
+  .motta-intake-consent__note { font-size: 11px !important; }
+}
+
+/* Hero eyebrow: one quiet line of small caps — rule, kicker, slash, tag.
+   Replaces the stacked pills so every slide reads the same way. */
+.slider__content .slider__eyebrow {
+  display: block;
+  margin: 0 0 18px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(250, 248, 244, 0.68);
+}
+.slider__content .slider__eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  margin-right: 12px;
+  vertical-align: middle;
+  background: #B5BFA8;
+}
+.slider__eyebrow-kicker { color: #B5BFA8; font-weight: 600; }
+.slider__eyebrow-tag::before {
+  content: "/";
+  margin: 0 10px;
+  color: rgba(181, 191, 168, 0.55);
+  font-weight: 400;
+}
+@media (max-width: 767.98px) {
+  .slider__content .slider__eyebrow {
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .slider__content .slider__eyebrow::before { width: 18px; margin-right: 8px; }
+  .slider__eyebrow-tag::before { margin: 0 7px; }
+}
+@media (max-width: 767.98px) {
+  .slider__content .slider__eyebrow { line-height: 1.5; }
+  .slider__content .slider__eyebrow::before { display: none; }
+  .slider__eyebrow-kicker,
+  .slider__eyebrow-tag { display: block; white-space: nowrap; }
+  .slider__eyebrow-tag { margin-top: 2px; font-size: 10px; color: rgba(250, 248, 244, 0.6); }
+  .slider__eyebrow-tag::before { content: none; }
 }

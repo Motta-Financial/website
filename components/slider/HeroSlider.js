@@ -5,7 +5,6 @@ import Image from 'next/image';
 import ReactDOM from 'react-dom';
 import { A11y, Autoplay, EffectFade, Pagination } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import AlfredLogo from '@/components/elements/AlfredLogo';
 import IntakeButton from '@/components/intake/IntakeButton';
 
 // Applied inline (not via the data-background hook) so every slide is
@@ -224,12 +223,9 @@ export default function HeroSlider() {
             <div className="row">
               <div className="col-lg-7">
                 <div className="slider__content">
-                  <div className="slider__pill-row">
-                    <span className="alfred-mark alfred-mark--with-logo">
-                      <AlfredLogo size={26} className="alfred-logo--invert" />
-                      Powered by ALFRED Ai
-                    </span>
-                    <span className="sub-title">Tax · Accounting · Advisory</span>
+                  <div className="slider__eyebrow">
+                    <span className="slider__eyebrow-kicker">Powered by ALFRED Ai</span>
+                    <span className="slider__eyebrow-tag">Tax · Accounting · Advisory</span>
                   </div>
                   <h1 className="title slider__slogan">
                     No Need to Worry, my{' '}
@@ -278,9 +274,9 @@ export default function HeroSlider() {
               <div className="row align-items-center">
                 <div className="col-lg-7">
                   <div className="slider__content">
-                    <div className="slider__pill-row">
-                      <span className="alfred-mark">{story.kicker}</span>
-                      <span className="sub-title">{story.tag}</span>
+                    <div className="slider__eyebrow">
+                      <span className="slider__eyebrow-kicker">{story.kicker}</span>
+                      <span className="slider__eyebrow-tag">{story.tag}</span>
                     </div>
                     <h2 className="title">{story.title}</h2>
                     <p>{story.body}</p>

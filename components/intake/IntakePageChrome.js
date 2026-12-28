@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect } from 'react';
 
 /**
@@ -29,10 +30,10 @@ export default function IntakePageChrome({ source, children }) {
     <main className="motta-intake-page">
       <div className="motta-intake-page__grid">
         <aside className="motta-intake-page__rail">
-          <a className="motta-intake-page__brand" href="https://motta.cpa">
+          <Link className="motta-intake-page__brand" href="/" aria-label="Motta home">
             <span className="motta-intake-page__brand-mark" aria-hidden="true">M</span>
             <span className="motta-intake-page__brand-word">Motta</span>
-          </a>
+          </Link>
 
           <span className="motta-intake-page__eyebrow">
             <span className="motta-intake-page__eyebrow-dot" aria-hidden="true" />
@@ -105,9 +106,9 @@ export default function IntakePageChrome({ source, children }) {
       </div>
 
       <footer className="motta-intake-page__foot">
-        <a href="https://motta.cpa" className="motta-intake-page__back-link">
-          ← Back to motta.cpa
-        </a>
+        <Link href="/" className="motta-intake-page__back-link">
+          ← Back to Motta
+        </Link>
         <span className="motta-intake-page__foot-meta">
           © {new Date().getFullYear()} Motta · Encrypted in transit
         </span>
