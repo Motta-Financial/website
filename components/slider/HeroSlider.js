@@ -101,7 +101,15 @@ const swiperOptions = {
 // On phones the hero is swiped by hand, so slides move with the finger and
 // snap into place instead of cross-fading. Desktop keeps the fade.
 const PHONE_QUERY = '(max-width: 767.98px)';
-const phoneSwiperOptions = { effect: 'slide', speed: 450 };
+// A short flick or a quarter-width drag commits to the next story; the small
+// threshold keeps a vertical page scroll from nudging the slider sideways.
+const phoneSwiperOptions = {
+  effect: 'slide',
+  speed: 520,
+  threshold: 6,
+  longSwipesRatio: 0.25,
+  resistanceRatio: 0.6,
+};
 
 function subscribeToPhoneQuery(onChange) {
   const query = window.matchMedia(PHONE_QUERY);
