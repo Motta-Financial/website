@@ -3783,11 +3783,14 @@ summary:focus-visible {
 @media (max-width: 767.98px) {
   /* Announcement bar */
   .motta-topbanner__inner { min-height: 36px; padding: 0 14px; }
-  .motta-topbanner__ticker-window { margin-right: 124px; }
+  .motta-topbanner__ticker-window {
+    margin-right: 112px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+  }
   .motta-topbanner__track { gap: 10px; padding-right: 36px; }
-  .motta-topbanner__msg,
-  .motta-topbanner__cta { font-size: 11.5px; line-height: 1.4; }
-  .motta-topbanner__cta { right: 14px; padding-left: 14px; }
+  .motta-topbanner__msg { font-size: 11.5px; line-height: 1.4; }
+  .motta-topbanner__cta { right: 12px; padding-left: 0; font-size: 11px; line-height: 1.4; background: none; }
 
   /* Header: logo + menu toggle on a single slim row */
   .tg-header__area { padding: 8px 0 !important; }
@@ -3804,8 +3807,30 @@ summary:focus-visible {
   .slider__area .slider__slogan { font-size: 27px !important; line-height: 1.15; }
   .slider__area h2.title { font-size: 24px !important; line-height: 1.2; }
   .slider__area p { font-size: 14px; line-height: 1.55; }
-  .slider__area .sub-title { font-size: 10px; }
-  .slider__area .btn { font-size: 13px; }
+  .slider__area .slider__single .slider__content { padding-left: 18px; padding-right: 18px; }
+  .slider__area .slider__content .slider__pill-row { justify-content: center; gap: 6px; margin-bottom: 18px !important; }
+  .slider__area .slider__content .alfred-mark,
+  .slider__area .slider__content .sub-title {
+    height: 24px !important;
+    min-height: 0 !important;
+    padding: 0 10px !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    letter-spacing: 0.12em;
+    gap: 6px;
+    border-width: 1px;
+  }
+  .slider__area .slider__content .alfred-mark--with-logo { padding-left: 4px !important; }
+  .slider__area .slider__content .alfred-mark img { width: 16px !important; height: 16px !important; }
+  .slider__area .slider__content .alfred-mark:not(.alfred-mark--with-logo)::before { width: 5px; height: 5px; }
+  .slider__area .slider__single .slider__content .btn {
+    min-height: 40px;
+    padding-left: 18px;
+    padding-right: 18px;
+    font-size: 12.5px;
+    margin: 0 0 8px !important;
+  }
+  .slider__area .slider__single .slider__content .btn svg { width: 16px; height: auto; }
 
   /* About: drop the stock team photo, keep the copy */
   .about__area-two { padding: 48px 0 40px !important; }
