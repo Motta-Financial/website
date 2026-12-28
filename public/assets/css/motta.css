@@ -3621,3 +3621,107 @@ summary:focus-visible {
     transition-delay: 0s !important;
   }
 }
+
+/* =====================================================================
+   Mobile parity — intake form + ALFRED
+   ---------------------------------------------------------------------
+   Phones get the SAME layout as desktop, just tighter: paired fields stay
+   side-by-side, City/State/ZIP stay on one row, and the nested card
+   padding is trimmed so the form keeps its width. Inputs stay at 16px so
+   iOS Safari doesn't zoom on focus.
+   ================================================================== */
+@media (max-width: 767.98px) {
+  .motta-intake-page__grid { padding: 16px 12px 12px; gap: 16px; }
+  .motta-intake-page__rail { gap: 10px; }
+  .motta-intake-page__brand { font-size: 18px; }
+  .motta-intake-page__brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 7px; }
+  .motta-intake-page__eyebrow { font-size: 10px; padding: 4px 10px; }
+  .motta-intake-page__title { font-size: 24px; }
+  .motta-intake-page__lede { font-size: 14px; line-height: 1.55; max-width: none; }
+  .motta-intake-page__bullets { gap: 6px; margin-top: 2px; }
+  .motta-intake-page__bullets li { padding: 8px 10px; gap: 10px; font-size: 12.5px; line-height: 1.45; border-radius: 10px; }
+  .motta-intake-page__bullet-icon { width: 26px; height: 26px; }
+  .motta-intake-page__bullet-icon svg { width: 14px; height: 14px; }
+  .motta-intake-page__rail-foot { font-size: 12.5px; margin: 0; }
+  .motta-intake-page__form { padding: 14px 10px 12px; border-radius: 14px; }
+  .motta-intake-page__foot { padding: 10px 12px 20px; font-size: 12px; }
+
+  .motta-intake-section { padding: 14px 12px; border-radius: 12px; }
+  .motta-intake-section__head { gap: 10px; margin-bottom: 4px; }
+  .motta-intake-section__eyebrow { font-size: 10.5px; }
+  .motta-intake-section__title { font-size: 18px; }
+  .motta-intake-section__sub { font-size: 12.5px; line-height: 1.45; }
+  .motta-intake-section__body { gap: 10px; }
+
+  /* Keep the desktop column structure instead of stacking everything. */
+  .motta-intake-form .row { --bs-gutter-x: 10px; --bs-gutter-y: 0; }
+  .motta-intake-form .row > .col-md-6 { flex: 0 0 auto; width: 50%; }
+  .motta-intake-form .row > .col-md-5 { flex: 0 0 auto; width: 41.6667%; }
+  .motta-intake-form .row > .col-md-4 { flex: 0 0 auto; width: 33.3333%; }
+  .motta-intake-form .row > .col-md-3 { flex: 0 0 auto; width: 25%; }
+  /* City / State / ZIP: give State room for its "Select…" placeholder. */
+  .motta-intake-form .row > .col-md-5 { width: 38%; }
+  .motta-intake-form .row > .col-md-5 + .col-md-4 { width: 35%; }
+  .motta-intake-form .row > .col-md-4 + .col-md-3 { width: 27%; }
+  /* Labels in a row can wrap to different heights; pin inputs to the
+     bottom so paired fields still line up like they do on desktop. */
+  .motta-intake-form .row > [class*="col-"] { display: flex; }
+  .motta-intake-form .row > [class*="col-"] > .form-grp { display: flex; flex-direction: column; width: 100%; }
+  .motta-intake-form .row > [class*="col-"] > .form-grp > input,
+  .motta-intake-form .row > [class*="col-"] > .form-grp > select { margin-top: auto; }
+
+  .motta-intake-form .form-grp,
+  .motta-intake-page__form .form-grp { margin-bottom: 12px; }
+  .motta-intake-form .form-grp label,
+  .motta-intake-page__form .form-grp label { font-size: 12.5px; line-height: 1.35; margin-bottom: 5px; }
+  .motta-intake-form .form-grp input,
+  .motta-intake-form .form-grp select,
+  .motta-intake-form .form-grp textarea,
+  .motta-intake-page__form .form-grp input,
+  .motta-intake-page__form .form-grp select,
+  .motta-intake-page__form .form-grp textarea {
+    font-size: 16px;
+    padding: 9px 10px;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+  .motta-intake-form .form-grp select,
+  .motta-intake-page__form .form-grp select { padding-right: 22px; background-position: right 6px center; }
+
+  .motta-intake-pillgroup { gap: 8px; }
+  .motta-intake-pillgroup__label { font-size: 12.5px; }
+  .motta-intake-pillgroup__pills { gap: 6px; }
+  .motta-intake-pill { font-size: 12.5px; padding: 6px 10px; gap: 6px; }
+
+  .motta-intake-consent__row { font-size: 13px; }
+  .motta-intake-consent__note { font-size: 11.5px; }
+
+  /* Footer stays a single row, like desktop. */
+  .motta-intake-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .motta-intake-footer__meta { font-size: 11.5px; line-height: 1.4; flex: 1 1 auto; }
+  .motta-intake-submit.btn { flex: 0 0 auto; font-size: 13px; padding: 10px 14px; white-space: nowrap; }
+}
+
+/* ALFRED docks to the right edge on phones as a slim side tab, so it
+   stays visible like on desktop without covering page copy. */
+@media (max-width: 575px) {
+  .alfred-companion {
+    right: 0;
+    bottom: 150px;
+    width: 46px;
+    height: 54px;
+    padding: 6px 4px 6px 8px;
+    background: var(--motta-warm, #EAE6E1) !important;
+    border: 1px solid rgba(107, 116, 93, 0.28);
+    border-right: 0;
+    border-radius: 14px 0 0 14px;
+    box-shadow: -4px 6px 18px rgba(43, 47, 36, 0.16);
+  }
+  .alfred-companion .alfred-companion__mark { filter: none; }
+}
