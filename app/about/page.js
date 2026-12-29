@@ -74,10 +74,6 @@ export default function About() {
                   <Link href="/services" className="btn">
                     See What We Do
                   </Link>
-                  <Link href="/about/team" className="motta-link">
-                    Meet the team
-                    <span aria-hidden="true">→</span>
-                  </Link>
                 </div>
               </div>
             </div>
