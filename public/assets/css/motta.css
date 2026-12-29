@@ -4493,6 +4493,12 @@ summary:focus-visible {
   .motta-intake-form .form-grp input::placeholder,
   .motta-intake-form .form-grp textarea::placeholder { font-size: 14px; }
   .motta-intake-form .form-grp select { padding-right: 38px !important; background-position: right 12px center !important; }
+  /* Unanswered selects match the 14px input placeholders; back to 16px on focus so iOS doesn't zoom. */
+  .motta-intake-form .form-grp select:has(option[value=""]:checked):not(:focus),
+  .motta-intake-form .form-grp select.is-placeholder:not(:focus) {
+    font-size: 14px !important;
+    color: rgba(51, 51, 51, 0.45);
+  }
 }
 
 /* Intake: tighten the required-fields note, shrink "Other" input, soften consent note */
