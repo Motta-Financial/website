@@ -4261,3 +4261,52 @@ summary:focus-visible {
   .slider__eyebrow-tag { margin-top: 2px; font-size: 10px; color: rgba(250, 248, 244, 0.6); }
   .slider__eyebrow-tag::before { content: none; }
 }
+
+/* ---------- /about — tighter type scale ----------
+   Scoped to the About page's own section classes (and its hero via :has) so
+   shared components like .motta-section-title keep their size elsewhere. */
+body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__title { font-size: 38px; line-height: 1.12; }
+body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__tagline { font-size: 15px; line-height: 1.6; }
+
+.motta-about-story .motta-about-story__title { font-size: 34px; line-height: 1.15; }
+.motta-about-story .motta-about-story__content p { font-size: 15px; line-height: 1.65; }
+.motta-about-story .motta-about-story__chip-num { font-size: 19px; line-height: 1.4; }
+
+.motta-about-philosophy .motta-about-philosophy__title { font-size: 38px; line-height: 1.12; }
+.motta-about-philosophy .motta-about-philosophy__body { font-size: 15.5px; line-height: 1.65; }
+
+.motta-about-difference .motta-section-title,
+.motta-about-who .motta-section-title,
+.motta-about-team-teaser .motta-section-title,
+.motta-about-cta .motta-section-title { font-size: 32px; line-height: 1.15; }
+
+.motta-about-difference .motta-about-difference__sub { font-size: 15px; line-height: 1.65; }
+.motta-about-difference .motta-about-difference__stat-num { font-size: 30px; line-height: 1.05; }
+.motta-about-difference .motta-about-difference__stat-label { font-size: 13px; line-height: 1.5; }
+.motta-about-difference .motta-about-difference__sub-title { font-size: 21px; line-height: 1.25; }
+.motta-about-difference .motta-principle__title { font-size: 17px; line-height: 1.3; }
+.motta-about-difference .motta-principle p { font-size: 14px; line-height: 1.6; }
+.motta-about-difference .motta-about-difference__services-sub { font-size: 14.5px; line-height: 1.65; }
+.motta-about-difference .motta-service-card__title { font-size: 16.5px; line-height: 1.25; }
+.motta-about-difference .motta-service-card p { font-size: 14px; line-height: 1.55; }
+
+.motta-about-who .motta-audience__title { font-size: 19px; line-height: 1.25; }
+.motta-about-who .motta-audience p { font-size: 14.5px; line-height: 1.6; }
+.motta-about-who .motta-audience__list li { font-size: 14px; }
+
+.motta-about-team-teaser p,
+.motta-about-cta p { font-size: 15px; line-height: 1.6; }
+
+@media (max-width: 767.98px) {
+  body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__title { font-size: 30px; }
+  .motta-about-story .motta-about-story__title { font-size: 24px; }
+  .motta-about-philosophy .motta-about-philosophy__title { font-size: 27px; }
+  .motta-about-philosophy .motta-about-philosophy__body { font-size: 15px; }
+  .motta-about-difference .motta-section-title,
+  .motta-about-who .motta-section-title,
+  .motta-about-team-teaser .motta-section-title,
+  .motta-about-cta .motta-section-title { font-size: 23px; }
+  .motta-about-difference .motta-about-difference__stat-num { font-size: 26px; }
+  .motta-about-difference .motta-about-difference__sub-title { font-size: 19px; }
+  .motta-about-who .motta-audience__title { font-size: 18px; }
+}
