@@ -1,24 +1,15 @@
 'use client';
-import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 const MESSAGES = [
   {
     text: 'Routine tax prep, drafted in minutes — so our CPAs can spend their time on planning, not data entry. Powered by ALFRED, our proprietary AI.',
-    cta: 'See how it works →',
-    href: '/about',
   },
   {
     text: 'Intuit featured Motta in an official ProConnect Tax case study on how we built a scalable practice with automation and ALFRED Ai.',
-    cta: 'Read the case study →',
-    href: '/news/press/proconnect-case-study',
   },
   {
     text: 'Now booking TY2026 planning conversations from our Boston and Las Vegas offices.',
-    cta: 'Boot up your engagement →',
-    href: '#intake',
-    intake: true,
-    source: 'top banner',
   },
 ];
 
@@ -55,33 +46,6 @@ export default function TopBanner() {
     </div>
   );
 
-  const renderCallToAction = () => {
-    if (msg.intake) {
-      return (
-        <a
-          href="#intake"
-          className="motta-topbanner__cta"
-          onClick={(e) => {
-            e.preventDefault();
-            window.dispatchEvent(
-              new CustomEvent('motta:open-intake', {
-                detail: { source: msg.source || 'top banner' },
-              })
-            );
-          }}
-        >
-          {msg.cta}
-        </a>
-      );
-    }
-
-    return (
-      <Link href={msg.href} className="motta-topbanner__cta">
-        {msg.cta}
-      </Link>
-    );
-  };
-
   return (
     <div
       className="motta-topbanner"
@@ -105,7 +69,6 @@ export default function TopBanner() {
             {renderAnnouncement(true)}
           </div>
         </div>
-        {renderCallToAction()}
         <div className="motta-topbanner__dots" role="group" aria-label="Announcements">
           <button
             type="button"
