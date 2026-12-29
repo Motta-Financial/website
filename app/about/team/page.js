@@ -1,6 +1,7 @@
 import Layout from '@/components/layout/Layout';
 import Link from 'next/link';
 import TeamContactLinks from '@/components/team/TeamContactLinks';
+import TeamBioSheet from '@/components/team/TeamBioSheet';
 
 export const metadata = {
   title: 'Meet Our Team | Motta Financial',
@@ -111,10 +112,9 @@ function TeamCard({ member, eager }) {
         <p className="motta-tcard__role">{member.title}</p>
         <p className="motta-tcard__cred">{member.credentials}</p>
         <p className="motta-tcard__bio">{member.blurb}</p>
-        <details className="motta-tcard__more">
-          <summary>Read bio</summary>
-          <p>{member.blurb}</p>
-        </details>
+        <div className="motta-tcard__more">
+          <TeamBioSheet member={member} />
+        </div>
       </div>
       <TeamContactLinks member={member} />
     </article>
