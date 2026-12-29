@@ -5134,3 +5134,95 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
     line-height: 1.4;
   }
 }
+
+/* ---------- Login chooser (/login) ---------- */
+.motta-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: #F4F1EB;
+}
+.motta-login__card {
+  width: 100%;
+  max-width: 420px;
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid rgba(107, 116, 93, 0.14);
+  box-shadow: 0 20px 40px -28px rgba(15, 19, 16, 0.25);
+  padding: 28px 24px 22px;
+}
+.motta-login__logo { display: inline-flex; margin-bottom: 18px; }
+.motta-login__logo img { height: 28px; width: auto; }
+.motta-login__title {
+  font-family: var(--tg-heading-font-family);
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #2b2f24;
+  margin: 0 0 4px;
+}
+.motta-login__sub {
+  font-family: var(--tg-body-font-family);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5b6256;
+  margin: 0 0 18px;
+}
+.motta-login__list { display: flex; flex-direction: column; gap: 8px; }
+.motta-login__option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(107, 116, 93, 0.16);
+  background: #FBF8F2;
+  color: #2b2f24;
+  text-decoration: none;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.motta-login__option:hover { background: #F4F1EB; border-color: #8E9B79; color: #2b2f24; }
+.motta-login__option:focus-visible { outline: 2px solid #6B745D; outline-offset: 2px; }
+.motta-login__icon {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #6B745D;
+  color: #FBF8F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.motta-login__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.motta-login__label {
+  font-family: var(--tg-heading-font-family);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.motta-login__desc {
+  font-family: var(--tg-body-font-family);
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #5b6256;
+}
+.motta-login__chev { flex-shrink: 0; color: #8E9B79; transition: transform .15s ease; }
+.motta-login__option:hover .motta-login__chev { transform: translateX(2px); }
+.motta-login__foot {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(107, 116, 93, 0.12);
+  font-family: var(--tg-body-font-family);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #5b6256;
+  text-align: center;
+}
+.motta-login__foot a { color: #6B745D; font-weight: 500; }
+@media (max-width: 767px) {
+  .motta-login { padding: 24px 14px; align-items: flex-start; padding-top: 48px; }
+  .motta-login__card { padding: 22px 16px 18px; }
+}
