@@ -4313,6 +4313,28 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
 .motta-about-team-teaser .btn,
 .motta-about-cta .btn { font-size: 13px; padding: 11px 20px; line-height: 1.2; }
 
+.motta-about-story .motta-about-story__cta {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 18px;
+}
+.motta-about-story .motta-about-story__cta .motta-link {
+  font-size: 13px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+@media (max-width: 400px) {
+  .motta-about-story .motta-about-story__cta { gap: 14px; }
+  .motta-about-story .motta-about-story__cta .btn { padding: 10px 16px; }
+}
+
+/* Keep the ALFRED bubble steady while scrolling: fade only, no zoom or bounce. */
+.alfred-companion,
+.alfred-companion[data-visible="true"] {
+  transform: none;
+  transition: opacity 0.3s ease;
+}
+
 .motta-about-story,
 .motta-about-philosophy,
 .motta-about-difference,

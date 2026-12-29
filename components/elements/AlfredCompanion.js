@@ -12,7 +12,6 @@ import AlfredLogo from './AlfredLogo';
  */
 export default function AlfredCompanion() {
   const [visible, setVisible] = useState(false);
-  const [excited, setExcited] = useState(false);
   const [tip, setTip] = useState('Tap to chat with ALFRED');
 
   useEffect(() => {
@@ -34,8 +33,6 @@ export default function AlfredCompanion() {
       if (bucket !== lastBucket) {
         crossings += 1;
         setTip(tips[crossings % tips.length]);
-        setExcited(true);
-        setTimeout(() => setExcited(false), 800);
       }
       lastY = y;
     };
@@ -59,7 +56,6 @@ export default function AlfredCompanion() {
       onClick={open}
       className="alfred-companion"
       data-visible={visible}
-      data-state={excited ? 'excited' : 'idle'}
       aria-label="Chat with ALFRED — Motta's AI assistant"
     >
       <AlfredLogo size={64} glow className="alfred-companion__mark" />
