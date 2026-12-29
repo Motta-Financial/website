@@ -3960,6 +3960,20 @@ summary:focus-visible {
   padding: 0 22px 16px !important;
   border-bottom: 1px solid rgba(74, 82, 64, 0.12);
 }
+.tgmobile__menu-box .tgmobile__search input {
+  background: rgba(107, 116, 93, 0.12) !important;
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+  color: #4A5240 !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.tgmobile__menu-box .tgmobile__search input::placeholder { color: #6B745D !important; }
+.tgmobile__menu-box .tgmobile__search input:focus {
+  outline: none;
+  background: rgba(107, 116, 93, 0.08) !important;
+  border-color: #8E9B79 !important;
+}
+.tgmobile__menu-box .tgmobile__search button { color: #4A5240 !important; }
 .tgmobile__menu-box .tgmobile__search p {
   color: #6B745D !important;
   font-size: 12px !important;
