@@ -5147,12 +5147,7 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
 .motta-login__card {
   width: 100%;
   max-width: 420px;
-  background: #FFFFFF;
-  border-radius: 14px;
-  border: 1px solid rgba(107, 116, 93, 0.14);
-  box-shadow: 0 20px 40px -28px rgba(15, 19, 16, 0.25);
-  padding: 28px 24px 22px;
-}
+  }
 .motta-login__logo { display: inline-flex; margin-bottom: 18px; }
 .motta-login__logo img { height: 28px; width: auto; }
 .motta-login__title {
@@ -5221,8 +5216,7 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
   color: #5b6256;
   text-align: center;
 }
-.motta-login__foot a { color: #6B745D; font-weight: 500; }
+.motta-login__foot a { color: #6B745D; font-weight: 700; }
 @media (max-width: 767px) {
   .motta-login { padding: 24px 14px; align-items: flex-start; padding-top: 48px; }
-  .motta-login__card { padding: 22px 16px 18px; }
 }
