@@ -5220,3 +5220,104 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
 @media (max-width: 767px) {
   .motta-login { padding: 24px 14px; align-items: flex-start; padding-top: 48px; }
 }
+
+/* Partner portal "coming soon" page — matches the compact /login layout */
+.motta-soon {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: #F4F1EB;
+}
+.motta-soon__inner {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.motta-soon__logo {
+  display: block;
+  height: 56px;
+  aspect-ratio: 806 / 360;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid rgba(107, 116, 93, 0.15);
+  box-shadow: 0 1px 2px rgba(43, 47, 36, 0.06);
+  margin-bottom: 22px;
+}
+/* The source PNG has a ragged scan edge; scale it slightly so the clip hides it. */
+.motta-soon__logo img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); }
+.motta-soon__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(107, 116, 93, 0.1);
+  color: #4A5240;
+  font-family: var(--tg-body-font-family);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.motta-soon__dot { width: 6px; height: 6px; border-radius: 50%; background: #6B745D; }
+.motta-soon__title {
+  font-family: var(--tg-heading-font-family);
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #2b2f24;
+  margin: 0 0 6px;
+}
+.motta-soon__sub {
+  font-family: var(--tg-body-font-family);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5b6256;
+  margin: 0 0 20px;
+  text-wrap: pretty;
+}
+.motta-soon__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.motta-soon__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-family: var(--tg-body-font-family);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.motta-soon__btn--primary { background: #6B745D; color: #fff; border: 1px solid #6B745D; }
+.motta-soon__btn--primary:hover { background: #4A5240; border-color: #4A5240; color: #fff; }
+.motta-soon__btn--ghost { background: transparent; color: #4A5240; border: 1px solid rgba(107, 116, 93, 0.35); }
+.motta-soon__btn--ghost:hover { border-color: #6B745D; color: #2b2f24; }
+.motta-soon__foot {
+  margin: 24px 0 0;
+  padding-top: 14px;
+  width: 100%;
+  border-top: 1px solid rgba(107, 116, 93, 0.12);
+  font-family: var(--tg-body-font-family);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #5b6256;
+}
+.motta-soon__foot strong { color: #2b2f24; font-weight: 600; }
+.motta-soon__foot a { color: #6B745D; font-weight: 700; }
+@media (max-width: 767px) {
+  .motta-soon { padding: 48px 14px 24px; align-items: flex-start; }
+}
