@@ -80,45 +80,21 @@ export function ProConnectBlock() {
  */
 export function TechPartnersStrip() {
   return (
-    <section
-      style={{
-        background: '#ffffff',
-        borderTop: '1px solid rgba(107, 116, 93, 0.14)',
-        borderBottom: '1px solid rgba(107, 116, 93, 0.14)',
-      }}
-    >
-      <div className="container" style={{ padding: '48px 0' }}>
-        <div style={{ textAlign: 'center', marginBottom: 28 }}>
-          <span
-            style={{
-              display: 'inline-block',
-              fontSize: 13,
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-              color: 'rgba(43, 47, 36, 0.55)',
-            }}
-          >
-            The professional platforms we run on
-          </span>
-        </div>
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 56,
-          }}
-        >
+    <section className="motta-platforms">
+      <div className="container motta-platforms__inner">
+        <p className="motta-platforms__eyebrow">
+          The professional platforms we run on
+        </p>
+        <div className="motta-platforms__logos">
           <img
+            className="motta-platforms__logo"
             src="/assets/img/partners/intuit-quickbooks-logo.png"
             alt="Intuit QuickBooks"
-            style={{ height: 40, width: 'auto' }}
           />
           <img
+            className="motta-platforms__logo"
             src="/assets/img/partners/intuit-proconnect-logo.png"
             alt="Intuit ProConnect"
-            style={{ height: 40, width: 'auto' }}
           />
         </div>
       </div>

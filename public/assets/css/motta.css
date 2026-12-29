@@ -5021,3 +5021,74 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
   .services-details-area *,
   .motta-services-overview * { overflow-wrap: anywhere; }
 }
+
+/* ---- Platforms strip (QuickBooks + ProConnect) ---- */
+.motta-platforms {
+  background: #ffffff;
+  border-top: 1px solid rgba(107, 116, 93, 0.14);
+  border-bottom: 1px solid rgba(107, 116, 93, 0.14);
+}
+.motta-platforms__inner {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  text-align: center;
+}
+.motta-platforms__eyebrow {
+  margin: 0 0 28px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(43, 47, 36, 0.55);
+}
+.motta-platforms__logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 56px;
+}
+.motta-platforms__logo {
+  height: 40px;
+  width: auto;
+}
+
+@media (max-width: 767px) {
+  /* "Not sure where you fit?" CTA: tighter block, evenly gapped buttons */
+  .motta-services-overview .motta-services-cta {
+    margin-top: 32px;
+    padding-top: 24px;
+  }
+  .motta-services-overview .motta-services-cta > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .motta-services-overview .motta-services-cta p {
+    margin: 0 0 6px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .motta-services-overview .motta-services-cta .btn {
+    margin: 0;
+  }
+
+  .motta-platforms__inner {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+  .motta-platforms__eyebrow {
+    margin-bottom: 16px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+  .motta-platforms__logos {
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+  .motta-platforms__logo {
+    height: auto;
+    max-height: 26px;
+    max-width: calc(50% - 10px);
+  }
+}
