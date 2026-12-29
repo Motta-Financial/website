@@ -2842,6 +2842,11 @@ html.motta-intake-page-active body {
   font-size: 22px;
   letter-spacing: -0.01em;
 }
+.motta-intake-page__brand-logo {
+  display: block;
+  height: 38px;
+  width: auto;
+}
 .motta-intake-page__brand-mark {
   display: inline-flex;
   align-items: center;
@@ -3954,6 +3959,8 @@ summary:focus-visible {
   .motta-intake-page__bullet-icon { width: 26px; height: 26px; }
   .motta-intake-page__bullet-icon svg { width: 14px; height: 14px; }
   .motta-intake-page__rail-foot { font-size: 12.5px; margin: 0; }
+  .motta-intake-page__brand-logo { height: 30px; }
+  .motta-intake-page__bullets { display: none; }
   .motta-intake-page__form { padding: 14px 10px 12px; border-radius: 14px; }
   .motta-intake-page__foot { padding: 10px 12px 20px; font-size: 12px; }
 

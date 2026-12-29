@@ -33,8 +33,13 @@ export default function IntakePageChrome({ source, children }) {
       <div className="motta-intake-page__grid">
         <aside className="motta-intake-page__rail">
           <Link className="motta-intake-page__brand" href="/" aria-label="Motta home">
-            <span className="motta-intake-page__brand-mark" aria-hidden="true">M</span>
-            <span className="motta-intake-page__brand-word">Motta</span>
+            <img
+              className="motta-intake-page__brand-logo"
+              src="/assets/img/logo/logo.png"
+              alt="Motta"
+              width={555}
+              height={148}
+            />
           </Link>
 
           <span className="motta-intake-page__eyebrow">
@@ -49,9 +54,8 @@ export default function IntakePageChrome({ source, children }) {
             Let&apos;s scope your engagement.
           </h1>
           <p className="motta-intake-page__lede">
-            Share a few details about your situation and our team (with a
-            little help from <strong>ALFRED Ai</strong>) will follow up
-            within one business day.
+            Tell us about your situation and we&apos;ll follow up within one
+            business day.
           </p>
 
           <ul className="motta-intake-page__bullets">
