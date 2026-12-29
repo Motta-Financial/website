@@ -106,7 +106,7 @@ export default function ServiceDetailLayout({
                 ) : null}
 
                 {sections.map((s) => (
-                  <div key={s.heading} style={{ marginTop: 28 }}>
+                  <div key={s.heading} className="motta-svc-section" style={{ marginTop: 28 }}>
                     <h3
                       className="title-two"
                       style={{ fontSize: 24, marginBottom: 12 }}
@@ -118,6 +118,7 @@ export default function ServiceDetailLayout({
                 ))}
 
                 <div
+                  className="motta-svc-cta"
                   style={{
                     marginTop: 40,
                     padding: '28px 32px',

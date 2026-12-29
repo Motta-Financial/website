@@ -4870,3 +4870,154 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
     transform: none !important;
   }
 }
+
+/* ---------- /services/* — compact phone layout ----------
+   Covers the shared ServiceDetailLayout (.services__details-area) and the
+   three hub pages (.services-details-area / .motta-services-overview).
+   Many sizes on these pages are inline styles, hence the !important. */
+@media (max-width: 767.98px) {
+  /* Hero: match About / Team / Contact */
+  body:has(.services__details-area) .motta-breadcrumb,
+  body:has(.services-details-area) .motta-breadcrumb,
+  body:has(.motta-services-overview) .motta-breadcrumb { padding-top: 44px; padding-bottom: 26px; }
+  body:has(.services__details-area) .motta-breadcrumb .motta-breadcrumb__title,
+  body:has(.services-details-area) .motta-breadcrumb .motta-breadcrumb__title,
+  body:has(.motta-services-overview) .motta-breadcrumb .motta-breadcrumb__title { font-size: 25px; line-height: 1.15; margin-bottom: 8px; }
+  body:has(.services__details-area) .motta-breadcrumb .motta-breadcrumb__eyebrow,
+  body:has(.services-details-area) .motta-breadcrumb .motta-breadcrumb__eyebrow,
+  body:has(.motta-services-overview) .motta-breadcrumb .motta-breadcrumb__eyebrow { font-size: 10.5px; padding: 4px 11px; letter-spacing: 0.14em; margin-bottom: 10px; }
+  body:has(.services__details-area) .motta-breadcrumb .motta-breadcrumb__tagline,
+  body:has(.services-details-area) .motta-breadcrumb .motta-breadcrumb__tagline,
+  body:has(.motta-services-overview) .motta-breadcrumb .motta-breadcrumb__tagline { font-size: 14px; line-height: 1.55; }
+  body:has(.services__details-area) .motta-breadcrumb__crumbs,
+  body:has(.services-details-area) .motta-breadcrumb__crumbs,
+  body:has(.motta-services-overview) .motta-breadcrumb__crumbs { font-size: 13px; }
+  body:has(.services__details-area) .motta-breadcrumb__crumb-link,
+  body:has(.services__details-area) .motta-breadcrumb__crumb-current,
+  body:has(.services-details-area) .motta-breadcrumb__crumb-link,
+  body:has(.services-details-area) .motta-breadcrumb__crumb-current,
+  body:has(.motta-services-overview) .motta-breadcrumb__crumb-link,
+  body:has(.motta-services-overview) .motta-breadcrumb__crumb-current { font-size: 13px; font-weight: 500; }
+
+  /* Pills / buttons on every services page */
+  .services__details-area .btn,
+  .services-details-area .btn,
+  .motta-services-overview .btn {
+    font-size: 13px !important;
+    font-weight: 500;
+    padding: 10px 18px !important;
+    min-height: 0;
+    line-height: 1.2;
+    gap: 6px;
+  }
+  .services__details-area .btn.mr-10,
+  .services-details-area .btn.mr-10,
+  .services-details-area .btn.motta-cta { margin-right: 6px; margin-bottom: 8px; }
+
+  /* ----- Shared detail layout ----- */
+  .services__details-area { padding: 36px 0 48px; }
+  .services__details-content > .title { font-size: 20px; line-height: 1.25; margin-bottom: 10px; font-weight: 600; }
+  .services__details-content p,
+  .services__details-content li { font-size: 14px; line-height: 1.6; }
+  .services__details-content .title-two,
+  .motta-svc-section > h3 { font-size: 17px !important; line-height: 1.3; margin-bottom: 8px !important; font-weight: 600; }
+  .motta-svc-section { margin-top: 22px !important; }
+  .services__details-content h4:not(.title),
+  .services__details-content h5 { font-size: 15px !important; line-height: 1.3; }
+  .services__details-content img { max-width: 100%; height: auto; }
+
+  .services__details-list { margin: 20px 0 6px; }
+  .services__details-list .row { row-gap: 12px; }
+  .services__details-list-box {
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 10px;
+  }
+  .services__details-list-box .icon {
+    width: 38px; height: 38px; flex: 0 0 38px;
+    font-size: 22px; border-radius: 8px;
+  }
+  .services__details-list-box .content { min-width: 0; }
+  .services__details-list-box .content .title { font-size: 15px; line-height: 1.3; font-weight: 600; margin-bottom: 4px; }
+  .services__details-list-box .content p { font-size: 13.5px; line-height: 1.55; }
+
+  /* Process cycle map */
+  .motta-pcm { grid-template-columns: 1fr !important; gap: 10px !important; }
+  .motta-pcm > div { padding: 14px 14px 12px !important; }
+  .motta-pcm h5 { font-size: 14.5px !important; font-weight: 600; line-height: 1.3; }
+  .motta-pcm span:first-child { font-size: 12px !important; font-weight: 600 !important; }
+  .motta-pcm li { font-size: 13px !important; padding-left: 14px !important; }
+  .motta-pcm li > span { top: 7px !important; width: 5px !important; height: 5px !important; }
+
+  /* "Ready to talk this through with a CPA?" box */
+  .motta-svc-cta { margin-top: 28px !important; padding: 18px 16px !important; }
+  .motta-svc-cta > .title { font-size: 16px !important; line-height: 1.3; font-weight: 600; margin-bottom: 6px !important; }
+  .motta-svc-cta > p { font-size: 13.5px !important; line-height: 1.55; margin-bottom: 12px !important; }
+
+  /* Sidebar: Other Services */
+  .services__details-area .services__sidebar { margin-top: 36px; }
+  .services__details-area .sidebar__widget { margin-bottom: 20px; }
+  .services__details-area .sidebar__widget-title { font-size: 17px; font-weight: 600; margin-bottom: 14px; padding-bottom: 10px; }
+  .services__details-area .sidebar__cat-group-title { font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; margin-bottom: 8px; }
+  .services__details-area .sidebar__cat-group + .sidebar__cat-group { margin-top: 16px; padding-top: 14px; }
+  .services__details-area .sidebar__cat-list-two .list-wrap li { margin-bottom: 6px; }
+  .services__details-area .sidebar__cat-list-two .list-wrap li a {
+    font-size: 13.5px; font-weight: 500; line-height: 1.35;
+    padding: 10px 14px; gap: 10px; border-radius: 8px;
+  }
+  .services__details-area .sidebar__cat-list-two .list-wrap li a i { font-size: 14px; flex: 0 0 auto; }
+
+  /* Sidebar: "Talk to a Motta CPA" charcoal box */
+  .services__details-area .sidebar__contact { padding: 20px 16px !important; }
+  .services__details-area .sidebar__contact .title { font-size: 17px; font-weight: 600; line-height: 1.3; margin-bottom: 12px !important; }
+  .services__details-area .sidebar__contact .btn {
+    display: flex; width: 100%; justify-content: center;
+    font-size: 13px !important; padding: 9px 14px !important;
+    margin-bottom: 8px !important; white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .services__details-area .sidebar__contact .btn:last-child { margin-bottom: 0 !important; }
+  .services__details-area .sidebar__contact .btn i { font-size: 15px; }
+
+  /* ----- Hub pages (/services, /services/accounting, /services/ma) ----- */
+  .services-details-area.pt-120 { padding-top: 40px !important; }
+  .services-details-area.pb-120,
+  .services-details-area.pb-90 { padding-bottom: 44px !important; }
+  .motta-services-overview { padding-top: 40px; padding-bottom: 44px; }
+  .services-details-area .section-title,
+  .motta-services-overview .section-title { margin-bottom: 24px !important; }
+  .services-details-area .section-title .sub-title,
+  .motta-services-overview .section-title .sub-title { font-size: 10.5px; letter-spacing: 0.14em; margin-bottom: 8px; }
+  .services-details-area .section-title .title,
+  .motta-services-overview .section-title .title { font-size: 20px !important; line-height: 1.25; font-weight: 600; }
+  .services-details-area p,
+  .services-details-area li,
+  .services-details-area blockquote,
+  .motta-services-overview p { font-size: 14px !important; line-height: 1.6; }
+  .services-details-area .mb-4,
+  .services-details-area .mb-30 { margin-bottom: 12px !important; }
+
+  .services-details-area .motta-service-card { padding: 18px 16px !important; }
+  .services-details-area .motta-service-card > div:first-child { gap: 8px !important; margin-bottom: 8px !important; }
+  .services-details-area .motta-service-card > div:first-child > span:first-child { font-size: 20px !important; }
+  .services-details-area .motta-service-card > div:first-child > span + span { font-size: 10.5px !important; }
+  .services-details-area .motta-service-card h4 { font-size: 16px !important; line-height: 1.3; font-weight: 600; margin-bottom: 6px !important; }
+  .services-details-area .motta-service-card p { font-size: 13.5px !important; line-height: 1.55 !important; margin-bottom: 10px !important; }
+  .services-details-area .motta-service-card span { font-size: 12px; }
+  .services-details-area h3.title { font-size: 18px !important; font-weight: 600; }
+  .services-details-area h4:not(.title) { font-size: 15px !important; font-weight: 600; }
+  .services-details-area .motta-back-link { font-size: 13.5px; font-weight: 500; }
+
+  .motta-services-overview .services__item-three { padding: 18px 16px; }
+  .motta-services-overview .services__item-top-title .title { font-size: 16px; font-weight: 600; }
+  .motta-services-overview .services__content-three p { font-size: 13.5px !important; }
+  .motta-services-overview .services__content-three li,
+  .motta-services-overview .services__content-three li a { font-size: 13.5px; }
+  .motta-services-overview .services__content-three .btn-two { padding: 7px 14px !important; font-size: 12.5px !important; }
+
+  /* Nothing spills out of its box */
+  .services__details-area *,
+  .services-details-area *,
+  .motta-services-overview * { overflow-wrap: anywhere; }
+}
