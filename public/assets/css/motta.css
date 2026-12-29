@@ -4353,3 +4353,61 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
     padding-bottom: 68px;
   }
 }
+
+/* About page: open, unboxed layout — rows separated by hairlines instead of cards */
+.motta-about-difference .motta-about-difference__stats {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  gap: 0 28px;
+}
+.motta-about-difference .motta-about-difference__stat {
+  padding: 18px 0;
+  border-top: 1px solid rgba(244, 241, 235, 0.14);
+  text-align: left;
+}
+
+.motta-about-difference .motta-principle,
+.motta-about-difference .motta-service-card {
+  background: none;
+  border: 0;
+  border-top: 1px solid rgba(244, 241, 235, 0.14);
+  border-radius: 0;
+  padding: 20px 0 6px;
+  box-shadow: none;
+}
+.motta-about-difference .motta-service-card { padding-right: 32px; }
+.motta-about-difference .motta-service-card__arrow { right: 0; top: 20px; }
+.motta-about-difference .motta-principle:hover,
+.motta-about-difference .motta-service-card:hover {
+  transform: none;
+  background: none;
+  box-shadow: none;
+  border-color: rgba(244, 241, 235, 0.14);
+}
+.motta-about-difference .motta-service-card:hover .motta-service-card__title {
+  color: var(--motta-sage-light, #8e9b79);
+}
+.motta-about-difference .motta-about-principles__grid,
+.motta-about-difference .motta-about-services__grid { row-gap: 8px; }
+
+.motta-about-who .motta-audience {
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--motta-sage, #8e9b79);
+  border-radius: 0;
+  padding: 22px 0 8px;
+  box-shadow: none;
+}
+.motta-about-who .motta-audience:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--motta-sage, #8e9b79);
+}
+.motta-about-who .motta-about-who__grid { row-gap: 12px; }
+
+@media (max-width: 575px) {
+  .motta-about-difference .motta-about-difference__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .motta-about-difference .motta-about-difference__stat { padding: 14px 0; }
+}
