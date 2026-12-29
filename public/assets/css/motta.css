@@ -4430,6 +4430,12 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__tagline,
 body:has(.motta-tgrid) .motta-breadcrumb .motta-breadcrumb__tagline { font-size: 14.5px; line-height: 1.6; }
 body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow,
 body:has(.motta-tgrid) .motta-breadcrumb .motta-breadcrumb__eyebrow { font-size: 10.5px; padding: 4px 11px; letter-spacing: 0.14em; }
+body:has(.motta-about-story) .motta-breadcrumb,
+body:has(.motta-tgrid) .motta-breadcrumb { padding-top: 96px; }
+@media (max-width: 767px) {
+  body:has(.motta-about-story) .motta-breadcrumb,
+  body:has(.motta-tgrid) .motta-breadcrumb { padding-top: 44px; }
+}
 
 .motta-about-story .motta-about-story__title { font-size: 28px; line-height: 1.18; }
 .motta-about-story .motta-about-story__content p { font-size: 14.5px; line-height: 1.65; }
