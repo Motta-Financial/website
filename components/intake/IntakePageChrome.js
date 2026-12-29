@@ -43,8 +43,8 @@ export default function IntakePageChrome({ source, children }) {
           </Link>
 
           <span className="motta-intake-page__eyebrow">
-            <span className="motta-intake-page__eyebrow-dot" aria-hidden="true" />
-            New Client Intake
+  <span className="motta-intake-page__eyebrow-rule" aria-hidden="true" />
+  New clients · About 3 minutes
             {source ? (
               <span className="motta-intake-page__source"> · from {source}</span>
             ) : null}
