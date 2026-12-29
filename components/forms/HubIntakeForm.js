@@ -340,6 +340,8 @@ function SectionCard({ step, total, eyebrow, title, sub, children }) {
 export default function HubIntakeForm() {
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState(null);
+  const [invalidFields, setInvalidFields] = useState([]);
+  const alertRef = useRef(null);
   const [serviceFocus, setServiceFocus] = useState('');
   const [services, setServices] = useState([]);
   const [servicesOther, setServicesOther] = useState('');
@@ -384,11 +386,57 @@ export default function HubIntakeForm() {
     setter(list.includes(value) ? list.filter((x) => x !== value) : [...list, value]);
   }
 
+  function showAlert() {
+    requestAnimationFrame(() => {
+      const el = alertRef.current;
+      if (!el) return;
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      el.focus({ preventScroll: true });
+    });
+  }
+
+  function focusField(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    el.focus({ preventScroll: true });
+  }
+
+  function onFieldChange(e) {
+    const el = e.target;
+    if (el.getAttribute('aria-invalid') !== 'true' || !el.checkValidity()) return;
+    el.removeAttribute('aria-invalid');
+    setInvalidFields((list) => list.filter((f) => f.id !== el.id));
+  }
+
   async function onSubmit(e) {
     e.preventDefault();
+    const form = e.currentTarget;
+
+    const invalid = [];
+    for (const el of form.querySelectorAll('[required]')) {
+      if (el.checkValidity()) {
+        el.removeAttribute('aria-invalid');
+        continue;
+      }
+      el.setAttribute('aria-invalid', 'true');
+      const label = form.querySelector(`label[for="${el.id}"]`) || el.closest('label');
+      invalid.push({
+        id: el.id,
+        label: (label?.textContent || el.name).replace(/\*/g, '').replace(/\s+/g, ' ').trim(),
+      });
+    }
+    setInvalidFields(invalid);
+    if (invalid.length > 0) {
+      setStatus('idle');
+      setError(null);
+      showAlert();
+      return;
+    }
+
     setStatus('loading');
     setError(null);
-    const fd = new FormData(e.currentTarget);
+    const fd = new FormData(form);
     const get = (k) => (fd.get(k) || '').toString().trim();
 
     // Flat payload — matches WebsiteIntakePayload in the Hub repo
@@ -482,6 +530,7 @@ export default function HubIntakeForm() {
     } catch (err) {
       setError(hubErrorMessage(err));
       setStatus('error');
+      showAlert();
     }
   }
 
@@ -653,7 +702,7 @@ export default function HubIntakeForm() {
   const detailsStep = wantsBusiness ? 4 : 3;
 
   return (
-    <form onSubmit={onSubmit} noValidate className="motta-intake-form">
+    <form onSubmit={onSubmit} onChange={onFieldChange} noValidate className="motta-intake-form">
       {/* Honeypot — hidden, must stay empty */}
       <input
         type="text"
@@ -1026,7 +1075,7 @@ export default function HubIntakeForm() {
             while leaving the decline one click away. */}
         <div className="motta-intake-consent">
           <label className="motta-intake-consent__row">
-            <input type="checkbox" name="terms_accepted" value="Accepted" required />
+            <input id="intake-terms" type="checkbox" name="terms_accepted" value="Accepted" required />
             <span>
               I accept the{' '}
               {/* The legal pages live on the Hub, not this site — there
@@ -1056,6 +1105,41 @@ export default function HubIntakeForm() {
         </div>
       </SectionCard>
 
+      {(invalidFields.length > 0 || status === 'error') && (
+        <div className="motta-intake-alert" role="alert" ref={alertRef} tabIndex={-1}>
+          <span className="motta-intake-alert__icon" aria-hidden="true">!</span>
+          <div className="motta-intake-alert__body">
+            {invalidFields.length > 0 ? (
+              <>
+                <p className="motta-intake-alert__title">
+                  {invalidFields.length === 1
+                    ? '1 field still needs an answer'
+                    : `${invalidFields.length} fields still need an answer`}
+                </p>
+                <ul className="motta-intake-alert__list">
+                  {invalidFields.map((f) => (
+                    <li key={f.id}>
+                      <button
+                        type="button"
+                        className="motta-intake-alert__link"
+                        onClick={() => focusField(f.id)}
+                      >
+                        {f.label}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <>
+                <p className="motta-intake-alert__title">We couldn&apos;t submit yet</p>
+                <p className="motta-intake-alert__detail">{error}</p>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+
       <footer className="motta-intake-footer">
         <p className="motta-intake-footer__meta">
           From here, we&apos;ll get you on the calendar with the right person.
@@ -1074,12 +1158,6 @@ export default function HubIntakeForm() {
           )}
         </button>
       </footer>
-
-      {status === 'error' && (
-        <p className="motta-intake-error" role="alert">
-          {error}
-        </p>
-      )}
     </form>
   );
 }

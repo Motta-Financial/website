@@ -2140,14 +2140,68 @@ main select:focus {
   .motta-intake-submit__spinner { animation-duration: 1.6s; }
 }
 
-.motta-intake-error {
-  margin: 0;
-  padding: 12px 16px;
-  background: #FDECEA;
-  border: 1px solid #F4B7B0;
-  border-radius: 10px;
-  color: #8C1D14;
-  font-size: 14px;
+.motta-intake-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #FDF1EF;
+  border: 1px solid #F1C4BD;
+  border-radius: 12px;
+  color: #7A1E14;
+  scroll-margin: 96px;
+}
+.motta-intake-alert:focus { outline: none; }
+.motta-intake-alert:focus-visible { outline: 2px solid #C0392B; outline-offset: 2px; }
+.motta-intake-alert__icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: #C0392B;
+  color: #FDF1EF;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+.motta-intake-alert__body { flex: 1 1 auto; min-width: 0; }
+.motta-intake-alert__title { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.4; color: inherit; }
+.motta-intake-alert__detail { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: inherit; }
+.motta-intake-alert__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.motta-intake-alert__link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.motta-intake-alert__link:hover { color: #C0392B; }
+
+.motta-intake-form .form-grp input[aria-invalid="true"],
+.motta-intake-form .form-grp select[aria-invalid="true"],
+.motta-intake-form .form-grp textarea[aria-invalid="true"] {
+  border-color: #C0392B !important;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.12) !important;
+}
+.motta-intake-form input[type="checkbox"][aria-invalid="true"] {
+  outline: 2px solid #C0392B;
+  outline-offset: 2px;
 }
 
 /* Success state */
