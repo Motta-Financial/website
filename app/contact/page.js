@@ -21,7 +21,7 @@ export default function Contact() {
                   <p>
                     Tell us a little about what you&apos;re looking for and a member
                     of the Motta team will follow up shortly. New here?{' '}
-                    <IntakeButton className="motta-intake-link" style={{ textDecoration: 'underline' }} source="contact">
+                    <IntakeButton className="motta-intake-link motta-contact-link" source="contact">
                       Boot up an engagement
                     </IntakeButton>{' '}
                     and we&apos;ll scope you faster.

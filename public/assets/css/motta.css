@@ -4637,7 +4637,48 @@ body:has(.contact__area) .motta-breadcrumb { padding-top: 96px; }
   }
   .contact__form-wrap form .form-grp textarea { min-height: 96px; height: 96px; }
   .contact__form-wrap .btn { font-size: 13px; padding: 12px 22px; }
+
+  .contact__content .section-title h2.title { font-size: 19px !important; }
+  .contact__content .section-title p { font-size: 13.5px; }
+  .contact__info .list-wrap li .content .title { font-size: 14px; }
+  .contact__info .list-wrap li .content p,
+  .contact__info .list-wrap li .content a { font-size: 13.5px; }
+  .motta-intake-cta__eyebrow { font-size: 10px; letter-spacing: 0.06em; padding: 4px 10px; }
+  .motta-intake-cta__title { font-size: 16px; }
+  .motta-intake-cta__sub { font-size: 13px; }
+  .motta-intake-cta__btn { font-size: 13px; padding: 10px 16px; }
+  .contact__form-wrap .title { font-size: 18px; }
+  .contact__form-wrap form .form-grp input,
+  .contact__form-wrap form .form-grp textarea { font-size: 13.5px; height: 40px; padding: 9px 13px; }
+  .contact__form-wrap form .form-grp textarea { min-height: 88px; height: 88px; }
 }
+
+/* ---------- /contact — type consistency (all sizes) ---------- */
+.contact__content .motta-contact-link {
+  font: inherit;
+  font-weight: 500;
+  color: #6B745D;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.contact__content .motta-contact-link:hover { color: #4A5240; }
+.motta-intake-cta__eyebrow {
+  font-family: inherit;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+.contact__content .section-title h2.title,
+.contact__form-wrap .title,
+.motta-intake-cta__title { font-weight: 600; }
+.contact__info .list-wrap li .content .title { font-weight: 500; }
+.motta-intake-cta__btn,
+.contact__form-wrap .btn { font-weight: 500; }
 
 .motta-about-story .motta-about-story__title { font-size: 28px; line-height: 1.18; }
 .motta-about-story .motta-about-story__content p { font-size: 14.5px; line-height: 1.65; }
