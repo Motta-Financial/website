@@ -1662,9 +1662,9 @@
   border-color: var(--motta-warm, #f4f1eb);
 }
 .motta-about-cta .btn:hover {
-  background: var(--motta-charcoal, #2b2f24);
-  color: var(--motta-warm, #f4f1eb);
-  border-color: var(--motta-charcoal, #2b2f24);
+  background: var(--motta-warm, #f4f1eb);
+  color: var(--motta-charcoal, #2b2f24);
+  border-color: var(--motta-warm, #f4f1eb);
 }
 .motta-about-cta .border-btn {
   background: transparent;
@@ -4434,16 +4434,19 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
   .motta-about-difference .motta-about-difference__stat { padding: 14px 0; }
 }
 
-/* Touch screens: no hover sweep/lift on pill buttons. A tap would trigger
-   the base template's ::before fill and leave it stuck mid-animation. */
+/* Pill buttons keep their color on hover: the base template's ::before
+   sweep (which fills the pill with the darker secondary green) is removed. */
+.btn::before {
+  display: none !important;
+}
+
+/* Touch screens: no hover lift either. A tap would otherwise leave the
+   hover state stuck after release. */
 @media (hover: none) {
   .btn,
   .btn::after,
   .btn * {
     transition: none !important;
-  }
-  .btn::before {
-    display: none !important;
   }
   .btn:hover,
   .btn:focus,
