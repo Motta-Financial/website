@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { HUB_LOGIN_URL } from '@/lib/hub';
+import { HUB_CLIENT_LOGIN_URL, HUB_LOGIN_URL } from '@/lib/hub';
 
 // The Hub login screen offers both the team sign-in and the client portal,
 // so Client and Team both hand off there.
@@ -8,7 +8,7 @@ const PORTALS = [
     id: 'client',
     label: 'Client',
     description: 'Documents, messages, and tax information.',
-    href: HUB_LOGIN_URL,
+    href: HUB_CLIENT_LOGIN_URL,
     external: true,
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

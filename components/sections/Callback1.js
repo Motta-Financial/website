@@ -37,7 +37,7 @@ export default function Callback1() {
                 Send Us a Message
               </Link>
               <a
-                href="https://hub.motta.cpa/login"
+                href="https://hub.motta.cpa/login?portal=client"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
