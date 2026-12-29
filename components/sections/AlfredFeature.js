@@ -5,12 +5,12 @@ const CAPABILITIES = [
   {
     icon: 'flaticon-target',
     title: 'Client Intelligence',
-    desc: 'Every conversation, document, and engagement detail unified into one view — pulling from your practice management, scheduling, and financial systems.',
+    desc: 'Every conversation, document, and engagement detail unified into one view, pulling from your practice management, scheduling, and financial systems.',
   },
   {
     icon: 'flaticon-investment',
     title: 'Lead Intake & Research',
-    desc: 'ALFRED researches prospects, drafts partner-ready answers to complex questions, and routes leads with full context — cold to warm in minutes.',
+    desc: 'ALFRED researches prospects, drafts partner-ready answers to complex questions, and routes leads with full context, cold to warm in minutes.',
   },
   {
     icon: 'flaticon-financial-profit',
@@ -25,7 +25,7 @@ const CAPABILITIES = [
   {
     icon: 'flaticon-report',
     title: 'Compliance & Audit Trail',
-    desc: 'Every AI interaction logged, every model decision auditable, every prompt version-controlled — for clients and regulators.',
+    desc: 'Every AI interaction logged, every model decision auditable, every prompt version-controlled, for clients and regulators.',
   },
 ];
 
@@ -102,9 +102,9 @@ export default function AlfredFeature() {
                 lineHeight: 1.65,
               }}
             >
-              Motta is built on the Japanese principle of <em>Mottainai</em> —
-              too good to waste. ALFRED Ai — our Artificial Liaison for Rapid
-              Efficient Delivery — is how we live that philosophy: a proprietary
+              Motta is built on the Japanese principle of <em>Mottainai</em>:
+              too good to waste. ALFRED Ai (our Artificial Liaison for Rapid
+              Efficient Delivery) is how we live that philosophy: a proprietary
               AI platform, layered on top of Intuit ProConnect Tax, that lets our
               team focus entirely on the work that actually moves clients
               forward.

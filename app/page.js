@@ -6,7 +6,7 @@ import Services3 from '@/components/sections/Services3';
 import Slider1 from '@/components/sections/Slider1';
 
 export const metadata = {
-  title: 'Motta Financial — Tech-Forward CPAs. Powered by ALFRED Ai.',
+  title: 'Motta Financial | Tech-Forward CPAs. Powered by ALFRED Ai.',
   description:
     'Motta Financial is a tech-forward CPA firm built around proactive tax strategy, integrated advisory, and the full Office of the CFO. Boston · Las Vegas.',
 };

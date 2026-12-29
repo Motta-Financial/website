@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Bookkeeping Services | Motta Financial',
   description:
-    'Reliable monthly bookkeeping from senior accountants and a Platinum-tier Certified QuickBooks ProAdvisor firm — from small-business books to scaling operations. Categorized transactions, reconciled accounts, and books you can trust.',
+    'Reliable monthly bookkeeping from senior accountants and a Platinum-tier Certified QuickBooks ProAdvisor firm, from small-business books to scaling operations. Categorized transactions, reconciled accounts, and books you can trust.',
 };
 
 /**
@@ -53,8 +53,8 @@ function QuickBooksProAdvisorBlock() {
           <p style={{ marginBottom: 18 }}>
             Motta Financial is a Certified QuickBooks ProAdvisor, recognized at
             the Platinum tier of the QuickBooks ProAdvisor Program. That means
-            deep, certified expertise in QuickBooks Online — from initial setup
-            and clean-up to day-to-day bookkeeping — and access to preferred
+            deep, certified expertise in QuickBooks Online, from initial setup
+            and clean-up to day-to-day bookkeeping, and access to preferred
             pricing we can pass along to the businesses we serve.
           </p>
 
@@ -94,17 +94,17 @@ export default function Bookkeeping() {
         currentHref="/services/accounting/bookkeeping"
         heroImage="/assets/img/services/bookkeeping-hero.jpg"
         title="Bookkeeping"
-        lede="Clean books are the foundation of every good financial decision. Whether you're a small business owner who shouldn't have to wear the bookkeeper's hat too, or a scaling company that needs airtight monthly numbers, Motta handles your day-to-day bookkeeping with senior accountants who actually understand your business — backed by a Platinum-tier Certified QuickBooks ProAdvisor team. ALFRED Ai does the repetitive work so your accountant can focus on accuracy and insight."
+        lede="Clean books are the foundation of every good financial decision. Whether you're a small business owner who shouldn't have to wear the bookkeeper's hat too, or a scaling company that needs airtight monthly numbers, Motta handles your day-to-day bookkeeping with senior accountants who actually understand your business, backed by a Platinum-tier Certified QuickBooks ProAdvisor team. ALFRED Ai does the repetitive work so your accountant can focus on accuracy and insight."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'QuickBooks Online Setup & Cleanup',
-            desc: 'We get your QuickBooks Online file set up correctly — chart of accounts, connected feeds, and a tidy starting point — or clean up the one you already have.',
+            desc: 'We get your QuickBooks Online file set up correctly: chart of accounts, connected feeds, and a tidy starting point, or clean up the one you already have.',
           },
           {
             icon: 'flaticon-investment',
             title: 'Bank & Credit Card Reconciliation',
-            desc: 'Monthly reconciliation of all accounts so you know the numbers match reality — no surprises at year-end.',
+            desc: 'Monthly reconciliation of all accounts so you know the numbers match reality. No surprises at year-end.',
           },
           {
             icon: 'flaticon-financial-profit',
@@ -124,11 +124,11 @@ export default function Bookkeeping() {
           },
           {
             heading: 'More than data entry',
-            body: 'Anyone can categorize transactions. We bring accounting judgment — catching errors, flagging unusual items, and making sure your books tell an accurate story. When tax time comes, your CPA inherits clean data instead of a cleanup project.',
+            body: 'Anyone can categorize transactions. We bring accounting judgment, catching errors, flagging unusual items, and making sure your books tell an accurate story. When tax time comes, your CPA inherits clean data instead of a cleanup project.',
           },
           {
             heading: 'Built for small businesses, ready when you grow',
-            body: 'Small businesses don\u2019t need enterprise complexity — they need books they can trust and answers they can understand. We keep things clean and straightforward in QuickBooks Online (or Xero, NetSuite, or Sage if that\u2019s where you already are). As your business scales, the same team can layer on financial reporting, payroll, and fractional CFO support — no switching firms, no starting over.',
+            body: 'Small businesses don\u2019t need enterprise complexity. They need books they can trust and answers they can understand. We keep things clean and straightforward in QuickBooks Online (or Xero, NetSuite, or Sage if that\u2019s where you already are). As your business scales, the same team can layer on financial reporting, payroll, and fractional CFO support. No switching firms, no starting over.',
           },
         ]}
       />

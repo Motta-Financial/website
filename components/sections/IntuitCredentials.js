@@ -25,7 +25,7 @@ export function ProConnectBlock() {
       <p className="motta-proconnect__text">
         Motta Financial prepares returns on Intuit ProConnect, Intuit&apos;s
         professional tax platform. Our partner-grade access lets ALFRED Ai
-        do the heavy lifting on your return in minutes — so you get a faster
+        do the heavy lifting on your return in minutes, so you get a faster
         turnaround and a CPA who spends their time on the planning that
         actually lowers your bill.
       </p>

@@ -1,11 +1,11 @@
 export const metadata = {
   title: 'Motta in the Media | Motta Financial',
   description:
-    'Podcast guest spots, founder features, and press mentions — the Motta Financial team on tax strategy, building a modern CPA firm, and the technology behind…',
+    'Podcast guest spots, founder features, and press mentions. Hear the Motta Financial team on tax strategy, building a modern CPA firm, and the technology behind…',
   openGraph: {
     title: 'Motta in the Media | Motta Financial',
     description:
-      'Podcast guest spots, founder features, and press mentions — the Motta Financial team on tax strategy, building a modern CPA firm, and the technology behind…',
+      'Podcast guest spots, founder features, and press mentions. Hear the Motta Financial team on tax strategy, building a modern CPA firm, and the technology behind…',
     type: 'website',
     siteName: 'Motta Financial',
   },

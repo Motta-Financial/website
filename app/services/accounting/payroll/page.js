@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Payroll Services | Motta Financial',
   description:
-    'Reliable payroll processing, tax filings, and compliance — multi-state, contractors, and all the complexity handled for you. An ADP Certified Partner, Gusto partner, and Rippling partner firm.',
+    'Reliable payroll processing, tax filings, and compliance: multi-state, contractors, and all the complexity handled for you. An ADP Certified Partner, Gusto partner, and Rippling partner firm.',
 };
 
 /**
@@ -58,7 +58,7 @@ function PayrollPartnersBlock() {
           {/* Accountant Connect Certified Partner badge — used as-is. */}
           <img
             src="/assets/img/partners/adp-accountant-connect-badge.png"
-            alt="ADP Certified Partner — Accountant Connect"
+            alt="ADP Certified Partner, Accountant Connect"
             style={{ height: 72, width: 'auto', flexShrink: 0 }}
           />
         </div>
@@ -68,7 +68,7 @@ function PayrollPartnersBlock() {
           </h3>
           <p style={{ margin: 0 }}>
             As an ADP Certified Partner with Accountant Connect, Motta gets
-            direct, secure access to your ADP payroll data — which means faster
+            direct, secure access to your ADP payroll data, which means faster
             answers, cleaner reconciliations, and a team that can manage payroll
             and tax filings right alongside your books.
           </p>
@@ -100,7 +100,7 @@ function PayrollPartnersBlock() {
           </h3>
           <p style={{ margin: 0 }}>
             Gusto is our preferred platform for modern, full-service payroll,
-            benefits, and HR — built for small and growing teams. As a Gusto
+            benefits, and HR, built for small and growing teams. As a Gusto
             partner firm, we can set you up, run payroll in minutes, and keep
             taxes, benefits, and compliance working together in one place.
           </p>
@@ -131,7 +131,7 @@ function PayrollPartnersBlock() {
             Rippling Partner
           </h3>
           <p style={{ margin: 0 }}>
-            Rippling brings payroll, benefits, HR, and IT into a single system —
+            Rippling brings payroll, benefits, HR, and IT into a single system,
             a great fit for fast-scaling teams. As a Rippling partner firm, we
             help you run payroll across states and entities while keeping
             onboarding, compliance, and reporting connected in one place.
@@ -154,12 +154,12 @@ export default function Payroll() {
         currentHref="/services/accounting/payroll"
         heroImage="/assets/img/services/payroll-hero.jpg"
         title="Payroll Services"
-        lede="Payroll should just work. Motta handles the processing, tax filings, and compliance so you can focus on running your business — not debugging why someone&apos;s check was wrong or chasing down a state registration."
+        lede="Payroll should just work. Motta handles the processing, tax filings, and compliance so you can focus on running your business, not debugging why someone&apos;s check was wrong or chasing down a state registration."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'Payroll Processing',
-            desc: 'Accurate, on-time paychecks for W-2 employees — direct deposit, pay stubs, and year-end W-2s handled.',
+            desc: 'Accurate, on-time paychecks for W-2 employees: direct deposit, pay stubs, and year-end W-2s handled.',
           },
           {
             icon: 'flaticon-investment',
@@ -169,7 +169,7 @@ export default function Payroll() {
           {
             icon: 'flaticon-financial-profit',
             title: 'Contractor Payments & 1099s',
-            desc: 'Contractor payment tracking and year-end 1099 preparation — so you&apos;re compliant without the paperwork headache.',
+            desc: 'Contractor payment tracking and year-end 1099 preparation, so you&apos;re compliant without the paperwork headache.',
           },
           {
             icon: 'flaticon-pie-chart',
@@ -188,7 +188,7 @@ export default function Payroll() {
           },
           {
             heading: 'Integrated with your books',
-            body: 'Payroll flows directly into your accounting system with proper coding — no manual journal entries or reconciliation headaches.',
+            body: 'Payroll flows directly into your accounting system with proper coding. No manual journal entries or reconciliation headaches.',
           },
         ]}
       />

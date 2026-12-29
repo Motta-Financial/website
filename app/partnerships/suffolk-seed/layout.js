@@ -1,11 +1,11 @@
 export const metadata = {
   title: 'Suffolk SEED Partnership | Motta Financial',
   description:
-    'Motta is a founding sponsor of the Suffolk Entrepreneurship and Educational Development Collaborative — and our founder teaches in it.',
+    'Motta is a founding sponsor of the Suffolk Entrepreneurship and Educational Development Collaborative, and our founder teaches in it.',
   openGraph: {
     title: 'Suffolk SEED Partnership | Motta Financial',
     description:
-      'Motta is a founding sponsor of the Suffolk Entrepreneurship and Educational Development Collaborative — and our founder teaches in it.',
+      'Motta is a founding sponsor of the Suffolk Entrepreneurship and Educational Development Collaborative, and our founder teaches in it.',
     type: 'website',
     siteName: 'Motta Financial',
   },

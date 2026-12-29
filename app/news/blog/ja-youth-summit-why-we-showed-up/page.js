@@ -11,7 +11,7 @@ export default function JAYouthSummitBlogPost() {
       subtitle="Notes from a day spent with the people who will run everything in ten years."
       heroImage="/assets/img/news/ja-youth-summit-2026.jpg"
       heroAlt="Caleb Long (center), Motta Financial, at the JA Southern Massachusetts Youth Summit"
-      heroCaption="Caleb Long (center), Motta Financial, at the JA Southern Massachusetts Youth Summit, May 7, 2026 — UMass Dartmouth."
+      heroCaption="Caleb Long (center), Motta Financial, at the JA Southern Massachusetts Youth Summit, May 7, 2026, UMass Dartmouth."
       backHref="/news/blog"
       backLabel="All Posts"
     >

@@ -16,7 +16,7 @@ export default function Callback1() {
               <p>
                 Tell us about your situation and a member of the Motta team
                 will follow up within one business day. New clients can move
-                straight into our intake to get scoped faster — existing
+                straight into our intake to get scoped faster. Existing
                 clients can reach us through the client portal.
               </p>
             </div>

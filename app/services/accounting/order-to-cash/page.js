@@ -5,7 +5,7 @@ import ProcessCycleMap from '@/components/sections/ProcessCycleMap';
 export const metadata = {
   title: 'Order-to-Cash | Office of the CFO | Motta Financial',
   description:
-    'Money in — from a new customer and a quote to cash in the bank and revenue recognized correctly. Powered by Motta bookkeeping, QuickBooks setup, and fractional CFO reporting.',
+    'Money in: from a new customer and a quote to cash in the bank and revenue recognized correctly. Powered by Motta bookkeeping, QuickBooks setup, and fractional CFO reporting.',
 };
 
 const GROUPS = [
@@ -146,8 +146,8 @@ export default function OrderToCash() {
       <ServiceDetailLayout
         currentHref="/services/accounting/order-to-cash"
         heroImage="/assets/img/services/order-to-cash-hero.jpg"
-        title="Order-to-Cash — Money In"
-        lede="From a new customer and a quote to cash in the bank and revenue recognized — the cycle that funds your growth. Powered by Motta Bookkeeping, QuickBooks setup, and Fractional CFO reporting, with ALFRED Ai surfacing AR aging and cash-flow signals while collections strategy stays human."
+        title="Order-to-Cash: Money In"
+        lede="From a new customer and a quote to cash in the bank and revenue recognized. It is the cycle that funds your growth. Powered by Motta Bookkeeping, QuickBooks setup, and Fractional CFO reporting, with ALFRED Ai surfacing AR aging and cash-flow signals while collections strategy stays human."
         bullets={[
           {
             icon: 'flaticon-financial-profit',
@@ -177,7 +177,7 @@ export default function OrderToCash() {
           },
           {
             heading: 'Where ALFRED Ai fits',
-            body: 'ALFRED watches AR aging and cash-flow signals in real time and flags what needs attention, while the human side of the cycle — credit decisions, customer relationships, and collections strategy — stays with your advisors.',
+            body: 'ALFRED watches AR aging and cash-flow signals in real time and flags what needs attention, while the human side of the cycle (credit decisions, customer relationships, and collections strategy) stays with your advisors.',
           },
         ]}
       />

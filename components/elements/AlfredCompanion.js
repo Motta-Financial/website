@@ -56,7 +56,7 @@ export default function AlfredCompanion() {
       onClick={open}
       className="alfred-companion"
       data-visible={visible}
-      aria-label="Chat with ALFRED — Motta's AI assistant"
+      aria-label="Chat with ALFRED, Motta's AI assistant"
     >
       <AlfredLogo size={64} glow className="alfred-companion__mark" />
       <span className="alfred-companion__tooltip">{tip}</span>

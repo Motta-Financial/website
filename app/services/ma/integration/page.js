@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Post-Close Integration & Synergy | Motta Financial',
   description:
-    'Post-close M&A integration and synergy capture — a practical plan so the value you modeled in diligence actually shows up after the deal closes.',
+    'Post-close M&A integration and synergy capture: a practical plan so the value you modeled in diligence actually shows up after the deal closes.',
 };
 
 export default function Integration() {
@@ -24,12 +24,12 @@ export default function Integration() {
           {
             icon: 'flaticon-target',
             title: 'Integration Planning',
-            desc: 'A clear, sequenced plan with owners, timelines, and milestones — built before close so day one is organized, not chaotic.',
+            desc: 'A clear, sequenced plan with owners, timelines, and milestones, built before close so day one is organized, not chaotic.',
           },
           {
             icon: 'flaticon-financial-profit',
             title: 'Synergy Capture',
-            desc: 'We translate modeled revenue and cost synergies into tracked, accountable initiatives — and measure whether they land.',
+            desc: 'We translate modeled revenue and cost synergies into tracked, accountable initiatives, and measure whether they land.',
           },
           {
             icon: 'flaticon-pie-chart',
@@ -45,15 +45,15 @@ export default function Integration() {
         sections={[
           {
             heading: 'From model to reality',
-            body: 'Synergy numbers in a diligence model are a promise; integration is how you keep it. We connect the assumptions that justified the price to a concrete operating plan — defining the initiatives, assigning ownership, and tracking results against the model month over month.',
+            body: 'Synergy numbers in a diligence model are a promise; integration is how you keep it. We connect the assumptions that justified the price to a concrete operating plan, defining the initiatives, assigning ownership, and tracking results against the model month over month.',
           },
           {
             heading: 'Experience that has done it before',
-            body: 'Our team has handled operational synergy analyses and integration efforts on real acquisitions, standardized acquisition playbooks to codify responsibilities and timelines, and managed budgets across multi-entity organizations — so your integration follows a proven framework, not improvisation.',
+            body: 'Our team has handled operational synergy analyses and integration efforts on real acquisitions, standardized acquisition playbooks to codify responsibilities and timelines, and managed budgets across multi-entity organizations, so your integration follows a proven framework, not improvisation.',
           },
           {
             heading: 'Built to scale with serial acquirers',
-            body: 'If you\u2019re acquiring repeatedly, we help codify a repeatable integration playbook — shortening lead time to value on every subsequent deal.',
+            body: 'If you\u2019re acquiring repeatedly, we help codify a repeatable integration playbook, shortening lead time to value on every subsequent deal.',
           },
         ]}
       />

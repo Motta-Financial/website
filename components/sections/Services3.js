@@ -16,14 +16,14 @@ const SERVICES = [
   {
     icon: 'flaticon-financial-profit',
     title: 'Accounting & Bookkeeping',
-    desc: 'Clean books, on-time payroll, monthly reporting, and a fractional CFO when you need one — so you always know where your business stands.',
+    desc: 'Clean books, on-time payroll, monthly reporting, and a fractional CFO when you need one, so you always know where your business stands.',
     href: '/services/accounting-advisory',
   },
   {
     icon: 'flaticon-light-bulb',
     title: 'Business AI Transformation',
     href: '/services/business-ai-transformation',
-    desc: 'Our AI-certified team rebuilds the way your business runs — replacing manual work with smart automation so your people focus on the things that actually grow the company.',
+    desc: 'Our AI-certified team rebuilds the way your business runs, replacing manual work with smart automation so your people focus on the things that actually grow the company.',
   },
 ];
 

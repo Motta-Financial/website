@@ -12,7 +12,7 @@ export default function Preloader() {
     return (
         <div id="preloader" className="motta-preloader">
             <div className="motta-preloader__inner">
-                <AlfredLogo size={120} glow priority alt="Loading — ALFRED Ai" />
+                <AlfredLogo size={120} glow priority alt="Loading ALFRED Ai" />
                 <span className="motta-preloader__label">Loading</span>
             </div>
         </div>

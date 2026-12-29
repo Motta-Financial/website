@@ -30,7 +30,7 @@ export const metadata = {
   // Resolves every relative canonical / Open Graph URL below and in child pages.
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Motta Financial — Tech-Forward CPAs. Powered by ALFRED Ai.',
+    default: 'Motta Financial | Tech-Forward CPAs. Powered by ALFRED Ai.',
     // Page titles already end in "| Motta Financial"; the old '%s · Motta'
     // template turned them into "… | Motta Financial · Motta".
     template: '%s',
@@ -76,7 +76,7 @@ const ORGANIZATION_JSON_LD = {
   location: [
     {
       '@type': 'Place',
-      name: 'Motta Financial — Boston',
+      name: 'Motta Financial, Boston',
       address: {
         '@type': 'PostalAddress',
         streetAddress: '101 Federal St., Suite 1900',
@@ -88,7 +88,7 @@ const ORGANIZATION_JSON_LD = {
     },
     {
       '@type': 'Place',
-      name: 'Motta Financial — Las Vegas',
+      name: 'Motta Financial, Las Vegas',
       address: {
         '@type': 'PostalAddress',
         streetAddress: '9205 West Russell Road, Building 3, Suite 240',

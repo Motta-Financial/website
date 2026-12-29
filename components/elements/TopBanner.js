@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 const MESSAGES = [
   {
-    text: 'Routine tax prep, drafted in minutes — so our CPAs can spend their time on planning, not data entry. Powered by ALFRED, our proprietary AI.',
+    text: 'Routine tax prep, drafted in minutes, so our CPAs can spend their time on planning, not data entry. Powered by ALFRED, our proprietary AI.',
   },
   {
     text: 'Intuit featured Motta in an official ProConnect Tax case study on how we built a scalable practice with automation and ALFRED Ai.',

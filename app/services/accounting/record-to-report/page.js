@@ -5,7 +5,7 @@ import ProcessCycleMap from '@/components/sections/ProcessCycleMap';
 export const metadata = {
   title: 'Record-to-Report | Office of the CFO | Motta Financial',
   description:
-    'The numbers — from sub-ledger close through consolidated, GAAP-grade financial statements. Powered by Motta monthly close, technical accounting, and Office of the CFO reporting.',
+    'The numbers: from sub-ledger close through consolidated, GAAP-grade financial statements. Powered by Motta monthly close, technical accounting, and Office of the CFO reporting.',
 };
 
 const GROUPS = [
@@ -110,8 +110,8 @@ export default function RecordToReport() {
       <ServiceDetailLayout
         currentHref="/services/accounting/record-to-report"
         heroImage="/assets/img/services/record-to-report-hero.jpg"
-        title="Record-to-Report — The Numbers"
-        lede="From sub-ledger close through consolidated, GAAP-grade financial statements — the monthly close that tells you where you really stand. Powered by Motta monthly close, technical accounting, and Office of the CFO reporting, with ALFRED Ai running the close checklist and reconciliations while technical judgment stays with our CPAs."
+        title="Record-to-Report: The Numbers"
+        lede="From sub-ledger close through consolidated, GAAP-grade financial statements. It is the monthly close that tells you where you really stand. Powered by Motta monthly close, technical accounting, and Office of the CFO reporting, with ALFRED Ai running the close checklist and reconciliations while technical judgment stays with our CPAs."
         bullets={[
           {
             icon: 'flaticon-pie-chart',
@@ -141,7 +141,7 @@ export default function RecordToReport() {
           },
           {
             heading: 'Where ALFRED Ai fits',
-            body: 'ALFRED runs the close checklist and reconciliations and keeps the calendar moving, while technical judgment — revenue recognition, consolidations, disclosures, and standard-setting changes — stays firmly with our CPAs.',
+            body: 'ALFRED runs the close checklist and reconciliations and keeps the calendar moving, while technical judgment (revenue recognition, consolidations, disclosures, and standard-setting changes) stays firmly with our CPAs.',
           },
         ]}
       />

@@ -26,7 +26,7 @@ export default function About2() {
                 <div className="section-title mb-20 tg-heading-subheading animation-style3">
                   <span className="sub-title">About Motta Financial</span>
                   <h2 className="title tg-element-title">
-                    Tech-forward CPAs powered by ALFRED Ai — for clients who
+                    Tech-forward CPAs powered by ALFRED Ai, for clients who
                     want a firm that thinks ahead.
                   </h2>
                 </div>
@@ -35,7 +35,7 @@ export default function About2() {
                   tax strategy, integrated advisory, and the full Office of the
                   CFO. Founded in 2023 by Big Four alumni and operating from
                   Boston and Las Vegas, we serve business owners, executives,
-                  and channel partners nationally — pairing senior-level
+                  and channel partners nationally, pairing senior-level
                   relationships with our proprietary AI platform to deliver
                   sophisticated work product at speeds traditional firms
                   can&apos;t match.

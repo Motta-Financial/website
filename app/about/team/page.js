@@ -6,7 +6,7 @@ import TeamBioSheet from '@/components/team/TeamBioSheet';
 export const metadata = {
   title: 'Meet Our Team | Motta Financial',
   description:
-    'Meet the Motta Financial team — the partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices.',
+    'Meet the Motta Financial team: the partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices.',
 };
 
 const teamMembers = [
@@ -88,7 +88,7 @@ const teamMembers = [
     credentials: 'Controller-Level · Fractional CFO · Multi-Client · 19 Years Experience',
     image: '/assets/img/team/shinika-shelley.jpg',
     blurb:
-      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities — leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients. Known for her precision, process improvement instincts, and ability to manage complex multi-client engagements, Shinika is also the founder of Last Stop Consulting LLC.",
+      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities, leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients. Known for her precision, process improvement instincts, and ability to manage complex multi-client engagements, Shinika is also the founder of Last Stop Consulting LLC.",
     email: 'Shinika.Shelley@MottaFinancial.com',
     linkedin: 'https://www.linkedin.com/in/shinika-shelley-367385116/',
     calendly: 'https://calendly.com/shinika-shelley-mottafinancial',

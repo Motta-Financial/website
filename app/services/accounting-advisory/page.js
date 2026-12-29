@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Accounting & Payroll | Motta Financial',
   description:
-    'Clean books, on-time payroll, monthly reporting, and a fractional CFO when you need one — handled by senior accountants with ALFRED Ai doing the heavy lifting in the background.',
+    'Clean books, on-time payroll, monthly reporting, and a fractional CFO when you need one, handled by senior accountants with ALFRED Ai doing the heavy lifting in the background.',
 };
 
 export default function AccountingAdvisory() {
@@ -19,7 +19,7 @@ export default function AccountingAdvisory() {
         currentHref="/services/accounting-advisory"
         heroImage="/assets/img/services/services_details02.jpg"
         title="Accounting & Payroll"
-        lede="If you can't trust the numbers, you can't make a good decision. Motta keeps your books clean and your payroll on time, then layers on the simple reporting most firms skip — so every month you actually understand what your business is doing and where it's headed."
+        lede="If you can't trust the numbers, you can't make a good decision. Motta keeps your books clean and your payroll on time, then layers on the simple reporting most firms skip, so every month you actually understand what your business is doing and where it's headed."
         bullets={[
           {
             icon: 'flaticon-financial-profit',
@@ -29,7 +29,7 @@ export default function AccountingAdvisory() {
           {
             icon: 'flaticon-report',
             title: 'Reports You Actually Read',
-            desc: 'Plain-English monthly summaries with the few numbers that matter most for your business — not a 40-page download.',
+            desc: 'Plain-English monthly summaries with the few numbers that matter most for your business, not a 40-page download.',
           },
           {
             icon: 'flaticon-investment',
@@ -39,17 +39,17 @@ export default function AccountingAdvisory() {
           {
             icon: 'flaticon-target',
             title: 'Fractional CFO',
-            desc: 'When you need a senior finance leader for cash planning, forecasting, or a fundraise — without hiring full-time.',
+            desc: 'When you need a senior finance leader for cash planning, forecasting, or a fundraise, without hiring full-time.',
           },
         ]}
         sections={[
           {
             heading: 'Works with the tools you already use',
-            body: "QuickBooks Online, Xero, NetSuite, Gusto, Rippling, Bill.com — we plug in to whatever you're already running. ALFRED Ai connects to your bank, payroll, and expense systems so the books stay current without anyone chasing receipts.",
+            body: "QuickBooks Online, Xero, NetSuite, Gusto, Rippling, Bill.com. We plug in to whatever you're already running. ALFRED Ai connects to your bank, payroll, and expense systems so the books stay current without anyone chasing receipts.",
           },
           {
             heading: 'When it makes sense',
-            body: "You're a small business or growing company that needs more than a part-time bookkeeper but isn't ready to hire a controller. Motta drops in as the senior accounting team you don't have to recruit — and you only pay for what you actually need.",
+            body: "You're a small business or growing company that needs more than a part-time bookkeeper but isn't ready to hire a controller. Motta drops in as the senior accounting team you don't have to recruit, and you only pay for what you actually need.",
           },
         ]}
       />

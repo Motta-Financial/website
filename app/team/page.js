@@ -5,7 +5,7 @@ import TeamContactLinks from '@/components/team/TeamContactLinks';
 export const metadata = {
   title: 'Meet Our Professionals | Motta Financial',
   description:
-    'Meet the Motta Financial team — partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices across Boston and Las Vegas.',
+    'Meet the Motta Financial team: partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices across Boston and Las Vegas.',
 };
 
 const teamMembers = [
@@ -89,7 +89,7 @@ const teamMembers = [
     image:
       '/assets/img/team/shinika-shelley.jpg',
     blurb:
-      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities — leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients.",
+      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities, leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients.",
     email: 'Shinika.Shelley@MottaFinancial.com',
     linkedin: 'https://www.linkedin.com/in/shinika-shelley-367385116/',
     calendly: 'https://calendly.com/shinika-shelley-mottafinancial',
@@ -117,7 +117,7 @@ export default function Team() {
                   <p className="mt-3">
                     The partners, advisors, and associates leading Motta
                     Financial&apos;s tax, accounting, advisory, and client
-                    experience practices — across our Boston and Las Vegas
+                    experience practices across our Boston and Las Vegas
                     offices.
                   </p>
                 </div>

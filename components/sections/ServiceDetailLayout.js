@@ -132,7 +132,7 @@ export default function ServiceDetailLayout({
                   </h4>
                   <p style={{ marginBottom: 18 }}>
                     Tell us a little about your situation and we&apos;ll get
-                    back to you — usually within one business day.
+                    back to you, usually within one business day.
                   </p>
                   <IntakeButton className="btn mr-10" source={`service: ${title}`}>
                     Become a Client

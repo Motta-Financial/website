@@ -5,7 +5,7 @@ import IntakeButton from '@/components/intake/IntakeButton';
 export const metadata = {
   title: 'Contact Motta Financial',
   description:
-    'Send us a message — Motta Financial is a tech-forward CPA firm with offices in Boston, MA and Las Vegas, NV.',
+    'Send us a message. Motta Financial is a tech-forward CPA firm with offices in Boston, MA and Las Vegas, NV.',
 };
 
 export default function Contact() {

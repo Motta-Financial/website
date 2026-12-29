@@ -6,7 +6,7 @@ import { TechPartnersStrip } from '@/components/sections/IntuitCredentials';
 export const metadata = {
   title: 'All Services | Motta Financial',
   description:
-    'Tax, accounting, business advisory, and wealth management from Motta Financial — a modern CPA firm powered by ALFRED Ai.',
+    'Tax, accounting, business advisory, and wealth management from Motta Financial, a modern CPA firm powered by ALFRED Ai.',
 };
 
 const SERVICE_CATEGORIES = [
@@ -14,7 +14,7 @@ const SERVICE_CATEGORIES = [
     title: 'Tax',
     href: '/services/tax',
     icon: 'flaticon-profit',
-    desc: 'Year-round tax planning and preparation for individuals, families, and businesses — with ALFRED Ai handling the heavy lifting so your CPA can focus on strategy.',
+    desc: 'Year-round tax planning and preparation for individuals, families, and businesses, with ALFRED Ai handling the heavy lifting so your CPA can focus on strategy.',
     services: [
       { title: 'Tax Planning & Preparation', href: '/services/tax' },
       { title: 'Small Business Tax Advisory', href: '/services/tax/small-business' },
@@ -25,7 +25,7 @@ const SERVICE_CATEGORIES = [
     title: 'Office of the CFO',
     href: '/services/accounting',
     icon: 'flaticon-financial-profit',
-    desc: 'One team owns your whole finance function — Procure-to-Pay, Order-to-Cash, and Record-to-Report — on shared data, under one accountable partner.',
+    desc: 'One team owns your whole finance function (Procure-to-Pay, Order-to-Cash, and Record-to-Report) on shared data, under one accountable partner.',
     services: [
       { title: 'Procure-to-Pay (Money Out)', href: '/services/accounting/procure-to-pay' },
       { title: 'Order-to-Cash (Money In)', href: '/services/accounting/order-to-cash' },
@@ -40,7 +40,7 @@ const SERVICE_CATEGORIES = [
     title: 'Mergers & Acquisitions',
     href: '/services/ma',
     icon: 'flaticon-investment',
-    desc: 'Institutional-grade deal execution for the lower-middle market — valuations, due diligence, quality of earnings, buy-side and sell-side advisory, financial modeling, and post-close integration.',
+    desc: 'Institutional-grade deal execution for the lower-middle market: valuations, due diligence, quality of earnings, buy-side and sell-side advisory, financial modeling, and post-close integration.',
     services: [
       { title: 'Business Valuations (409A & Transaction)', href: '/services/ma/business-valuations' },
       { title: 'M&A Due Diligence', href: '/services/ma/due-diligence' },
@@ -54,21 +54,21 @@ const SERVICE_CATEGORIES = [
     title: 'Business Advisory',
     href: '/services/business-advisory',
     icon: 'flaticon-target',
-    desc: 'Strategic advice for business owners — entity structuring, growth planning, M&A support, and the guidance you need to make confident decisions.',
+    desc: 'Strategic advice for business owners: entity structuring, growth planning, M&A support, and the guidance you need to make confident decisions.',
     services: [],
   },
   {
     title: 'SaaS & Technology Advisory',
     href: '/services/saas-tech-advisory',
     icon: 'flaticon-startup',
-    desc: 'Where finance meets go-to-market for SaaS and technology companies — AWS Marketplace launch, Quote-to-Cash transformation, and audit-ready ASC 606 revenue accounting.',
+    desc: 'Where finance meets go-to-market for SaaS and technology companies: AWS Marketplace launch, Quote-to-Cash transformation, and audit-ready ASC 606 revenue accounting.',
     services: [],
   },
   {
     title: 'Wealth Management',
     href: '/services/wealth-management',
     icon: 'flaticon-piggy-bank',
-    desc: 'Comprehensive financial planning and investment management — retirement, estate planning, and tax-smart strategies to build and protect wealth.',
+    desc: 'Comprehensive financial planning and investment management: retirement, estate planning, and tax-smart strategies to build and protect wealth.',
     services: [],
   },
 ];
@@ -94,8 +94,8 @@ export default function Services() {
                 <p className="mt-3">
                   Most firms make you bounce between a bookkeeper, a tax
                   preparer, a financial advisor, and a business consultant. At
-                  Motta, all of them sit on the same team — looking at the
-                  same numbers and pulling toward the same goals — with
+                  Motta, all of them sit on the same team, looking at the
+                  same numbers and pulling toward the same goals, with
                   ALFRED Ai handling the busywork in the background.
                 </p>
               </div>

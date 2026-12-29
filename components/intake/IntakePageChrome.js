@@ -49,8 +49,8 @@ export default function IntakePageChrome({ source, children }) {
             Let&apos;s scope your engagement.
           </h1>
           <p className="motta-intake-page__lede">
-            Share a few details about your situation and our team — with a
-            little help from <strong>ALFRED Ai</strong> — will follow up
+            Share a few details about your situation and our team (with a
+            little help from <strong>ALFRED Ai</strong>) will follow up
             within one business day.
           </p>
 

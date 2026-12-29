@@ -25,7 +25,7 @@ const STORIES = [
     kicker: 'Featured by Intuit',
     tag: 'ProConnect Tax Case Study',
     title: 'Intuit Featured How We Built A Scalable Tax Practice.',
-    body: 'Intuit profiled Motta Financial in an official ProConnect Tax case study — the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not paperwork.',
+    body: 'Intuit profiled Motta Financial in an official ProConnect Tax case study: the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not paperwork.',
     cta: { href: '/news/press/proconnect-case-study', label: 'Read the case study' },
     secondary: { href: '/alfred', label: 'Meet ALFRED Ai' },
     image: '/assets/img/news/proconnect-case-study.jpg',
@@ -48,7 +48,7 @@ const STORIES = [
     kicker: 'In the Media',
     tag: 'Madison Advisory AI Podcast',
     title: '“AI Buys Time. Judgment Makes The Decision.”',
-    body: 'Motta founder Dat Le joined Amanda Verner Thompson on the Madison Advisory AI Podcast to talk about responsible AI inside a real operating CPA firm — not the hype, the execution.',
+    body: 'Motta founder Dat Le joined Amanda Verner Thompson on the Madison Advisory AI Podcast to talk about responsible AI inside a real operating CPA firm. Not the hype, the execution.',
     // Deep-links to this episode's card; /news/media lists an older story first.
     cta: { href: '/news/media#madison-advisory-ai-buys-time', label: 'See the coverage' },
     image: '/assets/img/news/madison-advisory-ai-podcast.jpg',
@@ -62,7 +62,7 @@ const STORIES = [
     kicker: 'Paying It Forward',
     tag: 'Suffolk University',
     title: 'A Thank-You To The Professors Who Started It All.',
-    body: 'Motta founder Dat Le joined fellow Suffolk alumni in a $225,000 surprise gift to honor Associate Dean Tracey Riley — establishing the Accounting Winternships Fund and the Tracey Riley Legacy Fund.',
+    body: 'Motta founder Dat Le joined fellow Suffolk alumni in a $225,000 surprise gift to honor Associate Dean Tracey Riley, establishing the Accounting Winternships Fund and the Tracey Riley Legacy Fund.',
     cta: { href: '/news/blog/paying-it-forward-suffolk-scholarship', label: 'Read the story' },
     image: '/assets/img/news/suffolk-scholarship/hug.jpg',
     imagePosition: 'center 30%',
@@ -281,7 +281,7 @@ export default function HeroSlider() {
                   </h1>
                   <p>
                     Founded in 2023 by Big Four alumni in Boston and Las Vegas, Motta Financial
-                    pairs hands-on tax and accounting advice with our own AI platform — so your
+                    pairs hands-on tax and accounting advice with our own AI platform, so your
                     CPA spends time on you and your goals, not on paperwork.
                   </p>
                   <IntakeButton className="btn mr-10" source="hero">
