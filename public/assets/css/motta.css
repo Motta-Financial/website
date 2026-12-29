@@ -4313,20 +4313,15 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
 .motta-about-team-teaser .btn,
 .motta-about-cta .btn { font-size: 13px; padding: 11px 20px; line-height: 1.2; }
 
-/* Each colored band becomes an inset panel so the page background shows between them. */
 .motta-about-story,
 .motta-about-philosophy,
 .motta-about-difference,
 .motta-about-who,
 .motta-about-team-teaser,
 .motta-about-cta {
-  margin: 20px 20px 0;
-  border-radius: 24px;
-  overflow: hidden;
-  padding-top: 72px;
-  padding-bottom: 72px;
+  padding-top: 104px;
+  padding-bottom: 104px;
 }
-.motta-about-cta { margin-bottom: 20px; }
 
 @media (max-width: 767.98px) {
   body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__title { font-size: 25px; }
@@ -4354,10 +4349,7 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
   .motta-about-who,
   .motta-about-team-teaser,
   .motta-about-cta {
-    margin: 12px 10px 0;
-    border-radius: 18px;
-    padding-top: 44px;
-    padding-bottom: 44px;
+    padding-top: 68px;
+    padding-bottom: 68px;
   }
-  .motta-about-cta { margin-bottom: 12px; }
 }
