@@ -4434,15 +4434,13 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
   .motta-about-difference .motta-about-difference__stat { padding: 14px 0; }
 }
 
-/* Pill buttons keep their color on hover: the base template's ::before
-   sweep (which fills the pill with the darker secondary green) is removed. */
-.btn::before {
-  display: none !important;
-}
-
-/* Touch screens: no hover lift either. A tap would otherwise leave the
-   hover state stuck after release. */
+/* Touch screens (phones, tablets): no hover effects on pill buttons. A tap
+   would otherwise leave the hover state stuck after release. Desktop mice
+   keep the template's forest-green ::before sweep. */
 @media (hover: none) {
+  .btn::before {
+    display: none !important;
+  }
   .btn,
   .btn::after,
   .btn * {
