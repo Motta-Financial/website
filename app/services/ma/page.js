@@ -5,24 +5,24 @@ import IntakeButton from '@/components/intake/IntakeButton';
 export const metadata = {
   title: 'Mergers & Acquisitions | Motta Financial',
   description:
-    'Institutional-grade M&A advisory for the lower-middle market — business valuations, due diligence, quality of earnings, buy-side and sell-side advisory, financial modeling, and post-close integration.',
+    'Institutional-grade M&A advisory for the lower-middle market: business valuations, due diligence, quality of earnings, buy-side and sell-side advisory, financial modeling, and post-close integration.',
 };
 
 const SERVICES = [
   {
     href: '/services/ma/business-valuations',
     title: 'Business Valuations (409A & Transaction)',
-    desc: 'Defensible, transaction-ready valuations — formal 409A and deal valuations backed by rigorous modeling, with a free real-time BizEquity valuation to get you started.',
+    desc: 'Defensible, transaction-ready valuations: formal 409A and deal valuations backed by rigorous modeling, with a free real-time BizEquity valuation to get you started.',
   },
   {
     href: '/services/ma/due-diligence',
     title: 'M&A Due Diligence',
-    desc: 'Buy-side and sell-side diligence coordination — financial, operational, and commercial analysis that surfaces risk and protects value before you sign.',
+    desc: 'Buy-side and sell-side diligence coordination: financial, operational, and commercial analysis that surfaces risk and protects value before you sign.',
   },
   {
     href: '/services/ma/buy-sell-advisory',
     title: 'Buy-Side & Sell-Side Advisory',
-    desc: 'End-to-end transaction support — from sourcing and LOIs through negotiation and close, with the deal discipline of an in-house corporate development team.',
+    desc: 'End-to-end transaction support, from sourcing and LOIs through negotiation and close, with the deal discipline of an in-house corporate development team.',
   },
   {
     href: '/services/ma/quality-of-earnings',
@@ -72,7 +72,7 @@ export default function MergersAcquisitions() {
                 <p style={{ maxWidth: '65ch', margin: '0 auto' }}>
                   Owners and sponsors deserve the same caliber of analysis the
                   institutional buyers across the table are getting. Motta
-                  brings the model, the diligence, and the integration plan —
+                  brings the model, the diligence, and the integration plan,
                   without the layered fees that usually come with it.
                 </p>
               </div>
@@ -181,7 +181,7 @@ export default function MergersAcquisitions() {
                   practice with seven-plus years of in-house strategic finance
                   and corporate development experience across high-growth,
                   sponsor-backed, and platform organizations. He has executed
-                  transactions and scaled finance functions — including
+                  transactions and scaled finance functions, including
                   supporting a private-equity-backed exit to KKR-backed
                   BrightSpring Health, and a multi-state acquisition program
                   that grew a physician practice patient panel 10x and hospice
@@ -256,8 +256,8 @@ export default function MergersAcquisitions() {
                 >
                   &ldquo;Owners and sponsors deserve the same caliber of analysis
                   the institutional buyers across the table are getting. My job
-                  is to bring that rigor — the model, the diligence, the
-                  integration plan — without the layered fees that usually come
+                  is to bring that rigor (the model, the diligence, the
+                  integration plan) without the layered fees that usually come
                   with it.&rdquo;
                 </blockquote>
               </div>

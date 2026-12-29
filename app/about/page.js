@@ -38,7 +38,7 @@ export default function About() {
               <div className="motta-about-story__media">
                 <img
                   src="/assets/img/about/vegas-resorts-world.jpg"
-                  alt="Las Vegas skyline at night with The Strat, Circa, Encore, Venetian, and Conrad lit up — home to Motta Financial's Las Vegas office"
+                  alt="Las Vegas skyline at night with The Strat, Circa, Encore, Venetian, and Conrad lit up, home of Motta Financial's Las Vegas office"
                 />
                 <div className="motta-about-story__tint" aria-hidden="true" />
                 <div className="motta-about-story__chip" aria-hidden="true">
@@ -53,7 +53,7 @@ export default function About() {
               <div className="motta-about-story__content">
                 <span className="motta-eyebrow">Who we are</span>
                 <h2 className="motta-about-story__title">
-                  A CPA firm that thinks ahead — not just files on time.
+                  A CPA firm that thinks ahead, not just files on time.
                 </h2>
                 <p>
                   Motta Financial was started in 2023 by Big Four alumni
@@ -64,19 +64,13 @@ export default function About() {
                   on you, your family, and your business.
                 </p>
                 <p>
-                  We work with individuals, small business owners, and
-                  non-profits across the country from offices in Boston
-                  and Las Vegas. The goal is simple: one team that handles
-                  your taxes, books, and planning together — so every
-                  decision lines up with the rest of your life.
+                  From offices in Boston and Las Vegas, we serve
+                  individuals, small businesses, and non-profits nationwide.
+                  One team handles your taxes, books, and planning together.
                 </p>
                 <div className="motta-about-story__cta">
                   <Link href="/services" className="btn">
                     See What We Do
-                  </Link>
-                  <Link href="/about/team" className="motta-link">
-                    Meet the team
-                    <span aria-hidden="true">→</span>
                   </Link>
                 </div>
               </div>
@@ -95,11 +89,10 @@ export default function About() {
             Too good to waste.
           </h2>
           <p className="motta-about-philosophy__body">
-            Our name comes from the Japanese idea of <em>Mottainai</em>{' '}
-            — the regret of letting anything good go to waste. It&apos;s
-            how we run our firm: no time wasted on paperwork our software
-            can handle, no opportunity missed to plan ahead, and no
-            client treated like just another return in the stack.
+            Our name comes from the Japanese idea of <em>Mottainai</em>:
+            the regret of letting anything good go to waste. We don&apos;t
+            waste time on paperwork software can handle, miss a chance to
+            plan ahead, or treat you like another return in the stack.
           </p>
         </div>
       </section>
@@ -113,12 +106,9 @@ export default function About() {
               A tech-forward CPA firm built to give your time back.
             </h2>
             <p className="motta-about-difference__sub">
-              Most firms are stuck doing the same data entry they did 20
-              years ago. We built Motta to be different from day one — a
-              CPA team paired with our own AI agent, ALFRED, on top of a
-              ProConnect Tax + QuickBooks Online stack that automates the
-              busywork. The result is a firm that scales without losing
-              the high-touch relationship clients are paying for.
+              Most firms still do the same data entry they did 20 years
+              ago. We pair our CPAs with ALFRED, our own AI agent, so the
+              busywork is automated and you keep a high-touch relationship.
             </p>
           </div>
 
@@ -162,7 +152,7 @@ export default function About() {
             <p className="motta-about-difference__services-sub">
               Six services. One team. One conversation. Most clients come to
               us with a separate bookkeeper, tax preparer, and financial
-              planner — none of whom talk to each other. At Motta, all of it
+              planner, none of whom talk to each other. At Motta, all of it
               sits under one roof, with one CPA who knows your situation.
             </p>
             <div className="row motta-about-services__grid">
@@ -231,7 +221,7 @@ export default function About() {
               </h2>
               <p>
                 Your day-to-day is led by a tax director and a dedicated
-                associate, alongside a senior accounting manager — all
+                associate, alongside a senior accounting manager, all
                 reporting to managing partner Dat Le, CPA. No outsourcing,
                 no junior preparer you&apos;ve never met.
               </p>
@@ -253,7 +243,7 @@ export default function About() {
               </h2>
               <p>
                 Tell us a little about your situation. We&apos;ll get
-                back to you — usually within one business day — and
+                back to you (usually within one business day) and
                 point you in the right direction even if we&apos;re not
                 the right fit.
               </p>
@@ -277,7 +267,7 @@ const STATS = [
   {
     num: '~80%',
     label:
-      'less time on data entry per return — ALFRED + ProConnect Books-to-Tax',
+      'less time on data entry per return with ALFRED + ProConnect Books-to-Tax',
   },
   {
     num: '30 min',
@@ -286,12 +276,12 @@ const STATS = [
   {
     num: '1 hub',
     label:
-      'every client message, document, and signature centralized in one secure portal — no email chains, no lost attachments',
+      'every client message, document, and signature centralized in one secure portal. No email chains, no lost attachments',
   },
   {
     num: '24/7',
     label:
-      'overnight workflow with our Chennai team and AI agents — no waiting weeks for a draft',
+      'overnight workflow with our Chennai team and AI agents. No waiting weeks for a draft',
   },
 ];
 
@@ -299,12 +289,12 @@ const PRINCIPLES = [
   {
     num: '01',
     title: 'Plan first, file second.',
-    body: "We map out your tax picture before the year ends — not after. That's where the actual savings live.",
+    body: "We map out your tax picture before the year ends, not after. That's where the actual savings live.",
   },
   {
     num: '02',
     title: 'One team, one conversation.',
-    body: 'Your CPA, bookkeeper, and planner are on the same team — so advice on one thing accounts for everything else.',
+    body: 'Your CPA, bookkeeper, and planner are on the same team, so advice on one thing accounts for everything else.',
   },
   {
     num: '03',
@@ -322,7 +312,7 @@ const SERVICES = [
   {
     icon: 'flaticon-investment',
     title: 'Tax Planning & Preparation',
-    desc: 'Year-round strategy and stress-free filing — drafted by ALFRED Ai, reviewed by your CPA.',
+    desc: 'Year-round strategy and stress-free filing, drafted by ALFRED Ai, reviewed by your CPA.',
     href: '/services/tax',
   },
   {

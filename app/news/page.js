@@ -9,7 +9,7 @@ const FEATURED = {
   title:
     'How Motta Financial Built a Scalable Tax Practice with Intuit ProConnect Tax',
   desc:
-    'Intuit featured Motta Financial in an official ProConnect Tax case study — the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not admin.',
+    'Intuit featured Motta Financial in an official ProConnect Tax case study: the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not admin.',
 };
 
 const RECENT = [

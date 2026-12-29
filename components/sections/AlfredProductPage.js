@@ -8,12 +8,12 @@ const CAPABILITIES = [
   {
     icon: 'flaticon-target',
     title: 'Unified Client Intelligence',
-    desc: 'Every conversation, document, and engagement detail in one view — ALFRED integrates with your existing practice management, scheduling, and financial systems.',
+    desc: 'Every conversation, document, and engagement detail in one view. ALFRED integrates with your existing practice management, scheduling, and financial systems.',
   },
   {
     icon: 'flaticon-pie-chart',
     title: 'Live Dashboards & KPIs',
-    desc: 'Real-time visibility into business health, team performance, client status, and revenue metrics — pulling data from all your connected platforms automatically.',
+    desc: 'Real-time visibility into business health, team performance, client status, and revenue metrics, pulling data from all your connected platforms automatically.',
   },
   {
     icon: 'flaticon-investment',
@@ -23,7 +23,7 @@ const CAPABILITIES = [
   {
     icon: 'flaticon-financial-profit',
     title: 'Workflow Automation',
-    desc: 'Intake, proposals, payments, scheduling, and onboarding coordinated end-to-end across your existing tools — no manual data entry between systems.',
+    desc: 'Intake, proposals, payments, scheduling, and onboarding coordinated end-to-end across your existing tools, no manual data entry between systems.',
   },
   {
     icon: 'flaticon-report',
@@ -44,7 +44,7 @@ const AUDIENCES = [
   },
   {
     title: 'Law Firms',
-    desc: 'Matter management, billing, client communications, and research — all connected and intelligent.',
+    desc: 'Matter management, billing, client communications, and research, all connected and intelligent.',
   },
   {
     title: 'Professional Services',
@@ -167,9 +167,9 @@ export default function AlfredProductPage() {
                   lineHeight: 1.65,
                 }}
               >
-                ALFRED Ai — our Artificial Liaison for Rapid Efficient Delivery —
-                integrates with your existing tools — practice management,
-                scheduling, billing, document storage — and turns disconnected systems 
+                ALFRED Ai (our Artificial Liaison for Rapid Efficient Delivery)
+                integrates with your existing tools (practice management,
+                scheduling, billing, document storage) and turns disconnected systems 
                 into one intelligent workspace with live data, smart automation, and 
                 an AI assistant that actually knows your clients.
               </p>
@@ -223,7 +223,7 @@ export default function AlfredProductPage() {
                 className="motta-section-title"
                 style={{ marginBottom: 20 }}
               >
-                Three problems every professional services firm has — solved
+                Three problems every professional services firm has, solved
               </h2>
             </div>
           </div>
@@ -260,7 +260,7 @@ export default function AlfredProductPage() {
                   Centralized Client Intelligence
                 </h3>
                 <p style={{ color: 'rgba(43, 47, 36, 0.75)', lineHeight: 1.65, margin: 0 }}>
-                  Client information, notes, communications, and project status — all in one place. 
+                  Client information, notes, communications, and project status, all in one place. 
                   No more switching between five apps to get the full picture before a meeting.
                 </p>
               </div>
@@ -297,7 +297,7 @@ export default function AlfredProductPage() {
                   Live Dashboards & Business Health
                 </h3>
                 <p style={{ color: 'rgba(43, 47, 36, 0.75)', lineHeight: 1.65, margin: 0 }}>
-                  Revenue, utilization, pipeline, deadlines, team workload — real-time visibility 
+                  Revenue, utilization, pipeline, deadlines, team workload: real-time visibility 
                   across all your business platforms. Track KPIs without building reports.
                 </p>
               </div>
@@ -334,7 +334,7 @@ export default function AlfredProductPage() {
                   AI Assistant with Context
                 </h3>
                 <p style={{ color: 'rgba(43, 47, 36, 0.75)', lineHeight: 1.65, margin: 0 }}>
-                  Research, prep work, draft communications — powered by the latest AI models, 
+                  Research, prep work, draft communications, powered by the latest AI models, 
                   anchored on your actual client data and the most recent conversations.
                 </p>
               </div>
@@ -367,7 +367,7 @@ export default function AlfredProductPage() {
                 Everything a modern firm needs
               </h2>
               <p style={{ color: 'rgba(244, 241, 235, 0.75)', fontSize: 17, lineHeight: 1.65 }}>
-                ALFRED integrates with your existing tools and adds intelligence on top — 
+                ALFRED integrates with your existing tools and adds intelligence on top, 
                 no rip-and-replace required.
               </p>
             </div>

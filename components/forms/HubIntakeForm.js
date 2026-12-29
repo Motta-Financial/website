@@ -59,8 +59,8 @@ const honeypotStyle = {
 
 const SERVICE_FOCUS_OPTIONS = [
   { value: '', label: 'How can we help?' },
-  { value: 'Personal Only', label: 'Personal — individual taxes, planning, IRS support' },
-  { value: 'Business Only', label: 'Business — bookkeeping, payroll, business taxes, formation' },
+  { value: 'Personal Only', label: 'Personal: individual taxes, planning, IRS support' },
+  { value: 'Business Only', label: 'Business: bookkeeping, payroll, business taxes, formation' },
   { value: 'Both Personal & Business', label: 'Both personal & business' },
 ];
 
@@ -340,6 +340,8 @@ function SectionCard({ step, total, eyebrow, title, sub, children }) {
 export default function HubIntakeForm() {
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState(null);
+  const [invalidFields, setInvalidFields] = useState([]);
+  const alertRef = useRef(null);
   const [serviceFocus, setServiceFocus] = useState('');
   const [services, setServices] = useState([]);
   const [servicesOther, setServicesOther] = useState('');
@@ -384,11 +386,57 @@ export default function HubIntakeForm() {
     setter(list.includes(value) ? list.filter((x) => x !== value) : [...list, value]);
   }
 
+  function showAlert() {
+    requestAnimationFrame(() => {
+      const el = alertRef.current;
+      if (!el) return;
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      el.focus({ preventScroll: true });
+    });
+  }
+
+  function focusField(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    el.focus({ preventScroll: true });
+  }
+
+  function onFieldChange(e) {
+    const el = e.target;
+    if (el.getAttribute('aria-invalid') !== 'true' || !el.checkValidity()) return;
+    el.removeAttribute('aria-invalid');
+    setInvalidFields((list) => list.filter((f) => f.id !== el.id));
+  }
+
   async function onSubmit(e) {
     e.preventDefault();
+    const form = e.currentTarget;
+
+    const invalid = [];
+    for (const el of form.querySelectorAll('[required]')) {
+      if (el.checkValidity()) {
+        el.removeAttribute('aria-invalid');
+        continue;
+      }
+      el.setAttribute('aria-invalid', 'true');
+      const label = form.querySelector(`label[for="${el.id}"]`) || el.closest('label');
+      invalid.push({
+        id: el.id,
+        label: (label?.textContent || el.name).replace(/\*/g, '').replace(/\s+/g, ' ').trim(),
+      });
+    }
+    setInvalidFields(invalid);
+    if (invalid.length > 0) {
+      setStatus('idle');
+      setError(null);
+      showAlert();
+      return;
+    }
+
     setStatus('loading');
     setError(null);
-    const fd = new FormData(e.currentTarget);
+    const fd = new FormData(form);
     const get = (k) => (fd.get(k) || '').toString().trim();
 
     // Flat payload — matches WebsiteIntakePayload in the Hub repo
@@ -482,6 +530,7 @@ export default function HubIntakeForm() {
     } catch (err) {
       setError(hubErrorMessage(err));
       setStatus('error');
+      showAlert();
     }
   }
 
@@ -519,7 +568,7 @@ export default function HubIntakeForm() {
             <div>
               <strong>Check your email.</strong> A confirmation from{' '}
               <span className="motta-intake-confirm__chip">ALFRED Ai</span>{' '}
-              will arrive within a few minutes — including the call link, a
+              will arrive within a few minutes, including the call link, a
               short prep doc, and a reschedule link if anything changes.
             </div>
           </li>
@@ -534,7 +583,7 @@ export default function HubIntakeForm() {
           <li>
             <span className="motta-intake-confirm__step-num" aria-hidden="true">3</span>
             <div>
-              <strong>On the call.</strong> 30 minutes, no fluff — we&apos;ll
+              <strong>On the call.</strong> 30 minutes, no fluff. We&apos;ll
               talk through your situation and confirm scope. If we&apos;re a
               fit, expect a fixed‑fee proposal within 48 hours.
             </div>
@@ -578,7 +627,7 @@ export default function HubIntakeForm() {
         <p className="motta-intake-success__lede">
           Your intake has been received and ALFRED is already preparing a
           research brief.{activeBookingUrl
-            ? <> Pick a 30‑minute discovery call{bookingWith} below — your name and email are already filled in.</>
+            ? <> Pick a 30‑minute discovery call{bookingWith} below. Your name and email are already filled in.</>
             : <> Someone from the Motta team will reach out within one business day to get a discovery call on the calendar.</>}
         </p>
 
@@ -633,7 +682,7 @@ export default function HubIntakeForm() {
           <li>
             <strong>Right now.</strong>{' '}
             {activeBookingUrl
-              ? <>Choose a time on the calendar above — confirmation lands in your inbox.</>
+              ? <>Choose a time on the calendar above. Confirmation lands in your inbox.</>
               : <>ALFRED is routing your intake to the right teammate and they&apos;ll be in touch shortly.</>}
           </li>
           <li>
@@ -642,7 +691,7 @@ export default function HubIntakeForm() {
           </li>
           <li>
             <strong>Next steps.</strong> If we&apos;re a fit, we&apos;ll send
-            a fixed‑fee proposal — usually within 48 hours of the call.
+            a fixed‑fee proposal, usually within 48 hours of the call.
           </li>
         </ol>
       </div>
@@ -653,7 +702,7 @@ export default function HubIntakeForm() {
   const detailsStep = wantsBusiness ? 4 : 3;
 
   return (
-    <form onSubmit={onSubmit} noValidate className="motta-intake-form">
+    <form onSubmit={onSubmit} onChange={onFieldChange} noValidate className="motta-intake-form">
       {/* Honeypot — hidden, must stay empty */}
       <input
         type="text"
@@ -738,7 +787,7 @@ export default function HubIntakeForm() {
         total={totalSteps}
         eyebrow="Scope"
         title="What can Motta help with?"
-        sub="Pick the lane that fits — we&apos;ll show the relevant follow-ups."
+        sub="Pick the lane that fits. We&apos;ll show the relevant follow-ups."
       >
         <div className="form-grp">
           <label htmlFor="intake-focus">Service focus <span style={{ color: '#c0392b' }} aria-label="required">*</span></label>
@@ -938,7 +987,7 @@ export default function HubIntakeForm() {
         total={totalSteps}
         eyebrow="Context"
         title="What success looks like"
-        sub="Share what&apos;s on your mind — the more we know, the better we scope."
+        sub="Share what&apos;s on your mind. The more we know, the better we scope."
       >
         <div className="form-grp">
           <label htmlFor="intake-questions">Questions, goals, or concerns</label>
@@ -1026,7 +1075,7 @@ export default function HubIntakeForm() {
             while leaving the decline one click away. */}
         <div className="motta-intake-consent">
           <label className="motta-intake-consent__row">
-            <input type="checkbox" name="terms_accepted" value="Accepted" required />
+            <input id="intake-terms" type="checkbox" name="terms_accepted" value="Accepted" required />
             <span>
               I accept the{' '}
               {/* The legal pages live on the Hub, not this site — there
@@ -1050,11 +1099,46 @@ export default function HubIntakeForm() {
             <span>Motta may contact me about products and services</span>
           </label>
           <p className="motta-intake-consent__note">
-            Declining the last two won&apos;t stop us helping you — we just
+            Declining the last two won&apos;t stop us helping you, we just
             won&apos;t add you to anything beyond the conversation you asked for.
           </p>
         </div>
       </SectionCard>
+
+      {(invalidFields.length > 0 || status === 'error') && (
+        <div className="motta-intake-alert" role="alert" ref={alertRef} tabIndex={-1}>
+          <span className="motta-intake-alert__icon" aria-hidden="true">!</span>
+          <div className="motta-intake-alert__body">
+            {invalidFields.length > 0 ? (
+              <>
+                <p className="motta-intake-alert__title">
+                  {invalidFields.length === 1
+                    ? '1 field still needs an answer'
+                    : `${invalidFields.length} fields still need an answer`}
+                </p>
+                <ul className="motta-intake-alert__list">
+                  {invalidFields.map((f) => (
+                    <li key={f.id}>
+                      <button
+                        type="button"
+                        className="motta-intake-alert__link"
+                        onClick={() => focusField(f.id)}
+                      >
+                        {f.label}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <>
+                <p className="motta-intake-alert__title">We couldn&apos;t submit yet</p>
+                <p className="motta-intake-alert__detail">{error}</p>
+              </>
+            )}
+          </div>
+        </div>
+      )}
 
       <footer className="motta-intake-footer">
         <p className="motta-intake-footer__meta">
@@ -1074,12 +1158,6 @@ export default function HubIntakeForm() {
           )}
         </button>
       </footer>
-
-      {status === 'error' && (
-        <p className="motta-intake-error" role="alert">
-          {error}
-        </p>
-      )}
     </form>
   );
 }

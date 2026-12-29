@@ -32,7 +32,7 @@ export default function IntakeFloatingButton() {
       className="motta-intake-fab"
       data-visible={visible}
       onClick={open}
-      aria-label="Become a client — open intake form"
+      aria-label="Become a client: open intake form"
     >
       <span className="motta-intake-fab__label">Become a client</span>
       <span className="motta-intake-fab__arrow" aria-hidden="true">

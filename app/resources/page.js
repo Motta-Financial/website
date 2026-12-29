@@ -5,21 +5,21 @@ import IntakeButton from '@/components/intake/IntakeButton';
 export const metadata = {
   title: 'Resources | Motta Financial',
   description:
-    'Guides, frameworks, and downloadable resources from Motta Financial — including the Office of the CFO process-cycles framework.',
+    'Guides, frameworks, and downloadable resources from Motta Financial, including the Office of the CFO process-cycles framework.',
 };
 
 const RESOURCES = [
   {
     eyebrow: 'Office of the CFO',
-    title: 'Office of the CFO — Process Cycles',
-    desc: 'How the finance function actually runs: the three core cycles — Procure-to-Pay, Order-to-Cash, and Record-to-Report — on one integrated team, one data room, and one partner you can call.',
+    title: 'Office of the CFO: Process Cycles',
+    desc: 'How the finance function actually runs: the three core cycles (Procure-to-Pay, Order-to-Cash, and Record-to-Report) on one integrated team, one data room, and one partner you can call.',
     file: '/assets/downloads/office-of-the-cfo-process-cycles.pdf',
     meta: 'PDF · Framework overview',
   },
   {
     eyebrow: 'Tax · Small Business',
     title: "The Small Business Owner's Guide to the S-Corporation Election",
-    desc: 'How an S-Corp election lowers self-employment tax for a profitable single-member LLC — what it is, when it pays off, the reasonable-compensation rule, real costs, deadlines, and a readiness checklist with worked 2026 numbers.',
+    desc: 'How an S-Corp election lowers self-employment tax for a profitable single-member LLC: what it is, when it pays off, the reasonable-compensation rule, real costs, deadlines, and a readiness checklist with worked 2026 numbers.',
     file: '/assets/downloads/s-corp-election-small-business-guide.pdf',
     meta: 'PDF · Plain-English guide',
   },

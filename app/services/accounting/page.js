@@ -5,7 +5,7 @@ import IntakeButton from '@/components/intake/IntakeButton';
 export const metadata = {
   title: 'Office of the CFO | Outsourced CFO & Accounting | Motta Financial',
   description:
-    'One team owns your whole finance function — Procure-to-Pay, Order-to-Cash, and Record-to-Report. Outsourced CFO, controller, bookkeeping, and reporting on one shared data room.',
+    'One team owns your whole finance function: Procure-to-Pay, Order-to-Cash, and Record-to-Report. Outsourced CFO, controller, bookkeeping, and reporting on one shared data room.',
 };
 
 const CYCLES = [
@@ -14,7 +14,7 @@ const CYCLES = [
     number: '01',
     eyebrow: 'Money Out',
     title: 'Procure-to-Pay',
-    desc: 'Every dollar that leaves the business — requisition to PO to a reconciled, on-time payment, with the controls that keep spend honest.',
+    desc: 'Every dollar that leaves the business: requisition to PO to a reconciled, on-time payment, with the controls that keep spend honest.',
     tag: 'Bookkeeping · AP · Payroll',
   },
   {
@@ -22,7 +22,7 @@ const CYCLES = [
     number: '02',
     eyebrow: 'Money In',
     title: 'Order-to-Cash',
-    desc: 'The cycle that funds growth — new customer and quote through cash in the bank, collections, and revenue recognized correctly.',
+    desc: 'The cycle that funds growth: new customer and quote through cash in the bank, collections, and revenue recognized correctly.',
     tag: 'Bookkeeping · AR · CFO reporting',
   },
   {
@@ -30,7 +30,7 @@ const CYCLES = [
     number: '03',
     eyebrow: 'The Numbers',
     title: 'Record-to-Report',
-    desc: 'The monthly close that tells you where you really stand — sub-ledgers through consolidated, GAAP-grade financial statements.',
+    desc: 'The monthly close that tells you where you really stand: sub-ledgers through consolidated, GAAP-grade financial statements.',
     tag: 'Close · Technical accounting',
   },
 ];
@@ -39,32 +39,32 @@ const SERVICES = [
   {
     href: '/services/accounting/cfo-controller',
     title: 'CFO & Controller Services',
-    desc: 'Fractional financial leadership for growing businesses — strategic planning, fundraising support, and the senior oversight you need without a full-time hire.',
+    desc: 'Fractional financial leadership for growing businesses: strategic planning, fundraising support, and the senior oversight you need without a full-time hire.',
   },
   {
     href: '/services/accounting/business-infrastructure',
     title: 'Business Infrastructure Set Up & Optimization',
-    desc: 'Get your financial systems set up right from the start — chart of accounts, integrations, and workflows that scale with your business.',
+    desc: 'Get your financial systems set up right from the start: chart of accounts, integrations, and workflows that scale with your business.',
   },
   {
     href: '/services/accounting/bookkeeping',
     title: 'Bookkeeping',
-    desc: 'Reliable monthly bookkeeping from senior accountants and a Platinum-tier Certified QuickBooks ProAdvisor team — categorized transactions, reconciled accounts, and books you can trust, from small business to scale.',
+    desc: 'Reliable monthly bookkeeping from senior accountants and a Platinum-tier Certified QuickBooks ProAdvisor team: categorized transactions, reconciled accounts, and books you can trust, from small business to scale.',
   },
   {
     href: '/services/accounting/financial-reporting',
     title: 'Financial Reporting',
-    desc: 'Clear, actionable financial reports that help you understand your business — KPI dashboards, monthly packages, and board-ready presentations.',
+    desc: 'Clear, actionable financial reports that help you understand your business: KPI dashboards, monthly packages, and board-ready presentations.',
   },
   {
     href: '/services/accounting/payroll',
     title: 'Payroll Services',
-    desc: 'Accurate payroll processing, multi-state compliance, contractor payments, and 1099s — so you can focus on running your business.',
+    desc: 'Accurate payroll processing, multi-state compliance, contractor payments, and 1099s, so you can focus on running your business.',
   },
   {
     href: '/services/accounting/forensic-accounting',
     title: 'Forensic Accounting',
-    desc: 'Fraud investigation, asset tracing, economic damages, and litigation support — evidence-grade findings that hold up under scrutiny and in court.',
+    desc: 'Fraud investigation, asset tracing, economic damages, and litigation support, evidence-grade findings that hold up under scrutiny and in court.',
   },
 ];
 
@@ -88,10 +88,10 @@ export default function AccountingServices() {
                   Your entire Office of the CFO, under one roof
                 </h2>
                 <p style={{ maxWidth: '68ch', margin: '0 auto' }}>
-                  Whatever lives inside the Office of the CFO — bookkeeping,
+                  Whatever lives inside the Office of the CFO (bookkeeping,
                   accounts payable and receivable, payroll, the monthly close,
                   financial reporting, controller oversight, and fractional CFO
-                  leadership — Motta can run it. Most growing businesses stitch
+                  leadership) Motta can run it. Most growing businesses stitch
                   together four vendors looking at four versions of the numbers.
                   We run all three core finance cycles as one connected system,
                   on shared data, under one accountable partner.
@@ -195,8 +195,8 @@ export default function AccountingServices() {
                 }}
               >
                 <p style={{ margin: 0, fontStyle: 'italic' }}>
-                  &ldquo;We waste no time on busywork our technology can handle
-                  — so senior advisors spend their hours on strategy, not
+                  &ldquo;We waste no time on busywork our technology can handle,
+                  so senior advisors spend their hours on strategy, not
                   status updates.&rdquo;
                 </p>
               </div>
@@ -213,7 +213,7 @@ export default function AccountingServices() {
                 <span className="sub-title">How we deliver it</span>
                 <h2 className="title">The services behind the cycles</h2>
                 <p style={{ maxWidth: '65ch', margin: '0 auto' }}>
-                  Clean books, timely reports, and senior financial leadership —
+                  Clean books, timely reports, and senior financial leadership,
                   without the overhead of a full in-house team. Each cycle is
                   powered by the services below, integrated under one Office of
                   the CFO.
@@ -264,7 +264,7 @@ export default function AccountingServices() {
               <div className="text-center mt-40">
                 <p style={{ marginBottom: 18 }}>
                   Whether you&apos;re upgrading from a bookkeeper to a fractional
-                  CFO or preparing your books for a transaction — we&apos;d
+                  CFO or preparing your books for a transaction, we&apos;d
                   welcome the conversation.
                 </p>
                 <IntakeButton className="btn mr-10" source="accounting: Office of the CFO">

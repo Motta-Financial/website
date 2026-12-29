@@ -1,11 +1,11 @@
 export const metadata = {
   title: 'White Label Tax & Accounting | Motta Financial',
   description:
-    'Motta-level quality, delivered under your umbrella — white-label tax and accounting for professional service firms that want to offer more without growing…',
+    'Motta-level quality, delivered under your umbrella: white-label tax and accounting for professional service firms that want to offer more without growing…',
   openGraph: {
     title: 'White Label Tax & Accounting | Motta Financial',
     description:
-      'Motta-level quality, delivered under your umbrella — white-label tax and accounting for professional service firms that want to offer more without growing…',
+      'Motta-level quality, delivered under your umbrella: white-label tax and accounting for professional service firms that want to offer more without growing…',
     type: 'website',
     siteName: 'Motta Financial',
   },

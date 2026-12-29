@@ -12,10 +12,10 @@ const TOOLKIT_TABS = [
       'Share SEED with your team via newsletters, intranets, and internal blogs.',
     body: `Dear Colleagues,
 
-We're pleased to share information about our firm's partnership with Suffolk University's SEED — the Suffolk Entrepreneurship and Educational Development Collaborative — the first-of-its-kind, cross-functional consulting clinic that empowers entrepreneurs in today's competitive marketplace.
+We're pleased to share information about our firm's partnership with Suffolk University's SEED, the Suffolk Entrepreneurship and Educational Development Collaborative, the first-of-its-kind, cross-functional consulting clinic that empowers entrepreneurs in today's competitive marketplace.
 
 About SEED
-SEED delivers bespoke business services through a dynamic collaboration of Suffolk faculty, alum professionals, and talented students working across disciplines — from finance and advertising to legal and funding opportunities. Through our support, SEED is making a meaningful impact in our local business community, helping entrepreneurs and small business owners access the resources and expertise they need to succeed.
+SEED delivers bespoke business services through a dynamic collaboration of Suffolk faculty, alum professionals, and talented students working across disciplines, from finance and advertising to legal and funding opportunities. Through our support, SEED is making a meaningful impact in our local business community, helping entrepreneurs and small business owners access the resources and expertise they need to succeed.
 
 Our Involvement
 Motta Financial is proud to join the other organizations supporting this important work. We believe in investing in our community, and SEED's mission aligns directly with our values of fostering economic development and supporting local enterprise.
@@ -34,11 +34,11 @@ Thank you for being part of a firm that values giving back to our community.`,
 
 Motta Financial Announces Partnership with Suffolk University's SEED Initiative to Support Business Growth in the Boston Community
 
-[CITY, STATE] — [Date] — Motta Financial today announced its partnership with Suffolk University's SEED — the Suffolk Entrepreneurship and Educational Development Collaborative. The initiative is a cross-functional consulting clinic dedicated to supporting the development and growth of local small businesses.
+[CITY, STATE] — [Date] — Motta Financial today announced its partnership with Suffolk University's SEED, the Suffolk Entrepreneurship and Educational Development Collaborative. The initiative is a cross-functional consulting clinic dedicated to supporting the development and growth of local small businesses.
 
 "Supporting local businesses is at the heart of our mission," said Dat Le, Founder of Motta Financial. "SEED is doing remarkable work to connect small businesses with strategic consulting resources. We're proud to partner with Suffolk University on this initiative and contribute to the economic vitality of our community."
 
-Since its founding in 2025, SEED has supported sixteen local businesses and organizations, creating measurable economic impact in the community. Through a dynamic collaboration between partners, Suffolk faculty, alum professionals, and talented students working across disciplines — from finance and advertising to legal and funding opportunities — SEED helps entrepreneurs navigate growth challenges, develop business plans, improve operations, and build sustainable enterprises.
+Since its founding in 2025, SEED has supported sixteen local businesses and organizations, creating measurable economic impact in the community. Through a dynamic collaboration between partners, Suffolk faculty, alum professionals, and talented students working across disciplines, from finance and advertising to legal and funding opportunities. SEED helps entrepreneurs navigate growth challenges, develop business plans, improve operations, and build sustainable enterprises.
 
 To learn more about SEED, visit www.suffolk.edu/seed.`,
   },
@@ -46,7 +46,7 @@ To learn more about SEED, visit www.suffolk.edu/seed.`,
     id: 'linkedin',
     label: 'LinkedIn Post',
     description: 'Drop-in copy for a partner announcement on LinkedIn.',
-    body: `Motta Financial is honored to collaborate with Suffolk University's @SuffolkSeed — the Suffolk Entrepreneurship and Educational Development Collaborative — which connects Suffolk students with Boston-area businesses and organizations seeking real-world support.
+    body: `Motta Financial is honored to collaborate with Suffolk University's @SuffolkSeed, the Suffolk Entrepreneurship and Educational Development Collaborative, which connects Suffolk students with Boston-area businesses and organizations seeking real-world support.
 
 The SEED model is compelling: students gain invaluable hands-on experience while delivering meaningful contributions to local businesses. It's a partnership that strengthens our organization and Boston's entrepreneurial ecosystem.
 

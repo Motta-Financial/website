@@ -5,7 +5,7 @@ import ProcessCycleMap from '@/components/sections/ProcessCycleMap';
 export const metadata = {
   title: 'Procure-to-Pay | Office of the CFO | Motta Financial',
   description:
-    'Money out, controlled end to end — from the first purchase requisition to a reconciled payment. Powered by Motta accounting, AP, and payroll with ALFRED Ai.',
+    'Money out, controlled end to end, from the first purchase requisition to a reconciled payment. Powered by Motta accounting, AP, and payroll with ALFRED Ai.',
 };
 
 const GROUPS = [
@@ -118,8 +118,8 @@ export default function ProcureToPay() {
       <ServiceDetailLayout
         currentHref="/services/accounting/procure-to-pay"
         heroImage="/assets/img/services/procure-to-pay-hero.jpg"
-        title="Procure-to-Pay — Money Out"
-        lede="From the first purchase requisition to a reconciled payment — every dollar that leaves your business, controlled and accounted for. Powered by Motta Accounting & Bookkeeping and Payroll Services (Gusto, ADP, Paychex), with ALFRED Ai capturing invoices and triaging AP exceptions while our advisors approve every payment."
+        title="Procure-to-Pay: Money Out"
+        lede="From the first purchase requisition to a reconciled payment. Every dollar that leaves your business, controlled and accounted for. Powered by Motta Accounting & Bookkeeping and Payroll Services (Gusto, ADP, Paychex), with ALFRED Ai capturing invoices and triaging AP exceptions while our advisors approve every payment."
         bullets={[
           {
             icon: 'flaticon-investment',
@@ -129,7 +129,7 @@ export default function ProcureToPay() {
           {
             icon: 'flaticon-financial-profit',
             title: 'AP Run by Senior Accountants',
-            desc: 'Invoice capture, coding, and 2-way / 3-way matching — exceptions triaged by ALFRED, payments approved by people.',
+            desc: 'Invoice capture, coding, and 2-way / 3-way matching, exceptions triaged by ALFRED, payments approved by people.',
           },
           {
             icon: 'flaticon-target',
@@ -149,7 +149,7 @@ export default function ProcureToPay() {
           },
           {
             heading: 'Where ALFRED Ai fits',
-            body: 'ALFRED captures invoices, codes them against the chart of accounts, and surfaces exceptions for review — so the busywork disappears and our advisors spend their time on approvals, vendor strategy, and controls. Humans approve every payment.',
+            body: 'ALFRED captures invoices, codes them against the chart of accounts, and surfaces exceptions for review, so the busywork disappears and our advisors spend their time on approvals, vendor strategy, and controls. Humans approve every payment.',
           },
         ]}
       />

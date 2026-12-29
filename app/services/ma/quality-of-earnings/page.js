@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Quality of Earnings (QofE) | Motta Financial',
   description:
-    'Quality of Earnings analysis for buyers and sellers — normalized EBITDA, revenue quality, and working-capital analysis that tells you what the numbers really mean.',
+    'Quality of Earnings analysis for buyers and sellers: normalized EBITDA, revenue quality, and working-capital analysis that tells you what the numbers really mean.',
 };
 
 export default function QualityOfEarnings() {
@@ -19,7 +19,7 @@ export default function QualityOfEarnings() {
         currentHref="/services/ma/quality-of-earnings"
         heroImage="/assets/img/services/quality-of-earnings-hero.jpg"
         title="Quality of Earnings (QofE)"
-        lede="Reported earnings and real, sustainable earnings are rarely the same number. A Quality of Earnings analysis cuts through one-time items, owner add-backs, and accounting noise to show what a business actually earns — the figure every purchase price is built on."
+        lede="Reported earnings and real, sustainable earnings are rarely the same number. A Quality of Earnings analysis cuts through one-time items, owner add-backs, and accounting noise to show what a business actually earns, the figure every purchase price is built on."
         bullets={[
           {
             icon: 'flaticon-financial-profit',
@@ -34,12 +34,12 @@ export default function QualityOfEarnings() {
           {
             icon: 'flaticon-investment',
             title: 'Working Capital',
-            desc: 'A normalized working-capital target and analysis of seasonality and trends — so the peg in the deal is set correctly.',
+            desc: 'A normalized working-capital target and analysis of seasonality and trends, so the peg in the deal is set correctly.',
           },
           {
             icon: 'flaticon-target',
             title: 'Earnings Trends & Drivers',
-            desc: 'What is actually driving growth or decline — separating durable performance from timing and accounting effects.',
+            desc: 'What is actually driving growth or decline, separating durable performance from timing and accounting effects.',
           },
         ]}
         sections={[
@@ -49,7 +49,7 @@ export default function QualityOfEarnings() {
           },
           {
             heading: 'Sell-side QofE',
-            body: 'A sell-side QofE lets you control the narrative. We normalize and document your earnings before buyers dig in — reducing surprises, defending your multiple, and keeping the process on track.',
+            body: 'A sell-side QofE lets you control the narrative. We normalize and document your earnings before buyers dig in, reducing surprises, defending your multiple, and keeping the process on track.',
           },
           {
             heading: 'How it fits the deal',

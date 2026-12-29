@@ -42,7 +42,7 @@ export default function HubContactForm() {
   if (status === 'ok') {
     return (
       <div className="hub-form__success" role="status">
-        <h3 className="title">Thanks — we&apos;ll be in touch shortly.</h3>
+        <h3 className="title">Thanks, we&apos;ll be in touch shortly.</h3>
         <p>Your message has been delivered to the Motta team.</p>
       </div>
     );

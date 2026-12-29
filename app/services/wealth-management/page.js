@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Wealth Management | Motta Financial',
   description:
-    'Comprehensive financial planning and investment management — retirement, estate planning, and the long-term strategy to build and protect wealth.',
+    'Comprehensive financial planning and investment management: retirement, estate planning, and the long-term strategy to build and protect wealth.',
 };
 
 export default function WealthManagement() {
@@ -19,12 +19,12 @@ export default function WealthManagement() {
         currentHref="/services/wealth-management"
         heroImage="/assets/img/services/wealth-management-hero.jpg"
         title="Wealth Management"
-        lede="Building wealth is about more than picking investments — it&apos;s about aligning your money with your life. Motta provides comprehensive financial planning that coordinates your taxes, retirement, estate, and investments into one coherent strategy."
+        lede="Building wealth is about more than picking investments. It&apos;s about aligning your money with your life. Motta provides comprehensive financial planning that coordinates your taxes, retirement, estate, and investments into one coherent strategy."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'Financial Planning',
-            desc: 'A comprehensive plan that answers the big questions — when can I retire, how much can I spend, and am I on track?',
+            desc: 'A comprehensive plan that answers the big questions: when can I retire, how much can I spend, and am I on track?',
           },
           {
             icon: 'flaticon-investment',
@@ -39,7 +39,7 @@ export default function WealthManagement() {
           {
             icon: 'flaticon-pie-chart',
             title: 'Estate Planning Coordination',
-            desc: 'Working with your estate attorney to ensure your wealth transfers efficiently — trusts, gifting strategies, and beneficiary planning.',
+            desc: 'Working with your estate attorney to ensure your wealth transfers efficiently: trusts, gifting strategies, and beneficiary planning.',
           },
         ]}
         sections={[
@@ -49,7 +49,7 @@ export default function WealthManagement() {
           },
           {
             heading: 'Fee-only, fiduciary',
-            body: 'We&apos;re legally required to act in your best interest. No commissions, no kickbacks, no conflicts — just advice you can trust.',
+            body: 'We&apos;re legally required to act in your best interest. No commissions, no kickbacks, no conflicts. Just advice you can trust.',
           },
         ]}
       />

@@ -19,12 +19,12 @@ export default function FinancialStatementAnalysis() {
         currentHref="/services/financial-statement-analysis"
         heroImage="/assets/img/services/services_details05.jpg"
         title="Financial Statement Analysis"
-        lede="Bookkeeping tells you what already happened. Analysis tells you what to do next. Motta turns your monthly numbers into reports your board, your bank, or a buyer would actually want to see — with plain-English commentary on what changed and what to watch."
+        lede="Bookkeeping tells you what already happened. Analysis tells you what to do next. Motta turns your monthly numbers into reports your board, your bank, or a buyer would actually want to see, with plain-English commentary on what changed and what to watch."
         bullets={[
           {
             icon: 'flaticon-pie-chart',
             title: 'Monthly Reporting Package',
-            desc: 'Profit & loss, balance sheet, cash flow, and the few KPIs that matter — with a short written summary you can hand to anyone.',
+            desc: 'Profit & loss, balance sheet, cash flow, and the few KPIs that matter, with a short written summary you can hand to anyone.',
           },
           {
             icon: 'flaticon-target',
@@ -49,7 +49,7 @@ export default function FinancialStatementAnalysis() {
           },
           {
             heading: 'How we work',
-            body: 'We tighten up the close first — the chart of accounts, the recurring entries, the reconciliations — then layer reporting on top. ALFRED Ai handles the data plumbing so your CPA stays focused on what the numbers mean and what to do about them.',
+            body: 'We tighten up the close first (the chart of accounts, the recurring entries, the reconciliations) then layer reporting on top. ALFRED Ai handles the data plumbing so your CPA stays focused on what the numbers mean and what to do about them.',
           },
         ]}
       />

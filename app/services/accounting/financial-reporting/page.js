@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Financial Reporting | Motta Financial',
   description:
-    'Clear, actionable financial reports that help you understand your business — not 40-page downloads that sit unread.',
+    'Clear, actionable financial reports that help you understand your business, not 40-page downloads that sit unread.',
 };
 
 export default function FinancialReporting() {
@@ -19,12 +19,12 @@ export default function FinancialReporting() {
         currentHref="/services/accounting/financial-reporting"
         heroImage="/assets/img/services/financial-reporting-hero.jpg"
         title="Financial Reporting"
-        lede="Financial statements are only useful if you actually read them. Motta delivers reports designed for decision-making — the numbers that matter, explained in plain English, delivered on a schedule that works for your business."
+        lede="Financial statements are only useful if you actually read them. Motta delivers reports designed for decision-making: the numbers that matter, explained in plain English, delivered on a schedule that works for your business."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'Monthly Financial Package',
-            desc: 'Income statement, balance sheet, and cash flow — with variance analysis and commentary explaining what changed and why.',
+            desc: 'Income statement, balance sheet, and cash flow, with variance analysis and commentary explaining what changed and why.',
           },
           {
             icon: 'flaticon-investment',
@@ -49,7 +49,7 @@ export default function FinancialReporting() {
           },
           {
             heading: 'Delivered when you need them',
-            body: 'Monthly, weekly, or real-time dashboards — whatever cadence fits your business. Most clients get their monthly package within 10 business days of month-end.',
+            body: 'Monthly, weekly, or real-time dashboards, whatever cadence fits your business. Most clients get their monthly package within 10 business days of month-end.',
           },
         ]}
       />

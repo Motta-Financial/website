@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'Business Infrastructure Set Up & Optimization | Motta Financial',
   description:
-    'Get your financial systems set up right from the start — or fix the mess you inherited. Chart of accounts, integrations, and workflows that scale.',
+    'Get your financial systems set up right from the start, or fix the mess you inherited. Chart of accounts, integrations, and workflows that scale.',
 };
 
 export default function BusinessInfrastructure() {
@@ -19,12 +19,12 @@ export default function BusinessInfrastructure() {
         currentHref="/services/accounting/business-infrastructure"
         heroImage="/assets/img/services/business-infrastructure-hero.jpg"
         title="Business Infrastructure Set Up & Optimization"
-        lede="The right financial infrastructure makes everything else easier — clean data, automated workflows, and systems that talk to each other. Whether you&apos;re starting fresh or untangling years of workarounds, we build the foundation your business needs to scale."
+        lede="The right financial infrastructure makes everything else easier: clean data, automated workflows, and systems that talk to each other. Whether you&apos;re starting fresh or untangling years of workarounds, we build the foundation your business needs to scale."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'Chart of Accounts Design',
-            desc: 'A thoughtful structure that gives you the reporting you need without the complexity you don&apos;t — tailored to your industry and growth plans.',
+            desc: 'A thoughtful structure that gives you the reporting you need without the complexity you don&apos;t, tailored to your industry and growth plans.',
           },
           {
             icon: 'flaticon-investment',
@@ -45,7 +45,7 @@ export default function BusinessInfrastructure() {
         sections={[
           {
             heading: 'Starting a new business?',
-            body: 'We&apos;ll set up your accounting system, connect your bank and payment processors, configure your chart of accounts, and document everything — so you start with clean books from day one.',
+            body: 'We&apos;ll set up your accounting system, connect your bank and payment processors, configure your chart of accounts, and document everything, so you start with clean books from day one.',
           },
           {
             heading: 'Inherited a mess?',

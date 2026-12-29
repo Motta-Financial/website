@@ -5,7 +5,7 @@ import { ProConnectBlock } from '@/components/sections/IntuitCredentials';
 export const metadata = {
   title: 'Tax Services | Motta Financial',
   description:
-    'Year-round tax planning and preparation for individuals, families, and businesses — with ALFRED Ai handling the heavy lifting so your CPA can focus on strategy.',
+    'Year-round tax planning and preparation for individuals, families, and businesses, with ALFRED Ai handling the heavy lifting so your CPA can focus on strategy.',
 };
 
 export default function TaxServices() {
@@ -20,17 +20,17 @@ export default function TaxServices() {
         currentHref="/services/tax"
         heroImage="/assets/img/services/services_details01.jpg"
         title="Tax Services"
-        lede="Most people only think about taxes once a year — and pay extra for it. Motta works with you year-round, looking at every big decision before it happens so the bill in April is the smallest one possible. ALFRED Ai handles the heavy lifting on your return so your CPA can focus on the strategy that actually saves you money."
+        lede="Most people only think about taxes once a year, and pay extra for it. Motta works with you year-round, looking at every big decision before it happens so the bill in April is the smallest one possible. ALFRED Ai handles the heavy lifting on your return so your CPA can focus on the strategy that actually saves you money."
         bullets={[
           {
             icon: 'flaticon-target',
             title: 'Year-Round Planning',
-            desc: 'Quarterly check-ins and proactive advice when life events happen — not a once-a-year filing rush.',
+            desc: 'Quarterly check-ins and proactive advice when life events happen, not a once-a-year filing rush.',
           },
           {
             icon: 'flaticon-investment',
             title: 'Individual & Business Returns',
-            desc: '1040s, 1120s, 1065s, 1041s, 990s — personal, business, trust, estate, and nonprofit returns prepared with care.',
+            desc: '1040s, 1120s, 1065s, 1041s, 990s: personal, business, trust, estate, and nonprofit returns prepared with care.',
           },
           {
             icon: 'flaticon-financial-profit',
@@ -40,7 +40,7 @@ export default function TaxServices() {
           {
             icon: 'flaticon-pie-chart',
             title: 'Stock Options & Equity',
-            desc: 'RSUs, ISOs, ESPPs, and pre-IPO planning — explained in plain English and modeled before you make the move.',
+            desc: 'RSUs, ISOs, ESPPs, and pre-IPO planning, explained in plain English and modeled before you make the move.',
           },
         ]}
         sections={[

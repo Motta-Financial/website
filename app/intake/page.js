@@ -2,9 +2,9 @@ import HubIntakeForm from '@/components/forms/HubIntakeForm';
 import IntakePageChrome from '@/components/intake/IntakePageChrome';
 
 export const metadata = {
-  title: 'New Client Intake — Motta',
+  title: 'New Client Intake | Motta',
   description:
-    'Share a few details about your situation and our team — with a little help from ALFRED Ai — will follow up within one business day.',
+    'Share a few details about your situation and our team (with a little help from ALFRED Ai) will follow up within one business day.',
 };
 
 /**

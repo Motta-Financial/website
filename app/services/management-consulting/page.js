@@ -19,7 +19,7 @@ export default function ManagementConsulting() {
         currentHref="/services/management-consulting"
         heroImage="/assets/img/services/services_details01.jpg"
         title="Management Consulting"
-        lede="Owner-led businesses tend to hit the same wall for the same reasons — unclear roles, no real visibility into the numbers, and key processes that only live in one person&apos;s head. Motta&apos;s consulting team helps you fix the operating model: clean numbers, written processes, the right tools, and a leadership rhythm that makes the next stage of growth doable."
+        lede="Owner-led businesses tend to hit the same wall for the same reasons: unclear roles, no real visibility into the numbers, and key processes that only live in one person&apos;s head. Motta&apos;s consulting team helps you fix the operating model: clean numbers, written processes, the right tools, and a leadership rhythm that makes the next stage of growth doable."
         bullets={[
           {
             icon: 'flaticon-target',
@@ -29,7 +29,7 @@ export default function ManagementConsulting() {
           {
             icon: 'flaticon-pie-chart',
             title: 'Simple KPI Dashboards',
-            desc: 'A short list of numbers tied directly to your books — not a spreadsheet that goes stale by Wednesday.',
+            desc: 'A short list of numbers tied directly to your books, not a spreadsheet that goes stale by Wednesday.',
           },
           {
             icon: 'flaticon-investment',
@@ -39,7 +39,7 @@ export default function ManagementConsulting() {
           {
             icon: 'flaticon-financial-profit',
             title: 'Fractional CFO',
-            desc: 'A senior CFO on a part-time basis — for cash forecasting, planning, and conversations with banks or investors.',
+            desc: 'A senior CFO on a part-time basis, for cash forecasting, planning, and conversations with banks or investors.',
           },
         ]}
         sections={[

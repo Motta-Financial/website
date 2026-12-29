@@ -4,7 +4,7 @@ import ServiceDetailLayout from '@/components/sections/ServiceDetailLayout';
 export const metadata = {
   title: 'CFO & Controller Services | Motta Financial',
   description:
-    'Fractional CFO and Controller services for growing businesses — strategic financial leadership without the full-time hire.',
+    'Fractional CFO and Controller services for growing businesses: strategic financial leadership without the full-time hire.',
 };
 
 export default function CFOController() {
@@ -45,7 +45,7 @@ export default function CFOController() {
         sections={[
           {
             heading: 'When it makes sense',
-            body: "You're past the startup phase and need real financial leadership — but a $300K+ CFO hire doesn't fit the budget or workload. Our fractional leaders plug in for 10-40 hours a month, scaling with your needs.",
+            body: "You're past the startup phase and need real financial leadership, but a $300K+ CFO hire doesn't fit the budget or workload. Our fractional leaders plug in for 10-40 hours a month, scaling with your needs.",
           },
           {
             heading: 'How we work',

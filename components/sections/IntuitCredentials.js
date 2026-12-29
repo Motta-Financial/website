@@ -18,56 +18,29 @@
  */
 export function ProConnectBlock() {
   return (
-    <div
-      style={{
-        marginTop: 8,
-        padding: '32px',
-        background: '#ffffff',
-        border: '1px solid rgba(107, 116, 93, 0.18)',
-        borderRadius: 12,
-      }}
-    >
-      <div
-        style={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          alignItems: 'center',
-          gap: 28,
-        }}
-      >
-        <div style={{ flex: '1 1 320px', minWidth: 260 }}>
-          <h3 className="title-two" style={{ fontSize: 24, marginBottom: 10 }}>
-            Partner-grade Intuit ProConnect access
-          </h3>
-          <p style={{ marginBottom: 18 }}>
-            Motta Financial prepares returns on Intuit ProConnect, Intuit&apos;s
-            professional tax platform. Our partner-grade access lets ALFRED Ai
-            do the heavy lifting on your return in minutes — so you get a faster
-            turnaround and a CPA who spends their time on the planning that
-            actually lowers your bill.
-          </p>
+    <div className="motta-proconnect">
+      <h3 className="title-two motta-proconnect__title">
+        Partner-grade Intuit ProConnect access
+      </h3>
+      <p className="motta-proconnect__text">
+        Motta Financial prepares returns on Intuit ProConnect, Intuit&apos;s
+        professional tax platform. Our partner-grade access lets ALFRED Ai
+        do the heavy lifting on your return in minutes, so you get a faster
+        turnaround and a CPA who spends their time on the planning that
+        actually lowers your bill.
+      </p>
 
-          {/* ProConnect logo: modest in size and separated from the
-              status text above, per brand guidelines. */}
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 12,
-              paddingTop: 16,
-              borderTop: '1px solid rgba(107, 116, 93, 0.16)',
-            }}
-          >
-            <img
-              src="/assets/img/partners/intuit-proconnect-logo.png"
-              alt="Intuit ProConnect"
-              style={{ height: 34, width: 'auto' }}
-            />
-            <span style={{ fontSize: 13, color: 'rgba(43, 47, 36, 0.6)' }}>
-              Professional tax preparation on Intuit ProConnect
-            </span>
-          </div>
-        </div>
+      {/* ProConnect logo: modest in size and separated from the
+          status text above, per brand guidelines. */}
+      <div className="motta-proconnect__brand">
+        <img
+          className="motta-proconnect__logo"
+          src="/assets/img/partners/intuit-proconnect-logo.png"
+          alt="Intuit ProConnect"
+        />
+        <span className="motta-proconnect__caption">
+          Professional tax preparation on Intuit ProConnect
+        </span>
       </div>
     </div>
   );
@@ -80,45 +53,21 @@ export function ProConnectBlock() {
  */
 export function TechPartnersStrip() {
   return (
-    <section
-      style={{
-        background: '#ffffff',
-        borderTop: '1px solid rgba(107, 116, 93, 0.14)',
-        borderBottom: '1px solid rgba(107, 116, 93, 0.14)',
-      }}
-    >
-      <div className="container" style={{ padding: '48px 0' }}>
-        <div style={{ textAlign: 'center', marginBottom: 28 }}>
-          <span
-            style={{
-              display: 'inline-block',
-              fontSize: 13,
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-              color: 'rgba(43, 47, 36, 0.55)',
-            }}
-          >
-            The professional platforms we run on
-          </span>
-        </div>
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 56,
-          }}
-        >
+    <section className="motta-platforms">
+      <div className="container motta-platforms__inner">
+        <p className="motta-platforms__eyebrow">
+          The professional platforms we run on
+        </p>
+        <div className="motta-platforms__logos">
           <img
+            className="motta-platforms__logo"
             src="/assets/img/partners/intuit-quickbooks-logo.png"
             alt="Intuit QuickBooks"
-            style={{ height: 40, width: 'auto' }}
           />
           <img
+            className="motta-platforms__logo"
             src="/assets/img/partners/intuit-proconnect-logo.png"
             alt="Intuit ProConnect"
-            style={{ height: 40, width: 'auto' }}
           />
         </div>
       </div>

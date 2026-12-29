@@ -5,7 +5,7 @@ import TeamContactLinks from '@/components/team/TeamContactLinks';
 export const metadata = {
   title: 'Meet Our Professionals | Motta Financial',
   description:
-    'Meet the Motta Financial team — partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices across Boston and Las Vegas.',
+    'Meet the Motta Financial team: partners, advisors, and associates leading our tax, accounting, advisory, and client experience practices across Boston and Las Vegas.',
 };
 
 const teamMembers = [
@@ -23,20 +23,6 @@ const teamMembers = [
     linkedin: 'https://www.linkedin.com/in/dat-le-cpa-589b451b/',
     calendly: 'https://calendly.com/dat-le-motta',
     detailHref: '/team/dat-le',
-  },
-  {
-    slug: 'terry-song',
-    name: 'Terry Song, CPA',
-    title: 'Director, Tax Advisory',
-    department: 'Tax Advisory',
-    credentials: 'CPA · 10+ Years Experience · Boston',
-    image:
-      '/assets/img/team/terry-song.jpg',
-    blurb:
-      "Terry leads Motta's tax advisory practice as the senior point of contact for complex engagements with high-net-worth individuals, family offices, and closely-held businesses. He is known for translating intricate tax positions into clear client guidance and for a research-first standard that ensures every position is supported by authoritative tax law.",
-    email: 'Terry.Song@MottaFinancial.com',
-    linkedin: 'https://www.linkedin.com/in/terry-song-3332a970/',
-    calendly: 'https://calendly.com/terry-song-mottafinancial',
   },
   {
     slug: 'amy-sparaco',
@@ -95,18 +81,6 @@ const teamMembers = [
     calendly: 'https://calendly.com/julian-jacobson-mottafinancial',
   },
   {
-    slug: 'justin-bestel',
-    name: 'Justin Bestel, CPA',
-    title: 'Senior Accounting Consultant',
-    department: 'Accounting Advisory',
-    credentials: 'CPA · Multi-Industry · Financial Services · Healthcare · Manufacturing',
-    image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Justin%20Bestel-NFYsWXGsvPNVcBDfDrnRighvOzAsbw.jpg',
-    blurb:
-      "Justin is a senior-level accounting and finance consultant with a track record across financial services, healthcare, manufacturing, and public accounting. He brings hands-on expertise in month-end close, financial statement preparation, cash flow forecasting, budgeting, and ERP implementation, and a proven ability to step into complex environments and add immediate value. A CPA and University of Minnesota Duluth graduate, Justin also leads process improvement initiatives and has supported companies preparing for public offerings.",
-    email: 'Justin.Bestel@MottaFinancial.com',
-    linkedin: 'https://www.linkedin.com/in/justin-bestel-33652013/',
-  },
-  {
     slug: 'shinika-shelley',
     name: 'Shinika Shelley',
     title: 'Senior Accounting Consultant',
@@ -115,7 +89,7 @@ const teamMembers = [
     image:
       '/assets/img/team/shinika-shelley.jpg',
     blurb:
-      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities — leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients.",
+      "Shinika is a senior accounting professional with nineteen years of experience delivering full-cycle accounting, financial reporting, and advisory services across healthcare, SaaS, B2B, entertainment, and real estate. She has served in Controller and Fractional CFO capacities, leading month-end close, cash flow strategy, multi-entity reporting, and client advisory for businesses ranging from dental investment portfolios to entertainment industry clients.",
     email: 'Shinika.Shelley@MottaFinancial.com',
     linkedin: 'https://www.linkedin.com/in/shinika-shelley-367385116/',
     calendly: 'https://calendly.com/shinika-shelley-mottafinancial',
@@ -143,7 +117,7 @@ export default function Team() {
                   <p className="mt-3">
                     The partners, advisors, and associates leading Motta
                     Financial&apos;s tax, accounting, advisory, and client
-                    experience practices — across our Boston and Las Vegas
+                    experience practices across our Boston and Las Vegas
                     offices.
                   </p>
                 </div>
