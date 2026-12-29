@@ -90,9 +90,10 @@ export default function TeamContactLinks({ member }) {
   if (!email && !linkedin && !github && !calendly) return null;
 
   return (
-    <div style={rowStyle}>
+    <div className="motta-tcl" style={rowStyle}>
       {email && (
         <a
+          className="motta-tcl__icon"
           style={iconBtnStyle}
           href={`mailto:${email}`}
           title={email}
@@ -103,6 +104,7 @@ export default function TeamContactLinks({ member }) {
       )}
       {linkedin && (
         <a
+          className="motta-tcl__icon"
           style={iconBtnStyle}
           href={linkedin}
           target="_blank"
@@ -114,6 +116,7 @@ export default function TeamContactLinks({ member }) {
       )}
       {github && (
         <a
+          className="motta-tcl__icon"
           style={iconBtnStyle}
           href={github}
           target="_blank"
@@ -125,6 +128,7 @@ export default function TeamContactLinks({ member }) {
       )}
       {calendly && (
         <a
+          className="motta-tcl__cal"
           style={calBtnStyle}
           href={calendly}
           target="_blank"
@@ -132,7 +136,7 @@ export default function TeamContactLinks({ member }) {
           aria-label={`Book a call with ${name}`}
         >
           <CalendarIcon />
-          <span>Book a call</span>
+          <span className="motta-tcl__label">Book a call</span>
         </a>
       )}
     </div>

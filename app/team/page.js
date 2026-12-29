@@ -25,20 +25,6 @@ const teamMembers = [
     detailHref: '/team/dat-le',
   },
   {
-    slug: 'terry-song',
-    name: 'Terry Song, CPA',
-    title: 'Director, Tax Advisory',
-    department: 'Tax Advisory',
-    credentials: 'CPA · 10+ Years Experience · Boston',
-    image:
-      '/assets/img/team/terry-song.jpg',
-    blurb:
-      "Terry leads Motta's tax advisory practice as the senior point of contact for complex engagements with high-net-worth individuals, family offices, and closely-held businesses. He is known for translating intricate tax positions into clear client guidance and for a research-first standard that ensures every position is supported by authoritative tax law.",
-    email: 'Terry.Song@MottaFinancial.com',
-    linkedin: 'https://www.linkedin.com/in/terry-song-3332a970/',
-    calendly: 'https://calendly.com/terry-song-mottafinancial',
-  },
-  {
     slug: 'amy-sparaco',
     name: 'Amy Sparaco',
     title: 'Manager, Accounting Advisory',
@@ -93,18 +79,6 @@ const teamMembers = [
     email: 'Julian.Jacobson@MottaFinancial.com',
     linkedin: 'https://www.linkedin.com/in/julianjacobson5/',
     calendly: 'https://calendly.com/julian-jacobson-mottafinancial',
-  },
-  {
-    slug: 'justin-bestel',
-    name: 'Justin Bestel, CPA',
-    title: 'Senior Accounting Consultant',
-    department: 'Accounting Advisory',
-    credentials: 'CPA · Multi-Industry · Financial Services · Healthcare · Manufacturing',
-    image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Justin%20Bestel-NFYsWXGsvPNVcBDfDrnRighvOzAsbw.jpg',
-    blurb:
-      "Justin is a senior-level accounting and finance consultant with a track record across financial services, healthcare, manufacturing, and public accounting. He brings hands-on expertise in month-end close, financial statement preparation, cash flow forecasting, budgeting, and ERP implementation, and a proven ability to step into complex environments and add immediate value. A CPA and University of Minnesota Duluth graduate, Justin also leads process improvement initiatives and has supported companies preparing for public offerings.",
-    email: 'Justin.Bestel@MottaFinancial.com',
-    linkedin: 'https://www.linkedin.com/in/justin-bestel-33652013/',
   },
   {
     slug: 'shinika-shelley',

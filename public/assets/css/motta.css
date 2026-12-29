@@ -3159,6 +3159,151 @@ button.motta-cta.btn:hover {
   .motta-team-group__head { gap: 12px; margin-bottom: 26px; }
 }
 
+/* ===== About › Team — two-up uniform member cards ===================
+   Two cards per row at every size. On phones the card is compact:
+   photo, department, name, title, icon-only contact row, and the bio
+   behind a "Read bio" disclosure so every card stays the same size. */
+.motta-tgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 12px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.motta-tgrid:has(.motta-tcard__more[open]) {
+  grid-auto-rows: auto;
+  align-items: start;
+}
+.motta-tcard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #EBEBEA;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(43, 47, 36, 0.06);
+}
+.motta-tcard__photo {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--motta-warm, #EAE6E1);
+}
+.motta-tcard__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.motta-tcard__body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 12px 12px 10px;
+}
+.motta-tcard__group {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--tg-heading-font-family);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--motta-sage, #6B745D);
+}
+.motta-tcard__name {
+  margin: 0 0 2px;
+  font-family: var(--tg-heading-font-family);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #1A1A1A;
+  text-wrap: balance;
+}
+.motta-tcard__role {
+  margin: 0;
+  font-family: var(--tg-heading-font-family);
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: #5A5F4E;
+}
+.motta-tcard__cred,
+.motta-tcard__bio { display: none; }
+.motta-tcard__more { margin-top: 8px; }
+.motta-tcard__more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--tg-heading-font-family);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--motta-sage-deep, #4F573F);
+}
+.motta-tcard__more summary::-webkit-details-marker { display: none; }
+.motta-tcard__more summary::after { content: '+'; font-weight: 500; }
+.motta-tcard__more[open] summary::after { content: '\2212'; }
+.motta-tcard__more p {
+  margin: 6px 0 0;
+  font-family: var(--tg-body-font-family);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #4A4843;
+}
+
+@media (max-width: 767px) {
+  .motta-tcard .motta-tcl {
+    gap: 6px !important;
+    padding: 10px 12px 12px !important;
+    border-top-color: #EFECE7 !important;
+  }
+  .motta-tcard .motta-tcl__icon {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .motta-tcard .motta-tcl__cal {
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0 !important;
+    border-radius: 50% !important;
+  }
+  .motta-tcard .motta-tcl__label { display: none; }
+}
+
+@media (min-width: 768px) {
+  .motta-tgrid { gap: 28px; }
+  .motta-tcard__photo { aspect-ratio: 4 / 3; }
+  .motta-tcard__body { padding: 26px 28px 18px; }
+  .motta-tcard__group { font-size: 10.5px; margin-bottom: 6px; }
+  .motta-tcard__name { font-size: 21px; margin-bottom: 4px; }
+  .motta-tcard__role { font-size: 14.5px; margin-bottom: 14px; }
+  .motta-tcard__cred {
+    display: block;
+    margin: 0 0 12px;
+    padding-top: 14px;
+    border-top: 1px solid #E2DDD6;
+    font-family: var(--tg-body-font-family);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #8A8C80;
+  }
+  .motta-tcard__bio {
+    display: block;
+    flex-grow: 1;
+    margin: 0;
+    font-family: var(--tg-body-font-family);
+    font-size: 14px;
+    line-height: 1.7;
+    color: #4A4843;
+  }
+  .motta-tcard__more { display: none; }
+}
+
 /* ===== "Back to Services" link — bottom of section pages ============ */
 .motta-back-link {
   display: inline-flex;
