@@ -4433,3 +4433,26 @@ body:has(.motta-about-story) .motta-breadcrumb .motta-breadcrumb__eyebrow { font
   .motta-about-difference .motta-about-difference__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .motta-about-difference .motta-about-difference__stat { padding: 14px 0; }
 }
+
+/* Touch screens: no hover sweep/lift on pill buttons. A tap would trigger
+   the base template's ::before fill and leave it stuck mid-animation. */
+@media (hover: none) {
+  .btn,
+  .btn::after,
+  .btn * {
+    transition: none !important;
+  }
+  .btn::before {
+    display: none !important;
+  }
+  .btn:hover,
+  .btn:focus,
+  .btn:active {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .btn:hover *,
+  .btn:hover::after {
+    transform: none !important;
+  }
+}
