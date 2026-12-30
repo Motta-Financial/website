@@ -591,14 +591,24 @@
   }
   .slider__story-frame--brand {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 0 12%;
-  background: #EAE6E1;
+  gap: 18px;
+  padding: 0 14%;
+  background: #FFFFFF;
   }
   .slider__story-frame--brand img {
   width: 100%;
+  max-width: 300px;
   height: auto;
+  }
+  .slider__story-brand-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6B745D;
   }
 .slider__story-caption {
   margin-top: 14px;

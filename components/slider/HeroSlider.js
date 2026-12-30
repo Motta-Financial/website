@@ -22,8 +22,14 @@ const STORIES = [
     body: 'Intuit profiled Motta Financial in an official ProConnect Tax case study: the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not paperwork.',
     cta: { href: '/news/press/proconnect-case-study', label: 'Read the case study' },
     secondary: { href: '/alfred', label: 'Meet ALFRED Ai' },
-    // No stock photo — the case study is about Motta, so it shows the Motta mark.
-    brand: true,
+    // No stock photo — the case study was published by Intuit, so it shows the ProConnect mark.
+    brand: {
+      src: '/assets/img/partners/intuit-proconnect-logo.png',
+      alt: 'Intuit ProConnect',
+      width: 320,
+      height: 71,
+      label: 'Featured customer story',
+    },
     caption: 'Case study · July 2026',
   },
   {
@@ -316,12 +322,13 @@ export default function HeroSlider() {
                     {story.brand ? (
                       <div className="slider__story-frame slider__story-frame--brand">
                         <Image
-                          src="/assets/img/logo/logo.png"
-                          alt="Motta Financial"
-                          width={555}
-                          height={150}
-                          sizes="(min-width: 992px) 340px, 1px"
+                          src={story.brand.src}
+                          alt={story.brand.alt}
+                          width={story.brand.width}
+                          height={story.brand.height}
+                          sizes="(min-width: 992px) 300px, 1px"
                         />
+                        <span className="slider__story-brand-label">{story.brand.label}</span>
                       </div>
                     ) : (
                       <div className="slider__story-frame">
