@@ -1,8 +1,11 @@
+import { DEFAULT_OG_IMAGES } from '@/lib/og';
+
 export const metadata = {
   title: 'Why Your Rental Property Belongs in an LLC | Motta Financial',
   description:
     'Five compelling reasons why forming an LLC for your rental property could be a prudent decision.',
   openGraph: {
+    images: DEFAULT_OG_IMAGES,
     title: 'Why Your Rental Property Belongs in an LLC | Motta Financial',
     description:
       'Five compelling reasons why forming an LLC for your rental property could be a prudent decision.',
