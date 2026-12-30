@@ -15,7 +15,6 @@ export default function PartnershipsRouteLayout({ children }) {
       breadcrumbTitle="Partnerships"
       breadcrumbEyebrow="Collaboration"
       breadcrumbTagline="Better outcomes happen when professionals work together"
-      breadcrumbImage="/assets/img/partnerships/financial-advisors.jpg"
     >
       <PartnershipsLayout>{children}</PartnershipsLayout>
     </Layout>

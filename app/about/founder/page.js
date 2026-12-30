@@ -15,7 +15,6 @@ export default function FounderPage() {
       breadcrumbTitle="Meet Our Founder"
       breadcrumbEyebrow="About"
       breadcrumbTagline="The story behind Motta Financial"
-      breadcrumbImage="/assets/img/about/about_hero.jpg"
     >
       {/* === Founder Story === */}
       <section className="motta-founder-story">

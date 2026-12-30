@@ -12,8 +12,8 @@ export const metadata = {
  * /about — the long-form story page for Motta Financial.
  *
  * Structure:
- *  1) Photo + sage-wash banner (handled by Layout via Breadcrumb)
- *  2) "Our story" — two-column with Resorts World Las Vegas image + narrative
+ *  1) Dark-green sage-wash banner (handled by Layout via Breadcrumb)
+ *  2) "Our story" — narrative
  *  3) Mottainai callout — one-line philosophy on a sage band
  *  4) The Motta Difference — combined principles + services + tech stats
  *  5) Who we help — three audience cards (individuals / SMBs / partners)
@@ -28,28 +28,12 @@ export default function About() {
       breadcrumbTitle="About Motta Financial"
       breadcrumbEyebrow="Our Story"
       breadcrumbTagline="A modern CPA firm built for individuals, families, and small business owners who want a team that actually thinks ahead for them."
-      breadcrumbImage="/assets/img/about/about_hero.jpg"
     >
       {/* === Story === */}
       <section className="motta-about-story">
         <div className="container">
-          <div className="row align-items-center motta-about-story__row">
-            <div className="col-lg-6">
-              <div className="motta-about-story__media">
-                <img
-                  src="/assets/img/about/vegas-resorts-world.jpg"
-                  alt="Las Vegas skyline at night with The Strat, Circa, Encore, Venetian, and Conrad lit up, home of Motta Financial's Las Vegas office"
-                />
-                <div className="motta-about-story__tint" aria-hidden="true" />
-                <div className="motta-about-story__chip" aria-hidden="true">
-                  <span className="motta-about-story__chip-num">2023</span>
-                  <span className="motta-about-story__chip-label">
-                    Founded · Boston &amp; Las Vegas
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-lg-6">
+          <div className="row justify-content-center motta-about-story__row">
+            <div className="col-lg-9">
               <div className="motta-about-story__content">
                 <span className="motta-eyebrow">Who we are</span>
                 <h2 className="motta-about-story__title">
