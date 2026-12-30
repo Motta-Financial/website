@@ -2,15 +2,9 @@
 import { useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import ReactDOM from 'react-dom';
 import { A11y, Autoplay, EffectCreative, EffectFade, Pagination } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import IntakeButton from '@/components/intake/IntakeButton';
-
-// Applied inline (not via the data-background hook) so every slide is
-// painted as soon as it renders, with no dependency on a mount effect.
-const SLIDE_BG_URL = '/assets/img/slider/slider_bg01.jpg';
-const SLIDE_BG = { backgroundImage: `url(${SLIDE_BG_URL})` };
 
 // The slogan is the first thing visitors see, so it holds a little longer
 // than the story slides that follow it (ms).
@@ -28,8 +22,14 @@ const STORIES = [
     body: 'Intuit profiled Motta Financial in an official ProConnect Tax case study: the story of a firm built from day one on automation, a Books-to-Tax workflow, and ALFRED Ai, with a relentless focus on putting client dollars toward value, not paperwork.',
     cta: { href: '/news/press/proconnect-case-study', label: 'Read the case study' },
     secondary: { href: '/alfred', label: 'Meet ALFRED Ai' },
-    image: '/assets/img/news/proconnect-case-study.jpg',
-    imagePosition: 'center 45%',
+    // No stock photo — the case study was published by Intuit, so it shows the ProConnect mark.
+    brand: {
+      src: '/assets/img/partners/intuit-proconnect-logo.png',
+      alt: 'Intuit ProConnect',
+      width: 320,
+      height: 71,
+      label: 'Featured customer story',
+    },
     caption: 'Case study · July 2026',
   },
   {
@@ -205,12 +205,6 @@ function PlayIcon() {
 }
 
 export default function HeroSlider() {
-  // Same reasoning as the inner-page banner: a CSS background is invisible to
-  // the preload scanner, and this photo is the home page's largest paint.
-  if (typeof ReactDOM.preload === 'function') {
-    ReactDOM.preload(SLIDE_BG_URL, { as: 'image', fetchPriority: 'high' });
-  }
-
   const swiperRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(true);
   const isPhone = useSyncExternalStore(subscribeToPhoneQuery, isPhoneViewport, isPhoneOnServer);
@@ -251,7 +245,7 @@ export default function HeroSlider() {
           className="swiper-slide slider__single"
           data-swiper-autoplay={SLOGAN_DWELL}
         >
-          <div className="slider__bg" style={SLIDE_BG} />
+          <div className="slider__bg" />
           <div className="container">
             <div className="row">
               <div className="col-lg-7">
@@ -294,15 +288,12 @@ export default function HeroSlider() {
               </div>
             </div>
           </div>
-          <div className="slider__shape">
-            <img src="/assets/img/slider/slider_shape01.png" alt="" />
-          </div>
         </SwiperSlide>
 
         {/* Slides 2+ — Stories (ProConnect case study first) */}
         {STORIES.map((story) => (
           <SwiperSlide key={story.id} className="swiper-slide slider__single">
-            <div className="slider__bg" style={SLIDE_BG} />
+            <div className="slider__bg" />
             <div className="container">
               <div className="row align-items-center">
                 <div className="col-lg-7">
@@ -328,22 +319,32 @@ export default function HeroSlider() {
                   <figure
                     className={`slider__story${story.square ? ' slider__story--square' : ''}`}
                   >
-                    <div className="slider__story-frame">
-                      <Image
-                        src={story.image}
-                        alt=""
-                        fill
-                        sizes="(min-width: 992px) 480px, 1px"
-                        style={{ objectFit: 'cover', objectPosition: story.imagePosition }}
-                      />
-                    </div>
+                    {story.brand ? (
+                      <div className="slider__story-frame slider__story-frame--brand">
+                        <Image
+                          src={story.brand.src}
+                          alt={story.brand.alt}
+                          width={story.brand.width}
+                          height={story.brand.height}
+                          sizes="(min-width: 992px) 300px, 1px"
+                        />
+                        <span className="slider__story-brand-label">{story.brand.label}</span>
+                      </div>
+                    ) : (
+                      <div className="slider__story-frame">
+                        <Image
+                          src={story.image}
+                          alt=""
+                          fill
+                          sizes="(min-width: 992px) 480px, 1px"
+                          style={{ objectFit: 'cover', objectPosition: story.imagePosition }}
+                        />
+                      </div>
+                    )}
                     <figcaption className="slider__story-caption">{story.caption}</figcaption>
                   </figure>
                 </div>
               </div>
-            </div>
-            <div className="slider__shape">
-              <img src="/assets/img/slider/slider_shape01.png" alt="" />
             </div>
           </SwiperSlide>
         ))}

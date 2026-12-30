@@ -413,10 +413,12 @@
 /* Hero photo was washed out: the image sat at 0.7 opacity over a white
    slide, and the dark tint rendered *behind* it. Show the photo at full
    strength with a readable dark-sage gradient layered on top instead. */
-.slider__single .slider__bg {
+  .slider__single .slider__bg {
   opacity: 1;
   z-index: 1;
-}
+  background-image: none;
+  background-color: #4A5240;
+  }
 .slider__single::before {
   background: linear-gradient(
     90deg,
@@ -584,9 +586,30 @@
   background: var(--motta-sage-deep, #4F573F);
   box-shadow: 0 30px 60px -22px rgba(0, 0, 0, 0.6);
 }
-.slider__story--square .slider__story-frame {
+  .slider__story--square .slider__story-frame {
   aspect-ratio: 1 / 1;
-}
+  }
+  .slider__story-frame--brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 14%;
+  background: #FFFFFF;
+  }
+  .slider__story-frame--brand img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  }
+  .slider__story-brand-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6B745D;
+  }
 .slider__story-caption {
   margin-top: 14px;
   font-size: 11px;
@@ -802,6 +825,7 @@
   position: relative;
   overflow: hidden;
   isolation: isolate;
+  background-color: #4A5240;
   padding: 130px 0 40px;
   color: var(--motta-warm);
   border-bottom: 1px solid rgba(142, 155, 121, 0.25);
@@ -1591,7 +1615,7 @@
   padding: 90px 0;
   background:
     linear-gradient(180deg, rgba(31, 38, 28, 0.92) 0%, rgba(20, 24, 15, 0.92) 100%),
-    url('/assets/img/about/tech_office.jpg') center/cover no-repeat;
+    #4A5240;
   background-blend-mode: normal;
   color: var(--motta-warm, #f4f1eb);
 }

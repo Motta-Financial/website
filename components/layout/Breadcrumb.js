@@ -3,10 +3,9 @@ import ReactDOM from 'react-dom';
 
 /**
  * Breadcrumb — page header with the same look as the homepage hero:
- * a photograph behind a sage-green wash, an optional eyebrow tag, the
- * page title, and breadcrumb crumbs. Pages can pass their own image
- * via `backgroundImage`; otherwise we fall back to the shared brand
- * shot used on the homepage hero.
+ * a dark-green band with a sage wash, an optional eyebrow tag, the
+ * page title, and breadcrumb crumbs. Pages can pass a Motta photo via
+ * `backgroundImage`; there is deliberately no stock-photo fallback.
  */
 export default function Breadcrumb({
   breadcrumbTitle,
@@ -17,12 +16,12 @@ export default function Breadcrumb({
   backHref = '/',
   backLabel = 'Home',
 }) {
-  const bg = backgroundImage || '/assets/img/slider/slider_bg01.jpg';
+  const bg = backgroundImage;
 
   // The banner photo is a CSS background, so the browser's preload scanner can't
   // see it and it only starts downloading after the stylesheet has been parsed.
-  // It is the largest paint on most inner pages, so ask for it up front.
-  if (typeof ReactDOM.preload === 'function') {
+  // It is the largest paint on the page, so ask for it up front.
+  if (bg && typeof ReactDOM.preload === 'function') {
     ReactDOM.preload(bg, { as: 'image', fetchPriority: 'high' });
   }
 
@@ -31,11 +30,13 @@ export default function Breadcrumb({
       className="breadcrumb__area motta-breadcrumb"
       aria-label="Page header"
     >
-      <div
-        className="motta-breadcrumb__photo"
-        style={{ backgroundImage: `url(${bg})` }}
-        aria-hidden="true"
-      />
+      {bg ? (
+        <div
+          className="motta-breadcrumb__photo"
+          style={{ backgroundImage: `url(${bg})` }}
+          aria-hidden="true"
+        />
+      ) : null}
       <div className="motta-breadcrumb__wash" aria-hidden="true" />
       <div className="motta-breadcrumb__rule" aria-hidden="true" />
       <div className="container">
