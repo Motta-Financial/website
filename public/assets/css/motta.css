@@ -586,9 +586,20 @@
   background: var(--motta-sage-deep, #4F573F);
   box-shadow: 0 30px 60px -22px rgba(0, 0, 0, 0.6);
 }
-.slider__story--square .slider__story-frame {
+  .slider__story--square .slider__story-frame {
   aspect-ratio: 1 / 1;
-}
+  }
+  .slider__story-frame--brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12%;
+  background: #EAE6E1;
+  }
+  .slider__story-frame--brand img {
+  width: 100%;
+  height: auto;
+  }
 .slider__story-caption {
   margin-top: 14px;
   font-size: 11px;
